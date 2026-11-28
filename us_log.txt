@@ -1,10 +1,8 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>N0HXMPZ5M5473FKW</RequestId><HostId>pBuumG8hHtR12Ip3HRNgpl+ZkD/ZA4IL2h2mvRDjv8/Cxzw2WS
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RMN5FMN5WGRPGJVP</RequestId><HostId>wX5wsqYhB7i1AX30H0mEgAg4Qv7GKx3P1+ivcklrR7zqAe0w/C
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>WZ36G1CNYMBSKZ6Z</RequestId><HostId>zwGZVx7w8KNqIxuagvSIsgGQe5nmKnGNFAkDNc7OpFsVi95ZW/
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RMN24DEFFG3XK46S</RequestId><HostId>3UNnFCCae1DXGmwUfhH1YRU5QhnMri+JDqCOKR3hZefRCHyiUs
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>WZ3FW1K7PQN466X3</RequestId><HostId>m4m4BykCtoi1pQd6Ka2djDpPNuM5IdGmGQ8u49HEuCxr+xqTG2
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RMNAHPGAMGWRW2FW</RequestId><HostId>7AlYc3AE0JfhgE346ItQHnUdx7LJAMl3WRYshLdhrMXWcQ9pgZ
   2026-11-26 8-K 0건
-  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Nov 27, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A/A            EPILOG IMAGING SYSTEMS INC.                                   1783128     20261127    edgar/data/1783128/0001477932-26-007332.txt                                                
-  2026-11-27 8-K 87건
-새로 확인할 8-K 87건
-저장: 딜 2373건 (이번 신규 6건, LLM 0건)
+새로 확인할 8-K 0건
+저장: 딜 2373건 (이번 신규 0건, LLM 0건)
