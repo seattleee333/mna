@@ -100,7 +100,7 @@
   "market": "K",
   "report_nm": "주권매매거래정지              (영업양수도)",
   "category": "영업양수도",
-  "detail_attempts": 2
+  "detail_attempts": 3
  },
  {
   "rcept_no": "20261202900216",
@@ -1110,7 +1110,7 @@
   "market": "Y",
   "report_nm": "합병등종료보고서(합병)",
   "category": "합병",
-  "detail_attempts": 1,
+  "detail_attempts": 2,
   "detail_done": true,
   "fix_v": 6
  },
@@ -1368,7 +1368,7 @@
   "market": "K",
   "report_nm": "주권매매거래정지              (영업양수도)",
   "category": "영업양수도",
-  "detail_attempts": 2,
+  "detail_attempts": 3,
   "detail_done": true,
   "fix_v": 6
  },
