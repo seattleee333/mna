@@ -1,0 +1,24 @@
+{
+ "name": "성지포장",
+ "cands": [
+  {
+   "corp_code": "01951677",
+   "corp_name": "성지포장산업",
+   "corp_eng_name": "SEONGJI PACKAGE INDUSTRY",
+   "stock_code": " ",
+   "modify_date": "20250904",
+   "n_reports": 1
+  }
+ ],
+ "reports": [
+  {
+   "corp": "성지포장산업",
+   "corp_code": "01951677",
+   "rcept_no": "20260414000339",
+   "rcept_dt": "20260414",
+   "report_nm": "감사보고서 (2025.12)",
+   "flr": "영우회계법인",
+   "ok": true
+  }
+ ]
+}
