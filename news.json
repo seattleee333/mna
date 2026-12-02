@@ -1,14 +1,832 @@
 [
  {
-  "title": "[초점] 영업익 88% 급감한 삼성전자 DX…‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이 - 알파경제",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14YWxnNDI3MlBJczlkVlUzTUNMVHpTR3NDRHhwdUhGS1FrVXRlWEFycW1obzYxVDdPV0o4amZDdUM2enVVNjY1dmtmY29BMlN4TkxKM2JHRXpOV3lfR05zTm92RjBSUV9hTDNzNVdB?oc=5",
+  "title": "세종창업벤처포럼, 2027년 창업지원정책·M&A 성장전략 공유 - 대전인터넷신문",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNElNbFNHanBvMGtRZ0dvN012aGt5NlFOTkd3M1JFSnVNSnNhUVNwOGpZZ05tRnJMM1htSlFsN2RLanFpcHc4MGVlTHQ?oc=5",
   "sources": [
-   "알파경제"
+   "대전인터넷신문"
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
   "last_seen": "20261202",
-  "pub": "202612020847"
+  "pub": "202612021558"
+ },
+ {
+  "title": "유증부터 M&A까지…중소형 증권사 ‘몸집 불리기’ 본격화 - 이데일리",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS09MX2xjalhQMXB2cmpDVkVnN1BacE5MeFpxdF9aMWhsMVd4bDg1VU84aExneDVkNmZKdFppWFJkbFVMcllwaDMyUUd4Yl9KUlhfQjZmNFZIMnE4bmF1UTZPOWZtcjZvN2M2LVpkUi1Sdl9UODVSb2lkWDNkN3FqSQ?oc=5",
+  "sources": [
+   "이데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021551"
+ },
+ {
+  "title": "유진증권, 다올증권 지분 52.26% 확보 … 2년 내 합병 추진 - 세이프머니",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLXp2VDZCSTJkN2NVRTd6ZG1ON2xDRTVESlVfM1RhMzlzSnZXYVFSVUpKUGo5eDdfTWVyTzQxei1YSDBnV2lrTTdVbWZvSE9ncnFCUk1NdjdQNklLVzBGc3o1Y3B5bVl0WE5qaUhR?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓",
+   "세이프머니",
+   "한스경제"
+  ],
+  "outlet_count": 4,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021540"
+ },
+ {
+  "title": "미공개 M&A 정보 어디까지 퍼졌나…합동대응단, 전달 경로 추적 - 뉴스후플러스",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pTjBtYXBtaGZMd3hndjg2bmlXUlUyUHhXZWVvTkRDWDNKREtFV0hMVzE3UkJfOGt5OHVuTWFWVzFrYjhZdm5zM2c4SUU3QTlGbzZSa3l4dVlVZmV3SXo5YXRPemxBQ2xqLUNEZnR3?oc=5",
+  "sources": [
+   "뉴스후플러스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021530"
+ },
+ {
+  "title": "M&A 미공개정보로 200억대 부당이득…상장사·PEF 임원 적발 - 뉴스토마토",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZGFiRklDcVJnTlJTMnppWktTWk9VOGFpbUdXeExyMVhIeG1CMFViVzllQlFwbXR0ZEl1b3Z0ODE3dHQ3NTF2czl3SEFVQThucjZ3cDlKY0ZROUhkWVhkNA?oc=5",
+  "sources": [
+   "CBC뉴스",
+   "Chosunbiz",
+   "ESG경제",
+   "IT조선",
+   "KBS 뉴스",
+   "MBC 뉴스",
+   "MTN 머니투데이방송",
+   "SBS 뉴스",
+   "노컷뉴스",
+   "뉴스1",
+   "뉴스웨이",
+   "뉴스저널리즘",
+   "뉴스토마토",
+   "뉴스투데이",
+   "뉴시스",
+   "뉴시안",
+   "더퍼블릭",
+   "디지털투데이",
+   "매일경제",
+   "매일경제 마켓",
+   "매일신문",
+   "매일일보",
+   "생생비즈플러스",
+   "서울STV뉴스",
+   "서울파이낸스",
+   "싱글리스트",
+   "아시아경제",
+   "아시아투데이",
+   "에너지경제신문",
+   "연합뉴스",
+   "연합뉴스TV",
+   "이데일리",
+   "이투데이",
+   "인사이트코리아",
+   "전자신문",
+   "청년일보",
+   "쿠키뉴스",
+   "파이낸셜뉴스",
+   "파이낸셜투데이",
+   "한스경제"
+  ],
+  "outlet_count": 40,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021525"
+ },
+ {
+  "title": "명문대 동아리 이어 또 ‘정보 카르텔’…M&A 한 건에 200억 챙겼다 - 중앙일보",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FZWE2MkJHNEFiaGVldmFFN1NPQi1yMUtQcU9hU3Z3M1RaWmJmQjNieDREUUtXRFgtbGE3OXcwUjhiUUc3LUFKc1Q3eXBaOFZRUDFpb0F3?oc=5",
+  "sources": [
+   "미주중앙일보",
+   "중앙일보"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021522"
+ },
+ {
+  "title": "박성재 성호전자 부회장 “M&A 미공개정보 이용 무혐의…당국 조사에 협조 중\" - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQUY3cEcyaHdhdF85NnpSUUhITFI2YU4xV3E1YlRUS2VwVDVEZDI2RE1sZGtSQ0dEYm5aSjJaYUNKUXpRbWpSb1ZPa2pOdnBKXy12dXhtbml1TWYtVndSLUdwbzM5YVFKVUN2MWtxc25ISFhuSmJFMnFGRkNaQ3ZuVVJETXR0bFRf0gGcAUFVX3lxTE0zT1NfLUtmeHlfVFhsbnVJNkxkLUVLMldLUUlaa19uYzhlSzgyam5qdE5xdE9RMkloNjBqT2VMWHpXSk9Ta2hUZEl0a0F4T24zMlk4eUVUUkNYWkxZT19GZF9yME11bzF4Uko1M1lNZENrNl9vTWVta2t6RlFiSm1PUGxmTEVDVkRPY1dUaWxCcWwxSWV6dTdJQ20yeQ?oc=5",
+  "sources": [
+   "Chosunbiz"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021518"
+ },
+ {
+  "title": "포스코홀딩스, 자회사 지분 매각대금 10% 주주환원…2500억원 규모 자사주 매입·소각 - 리더스팩트",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUWZrLU4ycGlaT25aNjRQRGJub0JfWHZpTy1mX2xiakJ6ejJyaHMyVWswTzB3OXoxV1V4STBhS0g4aWFPR2t1bF9hSzYyOXhoenFlUHZnQjhrRDkybWxRTThvUDducVo0U2xUU2ttSHE?oc=5",
+  "sources": [
+   "뉴스웨이",
+   "더트래커",
+   "리더스팩트",
+   "매일일보",
+   "블로터",
+   "비즈트리뷴",
+   "스틸데일리",
+   "자본시장뉴스",
+   "지디넷코리아",
+   "직썰",
+   "철강금속신문"
+  ],
+  "outlet_count": 11,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021514"
+ },
+ {
+  "title": "가상자산 거래소 지분 제한…\"기업 연좌제\" \"재산권 제한 가능\" - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hTHp2STJGNk1fRlh1OFhFT2p0M2taNmtFX0FoSVJFamtWM0NwZGtJUzNYWFNQTkpMTkdGYVVvOTNjSkR6YnM1RVBOSlRhZzZnYnc?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021504"
+ },
+ {
+  "title": "김동선, 한화M&S 2차 공개매수 205만주 매수…지분율 35%로 상승 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ackNXYUU3YVVlWnNxcmtYTVZlZnJKWDByYzJuRjNKWW4tNUcwMWQ0TTJCVkxkNEZBbXlLYzZlWDBxVU9pZGpETEV4NGhOTUNYWFE?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021503"
+ },
+ {
+  "title": "금융엘리트의 '정보카르텔' 또 적발…상장사·사모펀드 내부통제 도마 - 비즈중앙",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XN0RmeUZFTEJMVml6WVNkNnRRZkR2ZVhCLWdQdVJDaEp6T0RKdHYyN3NqOV90eTZvREZDOVR1UjU1eHk0ZnQ0LUlBelhHTXVwMXU0UXduamg0ZEJWak1DZlhvNFVicjBfUXN4MU5uSXQ?oc=5",
+  "sources": [
+   "비즈중앙"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021502"
+ },
+ {
+  "title": "호텔 지분 유동화하고 석화 통합···한화, 그룹 사업 다시 짠다 - 서울파이낸스",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YaWdFdGsydjF6NFpIanprN0kzQ2pBQllIdWQ2bUw0cWZ4NjhpTzJmaG1iSXdoZE5ZNjFZZFptRGtfc0hMV2FsZjdRUXJEYm01TWE5Skp4VkNrOGJmVE0tc3FITWFuS1hEUVE?oc=5",
+  "sources": [
+   "서울파이낸스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021500"
+ },
+ {
+  "title": "상장사 임원·PEF '결탁'⋯'미공개 M&A' 정보 200억 부당이득 - 아이뉴스24",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaMU03RGlGUzhlM3NyNlB4bjAtcEw0UkMyeG1KMmpWUG1qUE1RNDRMUlp4a2tMNXRjSjNwdkpfTV9RNmlGdHFTakdfVQ?oc=5",
+  "sources": [
+   "KB Think",
+   "www.ebn.co.kr",
+   "금융소비자뉴스",
+   "뉴스핌",
+   "서울경제",
+   "서울파이낸스",
+   "아이뉴스24",
+   "연합뉴스",
+   "연합인포맥스"
+  ],
+  "outlet_count": 9,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021459"
+ },
+ {
+  "title": "구다이글로벌 중소 브랜드에도 글로벌 날개, 천주혁 M&A 결실 넓혀 IPO '10조 몸값' 도전 - 비즈니스포스트",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VNGYxUmpndDAwdTM4dVQxTjRxUUpOZ3dTWjBOOEpmYnVDQU41ZHRuRVFzel84V3dYT0lYbXllVE93NXVad0hXcWhMcUFuTUFzaFhXVXlTeG1xQ1VoRlpCdWI2WmVkR3NsNVdtdWx0d1laT1k?oc=5",
+  "sources": [
+   "비즈니스포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021458"
+ },
+ {
+  "title": "삼성생명, 글로벌사업본부 신설… 해외 M&A로 성장동력 찾는다 - 비즈트리뷴",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HOUpDcWMwc3ljYk1XaXF0N2RmaDRVVENKVHI2aGZ3U3dFb2pWOUd5aHpBQ2dvdkhwcm9XV01wNERuQWlBbFNLNkNjWjFNWE04Uktpc1RUaUNqNkxycnBzc0N2SWVBVDJoUmNSNl9pSEw?oc=5",
+  "sources": [
+   "PRESS9",
+   "비즈트리뷴"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021457"
+ },
+ {
+  "title": "M&A 정보 미리 알고 주식 매수…상장사 임원 등 11명, 200억원대 부당이득 적발 - 경기일보",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhYVl0dFBzNHRhZlJmek13aE8wdTB1NVV1RFZSZ3hFeERVeFV5WXBtWGdhWV9pQnFkOXVZUW11bHJ6X1JIcHdEc0RuXzM3b3k0RlhIYWxoUkpXc1E?oc=5",
+  "sources": [
+   "경기일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021439"
+ },
+ {
+  "title": "미공개 M&A 정보 이용 내부자거래 적발 - 머니터링",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YS2t1LVUzRnRWYXFPcXR1STdVQWZGSjRuaU1DOUcxM0dLODVsNDQ0SkF0YlpQOTJ6RFlWaGh1dWROcDYxdzJ1Ukk1dWV6QQ?oc=5",
+  "sources": [
+   "머니터링"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021436"
+ },
+ {
+  "title": "국가신약개발사업단, 기술이전 넘어 NewCo·M&A로 글로벌 사업화 전략 모색 - 후생신보",
+  "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15LWxDb0pqTmRQRHh0dDVubS1DSDNnOHJ6UFpDbXV2T0FaeEJJV1VZR3BuT3hJdkp2OHd6Q0lDbnQ1eDZU?oc=5",
+  "sources": [
+   "후생신보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021434"
+ },
+ {
+  "title": "[현장] 코스닥 M&A 정보로 200억대 부당이득…1명이 최대 100억 넘어 - 뉴스투데이",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wUE1adzFOb2JqZFVQMVRscU9KM2tNQ1BfNlhVRUx6ZVpYYTJlay0xVFVxY0FVTHNTMVlSbUhHcm9Kc1FrLXN4UzRwTVgwOGlGM0QtVE9jN2hxbGZTc3c?oc=5",
+  "sources": [
+   "뉴스1",
+   "뉴스투데이"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021428"
+ },
+ {
+  "title": "주가조작 합동대응단, 미공개 M&A 정보로 수백억대 이득 취한 집단 적발 - 한국아이닷컴",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aWjc2VzB4dFhWWEpzZy13Y1pfRUFzM2lXeFJLWnJ5QTEtMUk3bWpKdlhtbG15SVhFX3M5Tk9rX0R4cEpCM3JTTTVaNHIxdVZKeXVtSHNsOHB2LUdESG9Gal9LbUhRZjItejZF0gFvQVVfeXFMT08zWkZtQ19ONWNRdXhwQkZ3ZE92SlprcXdnOW5xZ0ZLN0oxWHRsOENKMDhGT3ViSzFiLUNzblFCRGRub0JVM1V0TE9XSEpGbTcxelNDVnFHaVBrTmNBRTVTVTNYTDk4SjMtNTlXdzF3?oc=5",
+  "sources": [
+   "www.intn.co.kr",
+   "뉴데일리 경제",
+   "한국아이닷컴"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021425"
+ },
+ {
+  "title": "디지털자산기본법에 거래소 M&A 셈법 복잡…네이버·미래에셋 금융사업 전략 '변수' - 더밸류뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96NEE1ZEZJYU9uMGhnemtvSllxcXFEWEJ3Uk9mb2JnanV1UkU1STA4V1hWVVJBMHpTRVJ2aGtwbXdtS2gwMmZtZG4tQmdGbGtNa0JISQ?oc=5",
+  "sources": [
+   "더밸류뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021411"
+ },
+ {
+  "title": "인터넷기업협회 “가상자산 거래소 대주주 지분 제한 철회해야” - 이투데이",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2OVREZEJDc2NhSUxZVS0yZTVSSUljNGpFc285VmRnOXYyRFFZQ1BacXVRYTVJNTllRU9nbHhmVXhIZFd5U0lUcDg2UU1DSFI2RW1WSA?oc=5",
+  "sources": [
+   "뉴스핌",
+   "뉴시스",
+   "이투데이"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021406"
+ },
+ {
+  "title": "SM엔터테인먼트, 하이업에 100억 원∙∙∙적자 걸그룹 레이블 경영권까지 쥔 이유 - 한국M&A경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSEtQWGxiQXBscHZzdm1YXzdvcWZOdkFSajh4V3UydTlrN3Q2U2JER1RfcHB4ajBqdHNZMEVPUDBsbzJNSDQzMnExcF9BTklEeXJybG9UOGpVc3RhMk1rUWNHWVByY2xDUGc?oc=5",
+  "sources": [
+   "한국M&A경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021403"
+ },
+ {
+  "title": "영진약품, 원료의약품 사업 180억 원에 매각∙∙∙잔금 전에 담보대출 갚는다 - 한국M&A경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mY0l3b2pJdHhBWHp6YlU2b3c5bFNFcHQ3N1J3VGR0bWtQRll0aVZmblpZZHE3QzI3R2ZBbmsySnNpVkJjTzlReEpCMldpcmlxT2RydUItVVBiMWN6LTZMYnpsSTUzSnN4RHc?oc=5",
+  "sources": [
+   "한국M&A경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021402"
+ },
+ {
+  "title": "\"M&A 뜬다\" 코스닥 임원이 정보 전달…11명 '200억' 꿀꺽 - 머니투데이",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZ0l5LWNYUlBfSTBqWjZIb25nN0NlLTBzX1Jfbk9LUWYwVFpEWW5URXpYcnFZQUM1S1U0aDlGT2FBejJPTm9CYWxmREhUVGpfYWcycE11X0RBWkhTQktjQmJDTE5YMWoy0gFuQVVfeXFMT0lmR2pUV2hnZkFxemQ1eUxka1pxRGFrc29rVkl3R0tfM3NDWlZnZWZwVXBHYU45dTZlQzdLYk5LSWJoT1FUNjVrMFBEejdPUklURFVwQXpuT042MWRCREc2a2tpMi1FcGJVUTZXMnc?oc=5",
+  "sources": [
+   "머니투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021356"
+ },
+ {
+  "title": "\"브랜드 육성에서 인수로\"···APR, K-뷰티 산업 재편 나섰다 - 뉴스프리존",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRWczTzRDalJpN1h4YnhpcWpETkV3YjlyNW9QYUhKbF9ZUUZKTXZQeWRpaXlseG94MFVUM2Utd2RJbk1ZcW5lNHFwSU40cXJPbjI3cXUwMkdWY2d4UE1qa1VkU2c3bTdsU1lEaDJQamhPQUk?oc=5",
+  "sources": [
+   "뉴스프리존"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021340"
+ },
+ {
+  "title": "[포토] 황선오 합동대응단장, 미공개 M&A 정보 악용 불공정거래 적발 브리핑 - 파이낸스투데이",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FWUxkQU9LV3JuOUE1a0dwcXNON2ZEVWlFcXBXNnhHdWJ0eHdFbGxxcWtDX05mQjc4ekZ2X21pSlR4akpEUldhVFQ3dGlKRU9TSjJBX3VDWTN6V2U2Skt1T01kM3JON3Y4STZLSA?oc=5",
+  "sources": [
+   "파이낸스투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021337"
+ },
+ {
+  "title": "[글로벌 특징주] 산토스, 미드오션 인수설 재점화에 12년래 최고치 - 뉴스핌",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNnpidkhDZnI5QzRWVkNYdEhPNlZreG1ZTFZuT2RPT2J3MzBJYWpvY05aUUhaM2RxeEZIcnJSZTA4eVlHMHdQYjBtVFdVRlJBeWxmN1hBbVJXVWF2?oc=5",
+  "sources": [
+   "뉴스핌"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021325"
+ },
+ {
+  "title": "유진證, 다올 인수 3천억 자체 조달…금융계열 독자 성장 포석 - www.ebn.co.kr",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HQXJ1R3hmczBYa3RaQzF1NTdjVGxVOGVQSE14ZWhGRi1rTTZzY2pYREVIOG1CUWRJbmUxMEc4OG5EbFh6YlpaUTR2anQ4TlZCUW5IUW9iWEhWcFFqbnlvZkQxVnZiTUtP?oc=5",
+  "sources": [
+   "www.ebn.co.kr"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021321"
+ },
+ {
+  "title": "범한메카텍 IPO 눈앞…오너 일가 지분거래 특혜 우려 확산 - 스페셜경제",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VbkFURXJRS1BPS0FJWDFEb1d5NDN5OEZXQ3NwNWlUczJrRG45cDRRdEFjbFo1LUE5ejVqMzJUWkY4NmpDSTNPMmt5V3BkenFoN0F4TUJxR0FFekpmRTB1MjRManlxcUZhX29wZQ?oc=5",
+  "sources": [
+   "스페셜경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021309"
+ },
+ {
+  "title": "디지털자산법 정부안 공개…지분제한·스테이블코인 논란 풀 수 있을까[비트코인 A to Z] - 한경매거진",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44aW5IeVlVbzFyaEVyNEZQVjhuZjJjU2w0NE9TQ3JUeFBtbjNQWW0tRWszY096VXVXVnBKQ2M1LWFodUZGaGFIQUlrR1pkVXhiTkdYclhsV1I5TzI0ZjctU3Z0WHNEVmpDRjI1VQ?oc=5",
+  "sources": [
+   "한경매거진"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021305"
+ },
+ {
+  "title": "김동선, 2002억 들여 한화M&S 지분 35.43% 확보…독자 지배력 강화 - 센트럴경제",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13ZHpoZ2JWby1YSmNFcWFkQ3pYY2cydnBzYXltejZuTjFmYk5rV2JFWDVpT19JVzdha3paLWdKZ1FoWXo0WjU1Mmc4UnpuckoxVVZOWllNbEZhYXFzbl9QNWhxVzQzZ9IBakFVX3lxTE1XV0xJSENfdWNMNENRcHItRTJqQkRQOEJoNGxDNjRqcVRHdjJTSVVQWVNrc2JTYkZBYTlrN3hnR1U3eU96RnlibFZhYWMyQ2FyLVJzRkJWU0pHTGVPTE1YdWIyS2RKbDAwQ3c?oc=5",
+  "sources": [
+   "센트럴경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021304"
+ },
+ {
+  "title": "M&A 정보 돌려보고 200억대 챙겼다…사모펀드 임원·가족까지 덜미 - 더팩트",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40bUdKQi1Lc1lUa2R5cVQ0XzU5bUlfM3lVVkZxRDFyX3VRazFncnJoNUVBbWdiM2NDcVJMbEdjaDVOZW9FNm11bXBtcXV4amZlYnl3TE9qcmFTZ9IBVEFVX3lxTE0xdmdlUlo5VXBXSVJsR2pHNElGSXVPWUVjX3B3ZlVjWGtiQnU4cW5zTTlIQkdaUTdoX1poc3NQYkFPN1JjWjNRS2tTVk9STldScWdERQ?oc=5",
+  "sources": [
+   "더팩트",
+   "머니투데이",
+   "비즈워치"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021302"
+ },
+ {
+  "title": "'유상증자 축소'에 '자산 처분' 행보…한화솔루션 \"한화첨단소재 매각 검토 중\" - 청년일보",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uRnNTb1pzYnZqN1VVWHd4Q3JXUlRjVWhMNndOdGhXa2dpRVlWQkVJS1RYZjFhX0dVODBFYXNIQW9ZMFJJVFJ6RmJIdTZfRFlTb0otWTJxdkpRUVV1SDB2N3FXLW5nbjA?oc=5",
+  "sources": [
+   "청년일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021200"
+ },
+ {
+  "title": "상장사·PEF ’정보카르텔’ 적발…미공개 M&A 정보로 수백억 부당이득 By EBN - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9obnlxOHcwcHdYVjVTX2FnRkg1NnBFWVhGVm9NNF9hSTRiWFl2Q29VQ04xdTM0YlVaOFc4VjhkdzRDNHhUdFhNMGdzQng3R05wUDRNNHVWX3d4OHUzQVVLZ3N0T2gtSi04RlJ6eE9QRk4?oc=5",
+  "sources": [
+   "Investing.com 한국어",
+   "www.ebn.co.kr"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021154"
+ },
+ {
+  "title": "한화시스템 딜레마···수출·AI 뚫고도 ‘조선소 매각·R&D’에 발목 - 뉴스프리존",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DVk9pbHZfSEdTT1N3QnhFbWFReTJ0X0FoUmdPMzYyVk1PaGZPNHVpcEprUzZRUlA0X1JIYVI1WHJxaE05T3ZmMFZnZjAyQlExOWNweTFCQjlMSk1qR0VESUhZelhmcFhrbW9GZGFCQUtWVEHSAXdBVV95cUxQSXdDaWVtRVU4TDUwT1hMcTByZzJ3RWNHTnJRbk9jY1BmS1V2TXpBQlpRWFlsa1NyVXh0VzdpRkFwWFVyUWo2RTNkS0hzWVhfSzljNXFRNzBPdU42bVZpSTdJcTRKdmFrTkp6Qk1qWlVvWWFnUERQcw?oc=5",
+  "sources": [
+   "뉴스프리존"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021133"
+ },
+ {
+  "title": "다올투자증권 새 주인은 유진투자증권…3002억에 인수 - 자본시장뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVGNnR24waWtkRTNfNjNzamdVenRVUGVNMi0yWG9mLVFtck1UY0xHWnM1LVhMY2FIWmRyUUE5TjNsd0llaC1Rd0EtNGVKeEQwZ1pMc094Ykp3Z3NYd1M0Um5qb3hjT3M?oc=5",
+  "sources": [
+   "머니S",
+   "자본시장뉴스"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021130"
+ },
+ {
+  "title": "유진증권,다올증권 3002억원에 경영권 인수…2년내 합병 추진 - 서울이코노미뉴스",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VaUNyOFVONzVHMEN0cGFwVEJwSFM5cUZQc0ltVC1mTlRoaEVjV00waE9LWmhSSndSeW9kdlBCTDlQelZLekdFQ2xxa2JKamZqdDRGaklSRzZMQTZnOUp4R3NVMGhlalU3b2hQVWhB?oc=5",
+  "sources": [
+   "CEO스코어데일리",
+   "Dosya Haber",
+   "PRESS9",
+   "SBS Biz",
+   "TradingView",
+   "www.dt.co.kr",
+   "www.ebn.co.kr",
+   "글로벌이코노믹",
+   "금융소비자뉴스",
+   "뉴스웍스",
+   "뉴스저널리즘",
+   "뉴스톱",
+   "뉴스투데이",
+   "뉴시스",
+   "더팩트",
+   "디지털투데이",
+   "마이데일리",
+   "마켓인",
+   "매일경제",
+   "매일경제 마켓",
+   "머니S",
+   "머니투데이",
+   "미디어펜",
+   "민주신문",
+   "빅터뉴스",
+   "서울경제",
+   "서울신문",
+   "서울이코노미뉴스",
+   "서울파이낸스",
+   "스페셜타임스",
+   "시장경제신문",
+   "신아일보",
+   "아시아투데이",
+   "알파경제",
+   "연합뉴스",
+   "이데일리",
+   "이코노미스트",
+   "이투데이",
+   "인베스트조선",
+   "전자신문",
+   "직썰",
+   "코리아리포트",
+   "파이낸셜포스트",
+   "퍼블릭뉴스통신",
+   "포쓰저널",
+   "한국경제",
+   "한국금융신문",
+   "한국일보",
+   "헤럴드경제",
+   "헤럴드경제 미주판"
+  ],
+  "outlet_count": 50,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021128"
+ },
+ {
+  "title": "“거래소 지분제한은 국가의 적대적 M&A” - 헤럴드경제",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fNTVhZkRwU28yRFhhenp3N2tnUnZYVTZkZmJQTHAxVkpQaExZLV9mTnpSOXptT1hDSlNoaGttS0FrdkZYRkl3bmZzNmRuUkM0T1EwUy13?oc=5",
+  "sources": [
+   "헤럴드경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021127"
+ },
+ {
+  "title": "상장사·사모펀드 임원 결탁해 200억원대 부당이득…당국 압수수색 - 글로벌이코노믹",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN19BV296RnNlWlBNd1B5eUxfTHVYWGNENTZORkZQejVkV09OUnFvM1l4SEJMcjBfUWUwUjB1Zll1UUd5NHM1M0NXVTh3aE8ydmg3VzhJYjhlRWVvcUxlQkpsX0dReDVGT0tvYWFsQW5iRzFCbzg1aTdrQTJwdVFQbjc1a0syX0d4?oc=5",
+  "sources": [
+   "글로벌이코노믹"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021112"
+ },
+ {
+  "title": "조 단위 수혈부터 깜짝 M&A까지···중형 증권사 불붙은 생존경쟁 - 뉴스웨이",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkEzeFRXUlZteW5aZFBaek9Vem1UMGpVZm85ZFFIOTkxYkFxYXFLdmdBSTEtTDZMWEI0LTI4S28wUkZfNFZaWVhPUTZPTzFUcWh2YU5nWERDM3ZwcWkzY0hSQW85ZHd0c0E?oc=5",
+  "sources": [
+   "뉴스웨이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021108"
+ },
+ {
+  "title": "삼성생명, '외부 M&A 전문가' 수혈…해외 영토 확장 잰걸음 [fn마켓워치] - 파이낸셜뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTTl0dWMxeTR3V0k5Q2pLaDJQenNDRWZzTjVPc2pySzRRT3pfQUlmTVkwUmpmMGZvWlRZYkpHTUpwbTVpbElkRjNfN2NSYXdtaGtQOHlhdGsyUQ?oc=5",
+  "sources": [
+   "파이낸셜뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021107"
+ },
+ {
+  "title": "대한항공은 이전, 알리·리멤버는 제한… M&A 변수 된 ‘고객정보’ 활용 - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcklFNGh2d0NNTHZHejBtT3owcmQzTnB1eFlYWUFhYll3Ri1zNXpCUk9JZnhBNXBILXM1SmxJT09vUTVuR2gyek96YTk5TWtaYm1QVXdDOElYc3M4Sjc4c29WbDlxa3lQa2s3RkhvT0xWbERoa1JULVN1eVdjMTAzWDJkMNIBlwFBVV95cUxQbG5VV1laNXJvSV9XbThIS1NWUkQtbDFhb09iem16OWVkQlhlN1BnWHVaNkozU0o3UUItczd6V0dBamhTWTNfdzFQY0xjVjh3c3FIOE1fUF9CQmttWjltWDcxa2ZsUlExRmo1TEpDUjh1VXFJUXdVTGVaY3NSelAyYzV0SVVsajBGcWtBUDJLdGhFY3E4MG5J?oc=5",
+  "sources": [
+   "Chosunbiz"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021106"
+ },
+ {
+  "title": "테슬라·스페이스X 합병 급물살…최대 쟁점은 '주식 교환비율' : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWpkYzFLQ1lSdHVOQklnSkVGT1BWRnZuN0Q1SC0zY0tDZmhyYzlSaFp0LXZIeWxLRVpqODRreVJZRGx0RnM5U25LLWV0Rm9PeGw2bkw1V2JPdFYzR0Z5SjZpaWE0UmxIVjc2eFhPTURKM29NRUZCX0ViTFp4ZUdZZ3Y3dUM5OGVEMVZfcUZtUQ?oc=5",
+  "sources": [
+   "Naver Blog",
+   "딜사이트"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021104"
+ },
+ {
+  "title": "M&A 꿀 정보 공유해 200억 챙긴 금융 엘리트…내부자 카르텔 적발 - 한국일보",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByZ0dYMXRscHBsRmJpSmxCSEZ6WVg4czZuWVRxaGwyX2pzalZ0bWJ0aHAtZ0lRbjRiN0JSZkV0SmNlZjEwdnU5UHF4aHdCYmJka1ZuX21uVGN3Y1k1RUJ6Y0xSZUtwbjRmRk51RTVHM2FpSjjSAXNBVV95cUxQcmdHWDF0bHBwbEZiaUpsQkhGellYOHM2bllUcWhsMl9qc2pWdG1idGhwLWdJUW40YjdCUmZFdEpjZWYxMHZ1OVBxeGh3QmJiZGtWbl9tblRjd2NZNUVCemNMUmVLcG40ZkZOdUU1RzNhaUo4?oc=5",
+  "sources": [
+   "한국일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021104"
+ },
+ {
+  "title": "[THE COMPASS] ‘다올투자증권 인수’ 유진투자증권, ‘비정상’ 경영권 프리미엄…소액주주 배제 - 한국금융신문",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82Q3JPX1Z6c2U2NW5COTM4TEM0Sktrd0tSNjFlZllSWGtoTlZsUDhobG1yRWNSbG43QThneGpFLUYxQTBnWnYtSDJ5T0h2YTZMUFVQd24yMXNOV3J0OWtNanhuWnhuWVFlRU12U3djMW5kR3FrMzRfUG1ma1g?oc=5",
+  "sources": [
+   "한국금융신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021103"
+ },
+ {
+  "title": "M&A 미공개정보로 200억대 부당이득…합동대응단, 11명 수사 - 조세일보",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nN042MHFXMzB0M2hlSU82dHNWSHlxVk15LWl1V2F4WXZ5ZWFSVHl1UFFlTFpsVjFjeVRYaU1OMTJCQjBmeUNHaFBwX2tka3pNWndMZ3dCOVJ3THM5TWU2aEdIVEptcVFpTnBxVjV2dw?oc=5",
+  "sources": [
+   "BBS불교방송",
+   "CBC뉴스",
+   "kmnanews.com",
+   "news.bbsi.co.kr",
+   "sisaworld.kr",
+   "금강일보",
+   "뉴스웍스",
+   "더팩트",
+   "데일리굿뉴스",
+   "동아일보",
+   "매일일보",
+   "아이뉴스24",
+   "연합뉴스",
+   "인포스탁데일리",
+   "조세금융신문",
+   "조세일보"
+  ],
+  "outlet_count": 16,
+  "first_seen": "20260929",
+  "last_seen": "20261202",
+  "pub": "202612021100"
+ },
+ {
+  "title": "미공개 M&A 정보로 주식 사고팔아…200억 부당이득 11명 적발 - BBS불교방송",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91bWpKQklpUHVhcVZNQ1JNSENYcE1yVHFFc0o1U0VCSmRaWnFSX0Rwci1talBobldXTjVLMzNTT3lXbkY3Tjh6VW02c2RYNUFqamh0c2YwWDhLS3Vva0YyZEVoYWFuUEw5V3lB?oc=5",
+  "sources": [
+   "BBS불교방송",
+   "금융소비자뉴스",
+   "한국일보"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20260929",
+  "last_seen": "20261202",
+  "pub": "202612021100"
+ },
+ {
+  "title": "금융위·금감원·거래소 합동대응단, M&A 정보로 200억 챙긴 혐의 11명 압수수색 - 서울경제TV",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ODBaSnpjSW55T25jeWs2bV9TTlM0VGdGeUxLdTNZdWJYOVB3SlpiRjZJZ21hNk85OVpleWtWdzI5UHo5SEpfbkg5WU5tVXFWeDJ6bkpMN2pJN3owMDFQXzJVSm0?oc=5",
+  "sources": [
+   "서울경제TV"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021100"
+ },
+ {
+  "title": "상장사·사모펀드 임원 M&A 정보 빼돌려 200억 챙겼다…합동대응단 압수수색 - 주간한국",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81TWJBaHJuTVN3MV9lMy1sQXoyd295cVl3MjNCSTZKWmpvd3h0NHpkZlByM05WekM3VXVEdm1UYlNmUVpsVndTSE1VRWh4X1NwQ2xfclFxRzBGQU5iLV9sY2VVN0NmVDBnTlFaNHRyUW3SAXRBVV95cUxPWV95akgtaFZHd29KTk5EVzhWaVdob0FHSlAwOUVZdTJERHRpWEFuemhqdTZ5WEJZbUs2MUwtTDAyRVBoWm5UWW9TQzV6NFBDb1pib0ZyemRkSDlFZHRWVU9rd2VJMnNxNlVVdkhYSUNWNWVNcw?oc=5",
+  "sources": [
+   "주간한국"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021100"
+ },
+ {
+  "title": "주가조작 합동대응단, 미공개정보 이용세력 소탕...이번엔 PEF 잡았다 - 스마트투데이",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaWJmeG5SblZuS1hmX1lTN1pTNmZnMWJrZnROdV9tZk5fTllQWUhQTEQ4SGhaTTVnbkhrdEtBaHoxY1Q2RGVpZkd0STd1S25lbEwwTFpweDNxX29oVzM0?oc=5",
+  "sources": [
+   "스마트투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021100"
+ },
+ {
+  "title": "[티맵 M&A] 새 대주주는 데이터로 어디까지 알 수 있나 - 블로터",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qcDluNS0tSmxZcGdzbm13enFhbXVvZ3pPRUY5OWlzNXBHYjg5dDQ5SVRmZkplUGhQUDYxUkhWSW1oWlUyR2ZNTUdYbEVPaUVaRVdrMzlyUU1fSDVFaDZoXzQ4MkdOOUpm0gFsQVVfeXFMTXc0S2NtYVI2R3hyRGxHUF9iWU9jR25wdjhnRGluSDJXdWh2bk8wc0lCQTFNbkUwRzFSNEdHUDN4VEh1OVNwSXNXQnJsWVB2WjY5Y1lkY0NaRXZNOXFmLW9WUUFSQ01xbUw1dTBl?oc=5",
+  "sources": [
+   "블로터"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021055"
+ },
+ {
+  "title": "[초점] 영업익 88% 급감한 삼성전자 DX…‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이 By 알파경제 alphabiz - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dFRpMkRBaU9Xb2F1UGFRNkV5V0ZONlc0VVpFVFJ2aFViZEd4OVZqQlEwZmdFYUtneERVcENZVG5GY01lejVrcXk4SXJZNk92Rld0cGtobExVajE3X3poRjNXRV90MWQ1Vk1PeTktTk0?oc=5",
+  "sources": [
+   "Investing.com 한국어",
+   "알파경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021052"
+ },
+ {
+  "title": "인기협, 가상자산 거래소 대주주 지분 20% 제한안에 공식 반대…\"사실상 강제 매각 압박\" - 와이드경제",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jcHZUWl84XzgzVERJb0hud0xMNVQtMEVwQWZtTG1aQURRNE5ONHVqOHhIX2tOU2lzUU5PcjNrbW53VmJkZUVFaVlLRDlWbi1qTlNNaFlIOTVzNDFCZ3psZmdUcmQtOUxDQ2hDYQ?oc=5",
+  "sources": [
+   "와이드경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021047"
+ },
+ {
+  "title": "유진투자증권, 다올투자증권 경영권 확보 나서…3,002억원 투입해 합병·자본 확충 추진 - https://www.thedailyeconomy.kr/",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWkNKaXhaQ1ItZ2J2XzRmdGpPODFyb3lKZ1RQZmNCVWt3cnR5SUxUU0FacHdBc05xTW9Cem14c0dFNTdSM2dNZ3JadmxoeXJJSzgxc21LWGtBb0J1X1o4eEZ5eXc5WVdJWVZkd0Nkbms?oc=5",
+  "sources": [
+   "https://www.ppss.kr/",
+   "https://www.thedailyeconomy.kr/",
+   "직썰"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021034"
+ },
+ {
+  "title": "유진투자증권, 다올증권 3000억원에 경영권 인수...2년 내 합병 - 조세일보",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzemloZ3h0S2Y3YUhEVThsdVNPb04tQ25TME4zZkdYaUlDVHFKYzhIbmg0MnY3SlpCOGc4aE9Ocm9OLURHajFtMFZGdnhjOExrbDlPWDNTNktrZHlKdGxr?oc=5",
+  "sources": [
+   "SBS Biz",
+   "TradingView",
+   "뉴스웍스",
+   "매일경제",
+   "비즈니스포스트",
+   "서울파이낸스",
+   "스마트비즈",
+   "스페셜타임스",
+   "시장경제신문",
+   "이코노미스트",
+   "이투데이",
+   "인베스트조선",
+   "조세일보",
+   "코리아리포트",
+   "파이낸셜뉴스",
+   "핀포인트뉴스",
+   "한국경제"
+  ],
+  "outlet_count": 17,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612021030"
+ },
+ {
+  "title": "다올증권 매각…회장은 1만3007원, 주요주주는 5511원, 일반주주는? - 비즈워치",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUVVNYXNoY29Fel9acV9tQWhpNVZMenJUUTVpNFNNdVlmSU5ka0hmVlpGNy1DanVRT1JsbGJ4VEtPUkJpLUlTcy1CSlhobjZCdkdoX3g0aTFiOERUYi1KcWw5b21ySW91MUE?oc=5",
+  "sources": [
+   "비즈워치"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021029"
+ },
+ {
+  "title": "[유진+다올증권] ① 합병 땐 자기자본 15위 도약...현대증권 도약 모델 재연 By FinancialPost - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sa3VZaDJKZ18wUmxPUFBPZURJUTVURmdfV3phY2RPWE5BV1U4bHdoMEV2anpObnYyZmg1cTA3Vjcwejk3aXlIZkUxNGNuRWhpbi1xWEVlRVUzX1F3ZGpPWWdmQ3FWbm1rSWVJOFFub24?oc=5",
+  "sources": [
+   "Investing.com 한국어"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021023"
+ },
+ {
+  "title": "[더 보스] ‘M&A 황제’ 이랜드 박성수 회장의 야망 - JTBC",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fYnFIdTNIUUlEdVhrMy1wdEJRMUt0RzItd0FXMmRUakFzU2lLQ0JjMzBReWpHN0FRQ20zNnh2bjRLQ3NLdVVEazl5SWdueWpZYTRyWQ?oc=5",
+  "sources": [
+   "JTBC"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261111",
+  "last_seen": "20261202",
+  "pub": "202612021020"
+ },
+ {
+  "title": "Tsingshan 팔라듐 알루미늄 제련소 Weda Bay의 대부분 지분 매각 - IDNFinancials",
+  "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2pHX1BpWjJwenB4ak11NVZJdkQ1eURHTHR2RHpMTUlWaENHeUJNYlV1X2lVNmdLN0J0QTQzcG05ODFHc0FuNXNYUUNCTFBVY2dJZjhSb256VGdSVkNmRlpPTk5LalEtb1JGNHhFVzlVdGpjaWNQX09ZN1ZmVGJUbkZhREpqUnhTMzROaFpjMGFaa0MzWGdidHpuZ05yMndIV0MwT3FvSzNFdllsbW8yMDdEa3NiNDhjZTdVV1JrOHVxWXBCNmpFUGNfeWFsbjNGMG5Fd0N1ZWtSV2MwMzJjQ2tZaHg3MFBDbXM5TEUzei15Tm9vVl90WmRNRVRrSzBHcjlKZk9KZzJsNmNEcFF5cU5SOTBxaS03aWRzbU9YTmlJM1JMN1duYXdqN1gyRk5CSWFGZkNZZXBSMVd1bWRYZkJmMGZPY3NUbVI3VVZkbw?oc=5",
+  "sources": [
+   "IDNFinancials"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612021000"
+ },
+ {
+  "title": "트랜스오션, 발라리스 인수 완료…'시추 공룡' 탄생 - 해양통신",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoclpEVE4ySjNsMFRfZ1FPM3NJVGdwbkFjMGpBMEp4RjJRX2JtWjB3bEJtWlFQNTBYeGlTSXdLZmlEY3VwVFp0MnlWUDlobXp1cDNnWjEwbm83bnc5V2YyVQ?oc=5",
+  "sources": [
+   "매일경제",
+   "해양통신"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612020952"
  },
  {
   "title": "유진투자증권, 다올투자증권 지분 50% 인수…자본 확충·비즈니스 경쟁력 강화 - 자투리경제",
@@ -60,15 +878,27 @@
    "파이낸셜투데이",
    "파이낸셜포스트",
    "포인트경제",
+   "포인트데일리",
    "핀포인트뉴스",
    "한국경제",
    "한스경제",
    "헤럴드경제"
   ],
-  "outlet_count": 50,
+  "outlet_count": 51,
   "first_seen": "20261201",
   "last_seen": "20261202",
   "pub": "202612020833"
+ },
+ {
+  "title": "[다올證 매각] 형평성 이슈 '돌출'…이병철 1만3천원·일반주주 3천800원 - KB Think",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwLXZWTm44d05fR2xlWEE2S2lwVHl2TkljdERBOGQxd1lLeFFNeUZtY2NTWEQ5MVJlbHAyaDNEbVRZRU1JSUZOMU0yckk5X2ZkUHdpSHI4VXc1T1lsZnFpYWUxNFU5WVpYQ042R1IyM3Fydw?oc=5",
+  "sources": [
+   "KB Think"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612020829"
  },
  {
   "title": "[다올證 매각] 자수성가 신화 쓴 이병철…부동산금융서 증권업까지 - KB Think",
@@ -82,6 +912,17 @@
   "pub": "202612020828"
  },
  {
+  "title": "[다올證 매각] 의무공개매수 '50%+1주' 허점 드러나…일반주주 소외 | - 연합인포맥스",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41aDBKbC1Ob0FaOWlUbUtVbFdCMmtIZ3hDa2lPVXdJc1lZYUNmT3BOdWZVTXlKM3RaZUlBWERPbF8wcXBiOWdVa19Kb0FLWVJFZndCMHdJdmp6T1RpR0x2bWs1bHRuWF9kcmdvNlo5WlNSa3hs?oc=5",
+  "sources": [
+   "연합인포맥스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612020824"
+ },
+ {
   "title": "[단독]'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다 - 아시아경제",
   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRhMXB1Wmt1TWVyNFBzYzFudmJleDBUVHJCLURoRjdVbGhOY1BhcE9uWGRqLWx4RXVZTTNyQXlDRWktYzhwQnNBQjdTSzdSTGQ0cERjZmg4M2lNQnZiNw?oc=5",
   "sources": [
@@ -91,17 +932,6 @@
   "first_seen": "20261202",
   "last_seen": "20261202",
   "pub": "202612020818"
- },
- {
-  "title": "삼성생명, 글로벌사업본부 신설…해외 M&A 채비 - PRESS9",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVUE4anE5TTFCQldlamFqZDlKblQxSTd6ZzJySElMYVlaaEVSdFlrczlhcGxBTktZY29jLThZUnFBbGF6SV9Scm9PYmlCQ3hlXzc1M2hiajl2Y0ZpSVB4cFA2MUQ?oc=5",
-  "sources": [
-   "PRESS9"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612020817"
  },
  {
   "title": "[금융 HOT 뉴스] 유진투자증권, 다올투자증권 지분 50% 인수 계약…3002억원 규모 - 비즈월드",
@@ -216,6 +1046,17 @@
   "pub": "202612020708"
  },
  {
+  "title": "블랙버드, 클리어레이크 지분 800만주 매입..4억1400만 달러 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aR0tDY1REZFdhVmFKNDhfVVRHYkJlVGF5M0pIRTlYVUpGbW9MZ2NxaU9MUUMxc25mSkcwcS1XUUNuYmNLYkRBNnZSOS1oT2hlX2c?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612020704"
+ },
+ {
   "title": "공식 없는 합병, 이사회가 할 일 [김앤장 금융·핀테크·가상자산 인사이트] - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HTDFGMGNqSlU0aldhMnNRalh0VGVjdTJpQnZEWkNUV3JOZVFaNkZfQmZuNU5US0cxdEpKNlBINkdhbldHZXNiWEUzOWtUaTdSMHZabg?oc=5",
   "sources": [
@@ -284,6 +1125,18 @@
   "pub": "202612020633"
  },
  {
+  "title": "사이빈, 보통주·워런트 공모 추진에 지분 희석 우려 부각 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83dVZEYklBcHpOTUhBd2g2Nk00YnY4R2pucndNcnFDOWktX0JENk9UV3hhWDB0UlE4d21jNE80MmVPWnNTYWpadTlYd2dHaFY1TWc?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261120",
+  "last_seen": "20261202",
+  "pub": "202612020621"
+ },
+ {
   "title": "보스턴 사이언티픽, 페넘브라 인수용 30억달러·42억5000만유로 채권 발행 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sbms1aU9QdTE3TlA1MXlWcmZPN3J6QW5OeEdhcTZLdlg3RW1ZTzRBTU9zVHNvV0VWUmE0N3FZSFhWMXNMRmxfRXpxSFRnMWRoWlE?oc=5",
   "sources": [
@@ -323,11 +1176,12 @@
    "빅터뉴스",
    "생생비즈플러스",
    "스마트투데이",
+   "신아일보",
    "연합뉴스TV",
    "포인트데일리",
    "한경매거진"
   ],
-  "outlet_count": 17,
+  "outlet_count": 18,
   "first_seen": "20261201",
   "last_seen": "20261202",
   "pub": "202612020613"
@@ -353,28 +1207,6 @@
   "first_seen": "20261202",
   "last_seen": "20261202",
   "pub": "202612020605"
- },
- {
-  "title": "사이빈, 보통주·워런트 공모 추진..인수단 15% 추가매입 옵션 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXMllNZ1NUTHNQS2FvWXQxWS1DSTdMamFKeVh4eFJGb1NQOElfelF5RzRQSXgzQktqVFJxcVlUNVVIaVBCUndhQ1NWdjcxMjQxWFE?oc=5",
-  "sources": [
-   "매일경제"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261120",
-  "last_seen": "20261202",
-  "pub": "202612020604"
- },
- {
-  "title": "가상자산거래소 지분 20% 제한 추진…매각 부담 커지고 M&A 위축 우려 - 뉴스핌",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRTlxUHJ5aGVMdVRnQU8zRXRUano3LXg2dHA2Q1VmaUtjempLdlZWMlByV3RwWlFtSTA4V1UtU0QxQk00NlFZamowWUxHZkJaVDR5cWtyMDhQOWF5?oc=5",
-  "sources": [
-   "뉴스핌"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612020600"
  },
  {
   "title": "[단독] 美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다 - Chosunbiz",
@@ -436,9 +1268,10 @@
   "title": "[김대호 인물] 머스크 20% 프리미엄?... 테슬라+스페이스X 합병 - 글로벌이코노믹",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTQ4TUREYnZjM2swOE1HbnNnaFA0QkJVQms3VW9oV1BTemFjaW9qRTYwNzYzaks5QW1uRDdueXh6NXUyQmZnN0JhSkVyUFpYRXBUT0JzdFl1T1ZIRDdHOTNWZUtTLXBQSE90NlRXTml0YkhXbVVLSEhydGV5a3E5SlM4TW9TYTQ?oc=5",
   "sources": [
-   "글로벌이코노믹"
+   "글로벌이코노믹",
+   "초이스스탁US"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261202",
   "last_seen": "20261202",
   "pub": "202612020348"
@@ -660,6 +1493,18 @@
   "pub": "202612012227"
  },
  {
+  "title": "IRON HORSE ACQUISITION I, 합병 대상 ELECTRA AI 배터리 모니터링 출시 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Sc0FuTUtlWDJiQnpNdXpEOTRfampzeW1MakV0Ul8yVnRxWFp3T1VINW9hakk0RUl5eXBxQ0VTbDB2a0pRZXZKNlFLZzYtRXVuYlE?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261103",
+  "last_seen": "20261202",
+  "pub": "202612012158"
+ },
+ {
   "title": "이쿼티 뱅크셰어스, 링컨 뱅코프 인수 완료..자산 91억달러로 확대 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yOFBCLV95NERITk82VXBrRVlZSXJZWEN1ZWxsakVqZnNiNFdVdFNtbEdNOUpmRXhpVGcwckxaN0Q2SWh1NTdia1BwbHFxNXMzNkE?oc=5",
   "sources": [
@@ -730,23 +1575,6 @@
   "pub": "202612012040"
  },
  {
-  "title": "포스코홀딩스, 자회사 지분 매각대금으로 2,500억 원 자사주 매입 - 스틸데일리",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MRGNwVkpOQjQ2bl81eDBpRlRaOGNDR1ptelBjUVN4bkFFWWxHNV9kMThFT1g4MGpJRG1qbVZNaGRVa3pNY1N4MGw4UTh5Vmp0RVNVSUNwdXY1WmdObS1aazhfSmJpLXlaWFlndHA2a0Q1U3Zy0gF0QVVfeXFMTUxEY3BWSk5CNDZuXzV4MGlGVFo4Y0NHWm16UGNRU3huQUVZbEc1X2QxOEVPWDgwaklEbWptVk1oZFVrek1jU3gwbDhROHlWanRFU1VJQ3B1djVaZ05tLVprOF9KYmkteVpYWWd0cDZrRDVTdnI?oc=5",
-  "sources": [
-   "뉴스웨이",
-   "더트래커",
-   "매일일보",
-   "블로터",
-   "비즈트리뷴",
-   "스틸데일리",
-   "직썰"
-  ],
-  "outlet_count": 7,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612012030"
- },
- {
   "title": "텔릭스 파마슈티컬스, ITM 인수안 주총 상정..선지급 16억5000만 달러 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tVjFNV3pXbW5paUdaV3ZUWmN4elEzZmgtMWJYclo0eTJ5NnVmUVBjckJxTjNTR2hVZTY1cjBXN2R1SWhxczB4XzBuMlplSEtTV1E?oc=5",
   "sources": [
@@ -815,80 +1643,17 @@
   "pub": "202612011929"
  },
  {
-  "title": "유진투자증권, 3002억 원에 다올투자증권 인수…2년 내 합병 추진 - 한국금융신문",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zRHVMaHlyVzBLVTBELXU0WnpESFFLSEkwMW1YYkRWNFZVaHQ3eG1iaWswNkhUcUVERkJGM285RVcwTXhGYk1USmxKb214TlVkR1htRlh6ajZSc241MG5WRERLUlpvUE1JOXY2NjZicjFJNFcyTU1mdXlFckM?oc=5",
+  "title": "포스코홀딩스, 계열사 지분 팔아 주주환원 - Daum",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YV2EtQTZjRFgxckExRHpqVnRoNmZTNzFSRE1FRXJwU1NQZk5MWHlNSWE3SXhfQmRGSHNjVzZLV0Z5VWhna3VpajRkUQ?oc=5",
   "sources": [
-   "CEO스코어데일리",
-   "Dosya Haber",
-   "PRESS9",
-   "SBS Biz",
-   "TradingView",
-   "www.dt.co.kr",
-   "www.ebn.co.kr",
-   "글로벌이코노믹",
-   "금융소비자뉴스",
-   "뉴스웍스",
-   "뉴스저널리즘",
-   "뉴스톱",
-   "뉴스투데이",
-   "뉴시스",
-   "더팩트",
-   "디지털투데이",
-   "마이데일리",
-   "마켓인",
-   "매일경제",
-   "매일경제 마켓",
-   "머니S",
-   "머니투데이",
-   "미디어펜",
-   "민주신문",
-   "서울경제",
-   "서울신문",
-   "서울파이낸스",
-   "스페셜타임스",
-   "시장경제신문",
-   "신아일보",
-   "아시아투데이",
-   "알파경제",
-   "연합뉴스",
-   "이데일리",
-   "이코노미스트",
-   "이투데이",
-   "인베스트조선",
-   "전자신문",
-   "직썰",
-   "코리아리포트",
-   "퍼블릭뉴스통신",
-   "포쓰저널",
-   "한국경제",
-   "한국금융신문",
-   "한국일보",
-   "헤럴드경제",
-   "헤럴드경제 미주판"
+   "Daum",
+   "뉴스웨이",
+   "더트래커"
   ],
-  "outlet_count": 47,
-  "first_seen": "20261201",
+  "outlet_count": 3,
+  "first_seen": "20261202",
   "last_seen": "20261202",
-  "pub": "202612011858"
- },
- {
-  "title": "\"자본 확충·사업 시너지 가속\"...유진투자증권, 다올證 지분 50% 3002억에 인수 - 이투데이",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oMUcxSUhTSzkwWVdNYzJnd1dGaXR1VzJRTC14UUpWV0VjblEzbTlKanFCTHNYb0Y0NXNMeExWQm4yNjVqMlBpc29oVmc5RGFOMkVZeQ?oc=5",
-  "sources": [
-   "뉴스웍스",
-   "비즈니스포스트",
-   "서울파이낸스",
-   "이코노미스트",
-   "이투데이",
-   "인베스트조선",
-   "코리아리포트",
-   "파이낸셜뉴스",
-   "핀포인트뉴스"
-  ],
-  "outlet_count": 9,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011832"
+  "pub": "202612011845"
  },
  {
   "title": "[오케스트라PE-KMCT M&A]① 고베제강·미쓰비시가 세운 日 동관기업, 오케스트라PE - Daum",
@@ -914,6 +1679,19 @@
   "pub": "202612011820"
  },
  {
+  "title": "유진그룹, 다올투자증권 인수…합병 땐 자기자본 15위 도약 - 딜사이트",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaSDV4M1VkU2JaTmhVRHp4dUE5dE95RmtqQzM2OXppeE1IbFF3dy15R3BNblBnR1BDUlZFaERoLXJOVm1mS09oRDlWbllBU2c?oc=5",
+  "sources": [
+   "딜사이트",
+   "생생비즈플러스",
+   "한국경제"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612011819"
+ },
+ {
   "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xVXUteU5uRnZ0cktTckNOejBRdlNTTC10aFhvMjZRQ3BLU3dpZ2VuM0doRVYwV2lCQTA2c0JPMnhYMHBWOUE?oc=5",
   "sources": [
@@ -926,6 +1704,19 @@
   "pub": "202612011818"
  },
  {
+  "title": "유진그룹, 다올투자증권 인수 추진…자기자본 2조 증권사 탄생하나 - 한경매거진",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxbXJiM3pxSHBWYTFGNW05WEY0ZzRyNmo5cUJYVnJKM0FndjBZT0VhTm5IQlFJcUlvSzRCT25qRlpVX2oxZ1lYcGZTSC1rQjVQVWxmeklKRE9BWDZZMTVmOUZzZ0NLQ21XNmJ2TQ?oc=5",
+  "sources": [
+   "IT조선",
+   "디지털데일리",
+   "한경매거진"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261201",
+  "last_seen": "20261202",
+  "pub": "202612011812"
+ },
+ {
   "title": "중기 M&A 성공하려면 인수 가격보다 오너 신뢰 얻어야 [기고] - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaS0FlX3NMUXhBeXFnd1U0X1Z5OEROVlpLYVltdzRkb1o1ckhzWnhyVmdSdmluUl8tY0MxdzUyUjdNcXhIMTdvZ3kzTzVHZDNOTVZWOTdR?oc=5",
   "sources": [
@@ -935,19 +1726,6 @@
   "first_seen": "20261201",
   "last_seen": "20261202",
   "pub": "202612011755"
- },
- {
-  "title": "유진투자증권, 다올증권 지분 50% 인수…2년 내 합병 추진 - 한스경제",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ajg4QTUwb0pYZGh2TkhVelk5QkxTV080Wlg0SDFsX282RkRSVnZ2VTVQWmlNbk5BVkEyMDQySHlLaWVEdk9EYlJjMVQzQ1VRWDYyd2VITVBGZDRqQU0wTFZjUmFQdmU4U1ZnWXkxWdIBb0FVX3lxTE10ajg4QTUwb0pYZGh2TkhVelk5QkxTV080Wlg0SDFsX282RkRSVnZ2VTVQWmlNbk5BVkEyMDQySHlLaWVEdk9EYlJjMVQzQ1VRWDYyd2VITVBGZDRqQU0wTFZjUmFQdmU4U1ZnWXkxWQ?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓",
-   "한스경제"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011748"
  },
  {
   "title": "2026 베트남 M&A 포럼: 가치 재정립, 미래 창조 - Vietnam.vn",
@@ -1295,6 +2073,18 @@
   "pub": "202612011644"
  },
  {
+  "title": "유진투자증권, 3002억원에 다올투자증권 품는다…합병 추진(종합) - 마켓인",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TeEFvZERZVmZReHpKaGdRNFFya3VVcFZCWEhnUlBHU1pkNlpZcE1ELXFvWWFuN1dlVWdKUV9IcGFldGhSMnM3V3Z6dENkT2ZWby1hWWp1VjZmTnZxX3VPNWZEQXFod2xFQnBfVG16VkRJQQ?oc=5",
+  "sources": [
+   "글로벌에픽",
+   "마켓인"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612011641"
+ },
+ {
   "title": "어드벤처, 한국 타이드스퀘어의 전 주식을 3.57억 엔에 취득 예정｜연간 거래액 800억 엔, 영업적자 18.76억 엔의 여행사를 왜 인수하는가｜モリタマナヴ / M&Aニュース解説 - note",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HOGVlRFd1UW1CR3plTXd5MGoxdWlyblhtTVp1YTI1QmRMM25LRGxfQ0JGS093QndhTTBmbk1rQlQwZ2Q1QnFaSmc1azdSeEZodTN3ZWFGS1I?oc=5",
   "sources": [
@@ -1381,17 +2171,6 @@
   "first_seen": "20261201",
   "last_seen": "20261202",
   "pub": "202612011624"
- },
- {
-  "title": "다올 품는 유진증권, 3002억원에 인수 추진 - 머니S",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sbExJRG03WGlsclIwR1VnY1h4TEp4aVlSZ1lkVnRGd3J2WThIc01pVTF1cTFXTE52clJxdVZsRW90TDNLSnE2a3hGNi1kbmo4ekkyWnRvXzlFV2JUTkE?oc=5",
-  "sources": [
-   "머니S"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011617"
  },
  {
   "title": "디지털자산법, 지분 제한 암초에 공청회부터 삐걱…1월 입법 ‘안갯속’ - 블록미디어",
@@ -1510,18 +2289,6 @@
   "pub": "202612011524"
  },
  {
-  "title": "유진그룹, 다올투자증권 인수 추진… 증권업 몸집 키운다 - IT조선",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XNTh5OE5hNnN6ZUVESldFVEc5R2ZvT3FyRVA5d0F5QWRqcWM2eXlTOGRNb3p0RVdPZEpMY1E3ZzFZSTVCS3E4dUZGN2EtUVlkT0hkUDQxREJQMlJBWVVHOXQ0aFlOUi1JRUJaOG9MVUZpSHpE0gF0QVVfeXFMTVc1OHk4TmE2c3plRURKV0VURzlHZm9PcXJFUDl3QXlBZGpxYzZ5eVM4ZE1venRFV09kSkxjUTdnMVlJNUJLcTh1RkY3YS1RWWRPSGRQNDFEQlAyUkFZVUc5dDRoWU5SLUlFQlo4b0xVRmlIekQ?oc=5",
-  "sources": [
-   "IT조선",
-   "디지털데일리"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011521"
- },
- {
   "title": "흔들리는 트럼프 미디어, 10억달러 부채 상환 위해 결국 비트코인 매각 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BMWtUZGFBdVR3RkRiRU9zTXJ0bzRBS1N3SzRxaGpRbHJBY25iY3dEc2prQVNOTFhwSGFwcDVRcnFoYnFwTE1Yc1d6aFlnYVpjZlE?oc=5",
   "sources": [
@@ -1543,6 +2310,17 @@
   "first_seen": "20261102",
   "last_seen": "20261202",
   "pub": "202612011518"
+ },
+ {
+  "title": "자회사 지분 팔아 주주에게 돌려준다…포스코홀딩스, 2500억 자사주 소각 - 한경매거진",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTVpEcUJoaXpiUkJTSlQ1ajB2TEdzdnE1MnFRNm1WVHBRVnVyc1d0enhhZXlpMGdaQUQzMG1jb3c1M18weVdXTkV5RWhCQjhiR2RVcmtWeEV6SUVROVktMWdKZFdPOU5qTGJRUw?oc=5",
+  "sources": [
+   "한경매거진"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261202",
+  "last_seen": "20261202",
+  "pub": "202612011517"
  },
  {
   "title": "[마켓인]유진투자증권, 다올투자증권 인수 추진 - m.edaily.co.kr",
@@ -1651,7 +2429,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261201",
+  "last_seen": "20261202",
   "pub": "202612011356"
  },
  {
@@ -1790,17 +2568,6 @@
   "pub": "202612011144"
  },
  {
-  "title": "테슬라·스페이스X 합병 급물살…최대 쟁점은 '주식 교환비율' - 딜사이트",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xQUFjdkduYk5ZZlB1TjdVVEFRMVhPbUNRZjF3cFYwNThmV0RxYmJJR0V2cmtJR1ZyVDhZM3l3NHk3eUJFVmxuX1R3cVp5Y1k?oc=5",
-  "sources": [
-   "딜사이트"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011143"
- },
- {
   "title": "본업은 ‘허리띠’···오너 지분 거래로 엇박자 난 SM그룹 ‘내실 경영’ - 뉴스프리존",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tRGhfS0M4eTVrcXhiOXFVamtfRzZSRFAwRW9TdVJ5Wld2eUZhVTBHR1l6bTZTU1pDVW16akx0SEFySkpHTjdJVWFQYWhSR242U2pMaDFJc1N6aU9mS1lfUXJmd2IwX2Z0N1VQOFNwSWFpVmfSAXdBVV95cUxQNGM2Q1ZIemNYZDVMQXctSkZ6a01JTGlEdy1EZU5rUUpwT2tOeFZMRTUyMGo5d0dlckJOQ0lwd1Z4MzhHT3czWkFyQ21QSWxKNWRMU2hZUExZTEFwTmg3QXRzXzF0eVlJNWgxU2MyWHBJczVlVTVwQQ?oc=5",
   "sources": [
@@ -1885,7 +2652,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261201",
+  "last_seen": "20261202",
   "pub": "202612011013"
  },
  {
@@ -24559,18 +25326,6 @@
   "pub": "202611122210"
  },
  {
-  "title": "IRON HORSE ACQUISITION I, 합병 대상 ELECTRA AI 전기보트 E1 3년 파트너십 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IVUN1SGVTa0pMMnNaNVA2Snhkc1dxWWU2aEplZGlJXzlBWWU3cjc3WGJObHFzTnhIRm52QkRieVFoSHV6V3lXcmY1ZlBUU25idkE?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261103",
-  "last_seen": "20261114",
-  "pub": "202611122158"
- },
- {
   "title": "블랙 스페이드 III, 아스트룸 합병 후 프로포마 기업가치 10억 7750만 달러 제시…IR 자료 공개 - 데이터투자",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85NWo4dWY5WXU1bDA5YWllYThhMkQ2N01nbTBYaE1tTnFodzRFSWFhSlBhZkZIZDZvZF9tNDg4c3VkbThKWFU2TlBtelVmeWNnR2thNXVjTU8wSER5RDE4bmt5YVN2THFHMGl0LWdiLUNDMWc?oc=5",
   "sources": [
@@ -26621,17 +27376,6 @@
   "first_seen": "20261111",
   "last_seen": "20261113",
   "pub": "202611110312"
- },
- {
-  "title": "[더 보스] ‘M&A 황제’ 이랜드 박성수 회장의 야망 - JTBC",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fYnFIdTNIUUlEdVhrMy1wdEJRMUt0RzItd0FXMmRUakFzU2lLQ0JjMzBReWpHN0FRQ20zNnh2bjRLQ3NLdVVEazl5SWdueWpZYTRyWQ?oc=5",
-  "sources": [
-   "JTBC"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261111",
-  "last_seen": "20261112",
-  "pub": "202611110200"
  },
  {
   "title": "스텔란티스, 브램턴 공장 로셸에 매각..방산 협력 추진 - 매일경제",
@@ -61352,29 +62096,6 @@
   "last_seen": "20261004"
  },
  {
-  "title": "명문대·금융엘리트 출신…M&A 미공개정보로 200억원 부당이득 - 매일일보",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KQkVIU2tROHdiYWloeWJwWWtwbmpYZ05PZWdtc1FrQjc1eW9VQnZaS3FVNjlXNGZ4aVhLQ3U1UEVMem11MExkRUcxWHhHMWg4SE9UMDhacEtzNllNdDlKZVpiSm4?oc=5",
-  "sources": [
-   "BBS불교방송",
-   "CBC뉴스",
-   "kmnanews.com",
-   "news.bbsi.co.kr",
-   "sisaworld.kr",
-   "금강일보",
-   "더팩트",
-   "데일리굿뉴스",
-   "동아일보",
-   "매일일보",
-   "아이뉴스24",
-   "연합뉴스",
-   "인포스탁데일리",
-   "조세금융신문"
-  ],
-  "outlet_count": 14,
-  "first_seen": "20260929",
-  "last_seen": "20261003"
- },
- {
   "title": "한화생명, 애큐온캐피탈 지분 50.54% 인수 의결…종합금융 확대 - 스페셜타임스",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41LVREM0U1cno5ZjNCWm1xamMxZm1TZmlUaTFVZDNrNTJDbG1xMmw0TWd6bDljZnV5Wl80ekZDdThfRGpBM0FDRWtMZEdrZHk5aDZWcnlqN1hwUGhuWUVCeFA1cjR3N3ltdHZNOFp6N1RmSDg?oc=5",
   "sources": [
@@ -64995,17 +65716,6 @@
    "뉴스핌"
   ],
   "outlet_count": 3,
-  "first_seen": "20260929",
-  "last_seen": "20260929"
- },
- {
-  "title": "미공개 M&A 정보로 200억 부당이익…명문대 '동아리 카르텔' 적발 - 금융소비자뉴스",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12S3BUREUxOGI0dWNEOWptR2Q1WGxJN2Jtdm9PcEdoMzMwVE5YSGt5MnBUWnZtR0VzOXY4cWFRU1R0RDNwMTNrTkp3eHBleU43UmtMNFNXUmxseE1MQ1hOUzVyWVJfZ1VZaGc?oc=5",
-  "sources": [
-   "금융소비자뉴스",
-   "한국일보"
-  ],
-  "outlet_count": 2,
   "first_seen": "20260929",
   "last_seen": "20260929"
  },
