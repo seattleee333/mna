@@ -1,0 +1,174 @@
+{
+ "date": "20261203",
+ "base_dates": [
+  "20261202",
+  "20261201"
+ ],
+ "pick": {
+  "score": 104.8,
+  "buyers": [
+   "유진증권"
+  ],
+  "target": "다올투자증권",
+  "amount": 300169859075,
+  "cat": "타법인 주식 취득·처분",
+  "kind": "stake_in",
+  "date": "20261201",
+  "market": "Y",
+  "corp": "유진증권",
+  "stock": "001200",
+  "rcept": "20261201800509",
+  "summary": "유진증권이 다올투자증권 지분을 3,002억원에 인수합니다.",
+  "rcepts": [
+   "20261201800509"
+  ],
+  "structured": true,
+  "news": [
+   {
+    "title": "유진증권,다올증권 3002억원에 경영권 인수…2년내 합병 추진",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VaUNyOFVONzVHMEN0cGFwVEJwSFM5cUZQc0ltVC1mTlRoaEVjV00waE9LWmhSSndSeW9kdlBCTDlQelZLekdFQ2xxa2JKamZqdDRGaklSRzZMQTZnOUp4R3NVMGhlalU3b2hQVWhB?oc=5",
+    "src": "CEO스코어데일리",
+    "n": 52,
+    "pub": "202612021128"
+   },
+   {
+    "title": "유진투자증권, 다올투자증권 지분 50% 인수…자본 확충·비즈니스 경쟁력 강화",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44UHBPUnZmOGhBSVRnSDhid3I2MHNvQjR4YU5FNGpqWDJjUUVKNVpsWnhNVV9GQzVsUXBmWUN5LUhuZU4yLUVPWUh3a0lCV2xFSENQdTF0czNaNEZERHhiVlp0RDVYZw?oc=5",
+    "src": "CEO스코어데일리",
+    "n": 51,
+    "pub": "202612020833"
+   },
+   {
+    "title": "[금융 HOT 뉴스] 유진투자증권, 다올투자증권 지분 50% 인수 계약…3002억원 규모",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3emdIT3RJbFZmUElZdElpMm9Xa3hhUVBCazExc3A1RkNpamZ3Y29vS3R5eTV0SUVEQjBWSWdZVXBvVjM4aFgwTktOcUNPWGxVSUUzQlJnNWliUmg2MVZYdU1VSTB4R1FZd3dF?oc=5",
+    "src": "CEO스코어데일리",
+    "n": 34,
+    "pub": "202612020816"
+   }
+  ]
+ },
+ "others": [
+  {
+   "score": 99.7,
+   "buyers": [
+    "유진증권"
+   ],
+   "target": "우리금융지주",
+   "amount": 93277260388,
+   "cat": "타법인 주식 취득·처분",
+   "kind": "stake_in",
+   "date": "20261201",
+   "market": "Y",
+   "corp": "유진증권",
+   "stock": "001200",
+   "rcept": "20261201800562",
+   "summary": "유진증권이 우리금융지주 지분을 933억원에 인수합니다.",
+   "rcepts": [
+    "20261201800562"
+   ],
+   "structured": true,
+   "news": [
+    {
+     "title": "유진증권,다올증권 3002억원에 경영권 인수…2년내 합병 추진",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VaUNyOFVONzVHMEN0cGFwVEJwSFM5cUZQc0ltVC1mTlRoaEVjV00waE9LWmhSSndSeW9kdlBCTDlQelZLekdFQ2xxa2JKamZqdDRGaklSRzZMQTZnOUp4R3NVMGhlalU3b2hQVWhB?oc=5",
+     "src": "CEO스코어데일리",
+     "n": 52,
+     "pub": "202612021128"
+    },
+    {
+     "title": "유진증권, 다올증권 지분 52.26% 확보 … 2년 내 합병 추진",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YLXp2VDZCSTJkN2NVRTd6ZG1ON2xDRTVESlVfM1RhMzlzSnZXYVFSVUpKUGo5eDdfTWVyTzQxei1YSDBnV2lrTTdVbWZvSE9ncnFCUk1NdjdQNklLVzBGc3o1Y3B5bVl0WE5qaUhR?oc=5",
+     "src": "매일경제",
+     "n": 4,
+     "pub": "202612021540"
+    },
+    {
+     "title": "포스코, 우리금융지주 지분 전량 매각",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0RtZ1FGUC1JUzNUY0RBMy1BRnhVNEhCTHdkNjBhRzc5RG5mT0VQQVdKS3RfSndfY0ZHTmtCWmdERFlSUFdRQ0RHQXNocmdrYnJFRXVlbTFFblNNdDVhQzhMdFBOYUZSMlM3em1IN1FDQWRYT3dHUldDNXRZZU5PbHBuOXBWb3prNVZTX0lpRWo2dDNFQnc?oc=5",
+     "src": "데일리바이트(DAILY BYTE)",
+     "n": 1,
+     "pub": "202612010000"
+    }
+   ]
+  },
+  {
+   "score": 79.8,
+   "buyers": [
+    "유진기업"
+   ],
+   "target": "우리금융지주",
+   "amount": 475161590241,
+   "cat": "타법인 주식 취득·처분",
+   "kind": "stake_out",
+   "date": "20261201",
+   "market": "K",
+   "corp": "유진기업",
+   "stock": "023410",
+   "rcept": "20261201900763",
+   "summary": "유진기업이 보유 중이던 우리금융지주 지분을 4,752억원에 매각합니다.",
+   "rcepts": [
+    "20261201900763"
+   ],
+   "structured": true,
+   "news": [
+    {
+     "title": "포스코, 우리금융지주 지분 전량 매각",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0RtZ1FGUC1JUzNUY0RBMy1BRnhVNEhCTHdkNjBhRzc5RG5mT0VQQVdKS3RfSndfY0ZHTmtCWmdERFlSUFdRQ0RHQXNocmdrYnJFRXVlbTFFblNNdDVhQzhMdFBOYUZSMlM3em1IN1FDQWRYT3dHUldDNXRZZU5PbHBuOXBWb3prNVZTX0lpRWo2dDNFQnc?oc=5",
+     "src": "데일리바이트(DAILY BYTE)",
+     "n": 1,
+     "pub": "202612010000"
+    }
+   ]
+  }
+ ],
+ "sector": {
+  "id": "finance",
+  "name": "금융·투자",
+  "n": 200,
+  "years": [
+   44,
+   38,
+   47,
+   34,
+   37
+  ],
+  "label": "유지",
+  "median": 230,
+  "news30": 98
+ },
+ "news_top": [
+  {
+   "title": "미공개 M&A 정보로 200억대 부당이득…코스닥 상장사·PEF 임원 적발",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CenZTOWNZZjhhdFU5VVRMS3FDNGMyRkdiTXFEdU1PRnFPSlpJZnFuWV9ISkRnNnJaREhMZ0ptak9BUlZmQUpFdEw2UmkzRG9tMThNZWRCS3ZwWVVMb096RGZlN2xLdw?oc=5",
+   "src": "CBC뉴스",
+   "n": 54
+  },
+  {
+   "title": "성호전자, M&A 발표 전 주식 사들여 200억대 부당이득…일당 11명 압수수색",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NaWVWM0lyaUVpTmY2OTlqZkxvRTlocENnazlIenQ5VjVQZ0s1TFNvNTJ0bW1uZ0VON0JhNGZJWXlxMHFyTUlybmpNaw?oc=5",
+   "src": "BBS불교방송",
+   "n": 24
+  },
+  {
+   "title": "유진투자증권, 다올증권 3000억원에 경영권 인수...2년 내 합병",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzemloZ3h0S2Y3YUhEVThsdVNPb04tQ25TME4zZkdYaUlDVHFKYzhIbmg0MnY3SlpCOGc4aE9Ocm9OLURHajFtMFZGdnhjOExrbDlPWDNTNktrZHlKdGxr?oc=5",
+   "src": "SBS Biz",
+   "n": 22
+  }
+ ],
+ "text": {
+  "headline": "유진증권, 다올투자증권 지분 3,002억원 인수",
+  "short": "유진증권이 다올투자증권 지분을 3,002억원에 인수한다고 공시했어요.",
+  "explain": "한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.",
+  "context": "금융·투자 업종은 최근 5년간 상장사 인수 공시가 200건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 230억원이에요.",
+  "disp": "공시일 12/01",
+  "amount_text": "3,002억원",
+  "linkedin": "[오늘의 M&A] 유진증권, 다올투자증권 지분 3,002억원 인수\n\n· 공시일 12/01 · 타법인 주식 취득·처분\n· 금액: 3,002억원\n\n유진증권이 다올투자증권 지분을 3,002억원에 인수한다고 공시했어요.\n한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.\n\n금융·투자 업종은 최근 5년간 상장사 인수 공시가 200건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 230억원이에요.\n\n공시에 적힌 사실만 정리했어요. 인수 목적·지분율 등 자세한 내용은 공시 원문을 확인하세요.\n\n#M&A #인수합병 #기업인수 #오늘의딜 #금융투자 #다올투자증권",
+  "linkedin_comment": "더 많은 오늘의 딜과 업종별 동향은 여기서 볼 수 있어요 👉 https://seattleee333.github.io/mna/deals.html",
+  "instagram": "📌 오늘의 M&A · 12월 3일\n유진증권, 다올투자증권 지분 3,002억원 인수\n\n유진증권이 다올투자증권 지분을 3,002억원에 인수한다고 공시했어요.\n\n📊 금융·투자 업종은 최근 5년간 상장사 인수 공시가 200건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 230억원이에요.\n\n공시 사실만 정리했어요. 자세한 내용은 공시 원문에서 확인하세요.\n더 많은 딜은 프로필 링크에서 🔗\n\n#M&A #인수합병 #기업인수 #오늘의딜 #금융투자 #다올투자증권",
+  "note": "공개된 공시를 정리한 참고 정보이며 투자 권유가 아닙니다. 보도 내용은 확정되지 않았을 수 있어요.",
+  "related": "- 유진증권,다올증권 3002억원에 경영권 인수…2년내 합병 추진 (CEO스코어데일리)\n- 유진투자증권, 다올투자증권 지분 50% 인수…자본 확충·비즈니스 경쟁력 강화 (CEO스코어데일리)"
+ },
+ "score_note": "공시 규모·보도량·거래 유형·시장으로 계산한 주목도 점수",
+ "blog": "blog/20261203.html"
+}
