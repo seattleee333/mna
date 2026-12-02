@@ -1,0 +1,36 @@
+name: 감사보고서 원문 받기 (임시)
+
+on:
+  workflow_dispatch:
+    inputs:
+      corp:
+        description: 회사명
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          CORP: ${{ inputs.corp }}
+        run: python -u fetch_audit_doc.py
+      - name: 임시 브랜치로 전달(main 에는 올리지 않음)
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout --orphan tmp-pcb
+          git rm -rq --cached .
+          git add -f audit_out
+          git commit -qm "tmp audit doc"
+          git push -f origin tmp-pcb
