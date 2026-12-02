@@ -1,10 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GYDRT6VHEYHPTBAQ</RequestId><HostId>8ZIpbJHrvNtfCZGwkp6ZELbZ/VL8ku4x7ETMQ9phZ+M4YcYUJZ
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>44NS8PN0N2F7GZ9Y</RequestId><HostId>FRj/gzWyCX2C/NRketqdMNoR8XwLW8b4wNMVEdi1VX/RtPMBVF
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GYDT64405QGCAMG4</RequestId><HostId>5oBzYlf8rhUR8C5by3VljO1lxozhOpdawm4CZL/QzvVbatzQiI
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>2G9PG5ED4RDDVF9F</RequestId><HostId>vbcRmLQjN3VKt++4MY+U5g7A7kt5lpNc5q3fXRyKODaxdFNm5t
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GYDZMTGSZWE1QWS5</RequestId><HostId>kmU+ll4Po+KURA+wts+4HrAwLFFwA/WJCNfiqEx1LFR7hjfCdV
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>2B42SA0T01ED2FH7</RequestId><HostId>Qp4ikWDzMgayPoadxiY38NTdmbkWHFNVBo5+PNpTMeKW/XlhmS
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GYDN9RT3FQ44E2K6</RequestId><HostId>Jba027fMtdJNhf7eMc31TlD2y4BikfgMPItQpnsWdosnbLVp9c
-  2026-12-01 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2392건 (이번 신규 0건, LLM 0건)
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 1, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A-W            SDR Drone, Inc.                                               1331421     20261201    edgar/data/1331421/0001493152-26-054825.txt                                                
+  2026-12-01 8-K 210건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>963X1T77KTN7ARTY</RequestId><HostId>jw0wctTJR4Gf7tyLFwGeq4uefXQ5zf4iiYDY7xrhEOOA5/mBNU
+  2026-12-02 8-K 0건
+새로 확인할 8-K 210건
+저장: 딜 2408건 (이번 신규 16건, LLM 0건)
