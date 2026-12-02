@@ -1,5 +1,831 @@
 [
  {
+  "title": "지인에 M&A 정보 알려줘 200억대 부당이득 - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1I0eVVhbXJKT0JwbDJBU2VwWEpfZncxaVNLQ09UYjl1TTkzMkQ0U1FaR2lRUEViMnB4cmd5TmgxanJTbDhTVWpmcHN5TjJPeDFmTzNfU0Y1aEVDazlEQnlCTkNXZ1VnR1Vqb3dYLUZBSzFOYnJiMmNBYzVTUFByUnR1eS1UckU40gGcAUFVX3lxTE1WbWw3azM2SnhVWG1TYnU0QTJORDJ2SnNVTEQ4am9wV0hCeDRVTGpLOGtRc1VONjRUVTcwTkF0cU9CLXhscUkwLU1ZQm1IRjhjajZBejBQTW5OMHBlMERJcmVwZjFDUHcyOXpKbEpmRS1Uemx1c1RhZEJaVVNGZGFXbFR4NEZwem9TZFZwVGFJX2diR3lldXNUbnV0OQ?oc=5",
+  "sources": [
+   "Chosunbiz",
+   "IT조선",
+   "뉴스1",
+   "뉴시안"
+  ],
+  "outlet_count": 4,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612030032"
+ },
+ {
+  "title": "글로벌 OTA, M&A로 여행 유통 인프라 확보에 속도 - 여행신문",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6S0FZQlNRb040OG9INVlNejBGMV9fUkYzUTc3ZWQ5SXFzb3k1Rjdyc1ZmRFRxSWRqQ3NTUTUyYVdUUHpjUFQ4dFpSRWJPellLZzBtU3pqSlNZVTIzRXZQd3AydndBSGFvMEs1cHZpcVB5dw?oc=5",
+  "sources": [
+   "여행신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612030010"
+ },
+ {
+  "title": "“M&A 정보 먼저 샀다”…200억대 부당이득 적발 - 뉴스후플러스",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kYjN4LXZ2NkhWRm0xd3hsa3VSSXNoQklaRUhjaFVrRXg0dlZJSllta0NwbGF0X0JkbW5Fcm5kc2psNVNfeFNMbG5NSk5tQkNOYllXMlBLUUFHV2REZkxyRmFEZlpkZF9IWWpoV0VR?oc=5",
+  "sources": [
+   "뉴스웍스",
+   "뉴스후플러스"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20260929",
+  "last_seen": "20261203"
+ },
+ {
+  "title": "A. O. Smith, 5억 달러 이상 규모로 중국 지분 81% CPE에 매각 - 뉴스 및 통계 - IndexBox",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2xuRXZUMUJyOEYtTmYwRXhOMGpPRHRHTWJzcXBYRDY3M051eWJKYS1oRE1KZ1lLLS1Ebmo0a0M0cWxYS1JfamJRUG84ZFlKZTUxN0JlQlNBaVJQVm1Ob2tnSmh3WVBkWi0yS2FWeENUVlhCRDY5b3BBZ1RWSDBLeUdRQzY1VEprSm1hYUFsLXh5NjFWdmZSbDVOeFFzbHdyUzNWa01VQmo?oc=5",
+  "sources": [
+   "IndexBox"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261029",
+  "last_seen": "20261203"
+ },
+ {
+  "title": "2026 베트남 M&A 포럼 개막식: 가치 재정립, 미래 설계 - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlNzM0NfVmJYZzZ1SklNbHRDd0gzZks3S3V1dndfTUdrUkZldmFsQmFOODN5MG9KMnNQVXlYaGwyUVV4LWtkZkxTa0U5WVdJdVBTcFVLZENvSzhweUh0TGZpanF3REV3eUxNRnNsTFNBMUowSG9iY1JldWFBSjloM0Q4TTlFLVgwNDE1WGdLNHhHSUtiQzRGMjJ2VGFZSUVHQW1qWQ?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261021",
+  "last_seen": "20261203",
+  "pub": "202612022358"
+ },
+ {
+  "title": "인수합병 시장: 자본이 대규모 거래에 집중되고, 국내 투자자들이 주도권을 잡고 있다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGxxX0ttX0t5ZzlmNDljVk9KRFlONnpXTl9kdmJwRE9TZjA3Z1JUdGwwS0s2ZGZCUHBLV1FCR1Z6VDlENmxnVDN5UHRnLWhlRkJrQWZVaTBDVnZpYnNXaDFLdmFqN3NVWldmWUI0WmFDT3VjUlJrTVMySGVCWHY3N0szaDBEZ1ZaUU9iVUN2Q29OS3VwMUYzWjZiREwxRW9qalVNeEI3WUdrR1U?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022351"
+ },
+ {
+  "title": "스트란앤컴퍼니, 하트행크스 3500만 달러 인수 합의..전액 현금 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03WER4VGFxMTEtamJoT01UQTY0aldiakpCNy1lUEJSRDQyWDh3UTZyaHp6Z0FSaFFHZFdhczdzcC1yVktseTJpN3RVOUNqQUhWRGc?oc=5",
+  "sources": [
+   "데이터투자",
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261001",
+  "last_seen": "20261203",
+  "pub": "202612022322"
+ },
+ {
+  "title": "유코뮨, 드론 기업 에어로 벨로시티 인수로 사업 전환 본격화 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YcFZFQU01X1cxLTBRYVk5N2RZTGRWeUNyV0pKRi03OFRsWmxpU3dXdUZXYXBVa01LRVRKdnpCVzU3eHhua2xJeDJEWUZRU1NERmc?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261111",
+  "last_seen": "20261203",
+  "pub": "202612022320"
+ },
+ {
+  "title": "테슬라·스페이스X 합병 급물살…최대 쟁점은 '주식 교환비율' : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWpkYzFLQ1lSdHVOQklnSkVGT1BWRnZuN0Q1SC0zY0tDZmhyYzlSaFp0LXZIeWxLRVpqODRreVJZRGx0RnM5U25LLWV0Rm9PeGw2bkw1V2JPdFYzR0Z5SjZpaWE0UmxIVjc2eFhPTURKM29NRUZCX0ViTFp4ZUdZZ3Y3dUM5OGVEMVZfcUZtUQ?oc=5",
+  "sources": [
+   "Naver Blog",
+   "딜사이트"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612022304"
+ },
+ {
+  "title": "새로운 인수합병 시장 환경에서 질과 양의 균형. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmlqUGVUN05vbEU3RmphWUY1TnZaQW43eUNyMkI4Q1A0ZlpDbnE5MG0wTk51MEhOUm80a1pyWENDN1QxdEd3ak1LUUdJY3lXanhnNmVERTZNZ3phbldfTWd5ZnRSdHZRUm5uc1I1c3hkd3FmVmc3NmZWM2ltRUU5YUw2NDI?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022301"
+ },
+ {
+  "title": "센트럴 플레인스 뱅크셰어, 네브래스카 2개 지점 패스웨이은행에 매각 합의 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44VnFZVDBhNUVRMWY0eUpwUHFIZTRidHZVWWFfNWlSd1RqMEJlUW8tV3VBOUpmc1lLWFhSMWI2cHNRN0NBdUdocnY3eEJwaHFGN0E?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022301"
+ },
+ {
+  "title": "성호전자 압수수색, 200억 원대 미공개 M&A 정보 거래 의혹… 금융당국 합동대응단 강제수사 - 테크데일리",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FNlRPRXNXaUNrNF85QkE1b0txMEd0SnhleUZUN04zUzRRSXU5aDN3T1oyNGoya1B1MzJoenF1bFNOQzNzc1hhbWdVQnc1SXNPN1RFZzNOdEZxZ1dfdHR2T24zLWJHXzlUYS1FcEdUR0JsZ9IBckFVX3lxTE1FNlRPRXNXaUNrNF85QkE1b0txMEd0SnhleUZUN04zUzRRSXU5aDN3T1oyNGoya1B1MzJoenF1bFNOQzNzc1hhbWdVQnc1SXNPN1RFZzNOdEZxZ1dfdHR2T24zLWJHXzlUYS1FcEdUR0JsZw?oc=5",
+  "sources": [
+   "테크데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022257"
+ },
+ {
+  "title": "미공개 M&A 정보로 200억대 부당이득…코스닥 상장사·PEF 임원 적발 - 마이데일리",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CenZTOWNZZjhhdFU5VVRMS3FDNGMyRkdiTXFEdU1PRnFPSlpJZnFuWV9ISkRnNnJaREhMZ0ptak9BUlZmQUpFdEw2UmkzRG9tMThNZWRCS3ZwWVVMb096RGZlN2xLdw?oc=5",
+  "sources": [
+   "CBC뉴스",
+   "Chosunbiz",
+   "ER 이코노믹리뷰",
+   "ESG경제",
+   "IT조선",
+   "Investing.com 한국어",
+   "KBS 뉴스",
+   "MBC 뉴스",
+   "MTN 머니투데이방송",
+   "SBS 뉴스",
+   "THE NEWS",
+   "노컷뉴스",
+   "뉴스1",
+   "뉴스웨이",
+   "뉴스저널리즘",
+   "뉴스토마토",
+   "뉴스투데이",
+   "뉴스포스트",
+   "뉴시스",
+   "뉴시안",
+   "더팩트",
+   "더퍼블릭",
+   "동아일보",
+   "디지털데일리",
+   "디지털투데이",
+   "마이데일리",
+   "마켓인",
+   "매일경제",
+   "매일경제 마켓",
+   "매일신문",
+   "매일일보",
+   "머니투데이",
+   "비즈워치",
+   "생생비즈플러스",
+   "서울STV뉴스",
+   "서울파이낸스",
+   "싱글리스트",
+   "아시아경제",
+   "아시아투데이",
+   "에너지경제신문",
+   "연합뉴스",
+   "연합뉴스TV",
+   "월요신문",
+   "이데일리",
+   "이투데이",
+   "인사이트코리아",
+   "전자신문",
+   "청년일보",
+   "쿠키뉴스",
+   "파이낸셜뉴스",
+   "파이낸셜투데이",
+   "프라임경제",
+   "핀포인트뉴스",
+   "한스경제"
+  ],
+  "outlet_count": 54,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612022238"
+ },
+ {
+  "title": "아르마니 지분 매각 윤곽…로레알이 10% 인수 추진 - 어패럴뉴스",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNVl6b1BoUWhmNXAwVmM1MXlnSTQzdW9Vb1IzbnFPZGdpN1FXT2NFcHpCVDNUZmJITXRKTVpfX2YxTUpMQTNkZ25nXzhwVHpWWDRkb3NRNEpBS0lsWTE1X255SW5qZ0JocU1oS28tUUFKNGNm?oc=5",
+  "sources": [
+   "어패럴뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022200"
+ },
+ {
+  "title": "베트남 최대 규모 인수합병 거래 3건 공개 - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbFBDUUpxdzAzRmpWSVdxREpfQTdWYVpjU25LYU9qdEZta1BEQTdtU190Wms5dlVaUXhCZ3pwZ3g2a2tYbW9ZSThCR2k1T2tlemtKQzBuMVhGd0swVzFxMTNQNzFfZUxvb3AzM0ZNVThvV3hZVDBiN3g3UTFEZWJseEFYZUg?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022156"
+ },
+ {
+  "title": "기업 인수합병 거래 건당 평균 가치가 급격히 증가하여 6,350만 달러에 달했습니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWU5LTVmT1FES3hvUW42WmhJYThFQTVJWk1ubXpBM1gxaUVvMFZoNUJicnBfa1RJWTdhcTJYMGk3Y0JQaGtjY1ZKZmlPbUs5QXhsZkxIS1kzX0dDa21FMXpHcUZfRDNzNF83bDlUN1dGVnVWd29YcEFBOEdOUmhSX0NGa2FrUkJZRk8zVXU4SWd4cDlmM3Z3SXU2YlE3d3JFeUdhU0N3?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022125"
+ },
+ {
+  "title": "성호전자, M&A 발표 전 주식 사들여 200억대 부당이득…일당 11명 압수수색 : 기업·산업 - 재경일보",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NaWVWM0lyaUVpTmY2OTlqZkxvRTlocENnazlIenQ5VjVQZ0s1TFNvNTJ0bW1uZ0VON0JhNGZJWXlxMHFyTUlybmpNaw?oc=5",
+  "sources": [
+   "BBS불교방송",
+   "CBC뉴스",
+   "ESG경제",
+   "KBS 뉴스",
+   "kmnanews.com",
+   "news.bbsi.co.kr",
+   "sisaworld.kr",
+   "금강일보",
+   "뉴스웍스",
+   "더팩트",
+   "데일리굿뉴스",
+   "동아일보",
+   "매일일보",
+   "산경투데이",
+   "세계일보",
+   "아이뉴스24",
+   "연합뉴스",
+   "이뉴스투데이",
+   "인포스탁데일리",
+   "재경일보",
+   "전자신문",
+   "조세금융신문",
+   "조세일보",
+   "진일보 | 전남일보"
+  ],
+  "outlet_count": 24,
+  "first_seen": "20260929",
+  "last_seen": "20261203",
+  "pub": "202612022056"
+ },
+ {
+  "title": "일본 기업과 인수합병(M&A) 거래를 하고 싶다면, 첫 만남에서 매각 가격을 섣불리 논의하지 마십시오. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTBZMEppM0U4ejlqUmhCS1lvR2l1ZWtiUDlDUXZPLW96bjdxaHhKZl9haEdMX01VN2laUzJTd1VhVS1FOXJITWdYWmJ2aFZ5QWN3NVV5NENGZmV4VUxYemhwSTkyQld1WkVuMEM1YjhETEpFSlBYZUVHRnVGZjlJTlAtem8xQkhvWUtqQkUyaFpPcW5TYjBjbHVjd3NnY0RNU1E0R25kNktjaHc4NzRtNg?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022052"
+ },
+ {
+  "title": "2025-2026년 딜 어워드에서는 뛰어난 M&A 법률 컨설턴트 7명을 선정하여 시상합니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlRzbVJIOTEwMklHNExfamg3bGhfbWljVlUtSHJTS1lnbm5wM000alBaUnZId3ZGekxWY1VhaE5LQWtOUktpQVBiZ2VSTm5YUHlENkRFNzF0N05HZjFYUm1uRjNESFNWUlB3UWhkek5NRVhtT29XMC1uanMtS3dCR29sem9rZzFJVlRPOTNnaUNxeGNuTnFZ?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022052"
+ },
+ {
+  "title": "인수합병 후 통합 과정에서 인재 유지는 핵심적인 과제입니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVkzdURIWUctZFdnVy1zWFdhRTRQVU4zcWFSak1UTVFPS18tUDRiZzNRcmVsS2pDVnFVeTlvODZZb2YwYVpHRFU4S0w2bXZlVGt5VFo1czZkV3N4ajFHX1NlRlZpSVpxdnkzTFBPNjZtYTBEY08yb01xakFZS1JBcXU2U045V3JTLW92M3BIdll0VTFMeWJrY3hOc1I?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022052"
+ },
+ {
+  "title": "가무다 랜드 베트남 회장: 인수합병이 성공하려면 진정성과 약속 이행이 필수적입니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzdsa1BiYVJNeWJ1Nzk2MVZtRGVqUjFLTFhHWXBZdjVTMnhfYVNJeXF5MWlxTlJPYXdpUlpEMWt3MHE4TVpCYy0yZzlQaGxCSHM5MTkzQWdiR0dRTUFVUXdJdkdMaGJwb3VyOUUxdVp6MExxSFItN00yS1l3YlpiM19UOVl3dFBmWmp2MUxzemhNMmdyT1Rqa2dsYVNfUGtmWTZ1TTFHRHUzQlEzTDZDeg?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022052"
+ },
+ {
+  "title": "KPMG는 2025-2026년 최고의 종합 M&A 자문 회사로 선정되는 영예를 안았습니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0ZXd1lFcmN4dUJuTS1kbmFFdzJILWdtbmVNUUVkX25uRWVoS0J2Ykx4RTJ3cXVSZEZ6NzFtem1yaFNhWlVucnp4ZDRBX1kwNVhnY2RhU1F3MGRNUUc5Z1VZdUdSXzFkWDkyRTVHVDljZjJxQ1h5Qm0yTTI5MmxTZkJfYXlQWXoyVU51U1ZiQUlDNGs?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022052"
+ },
+ {
+  "title": "블루 문 메탈스, 노르웨이 법인 매각 완료..2억2000만달러 ACG 지분 확보 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vZERVeW9wUk1ROVZTaEFzZ0NpaE4yZUlmblh5djFqcmNZLXdrNjdKcnRmTG9WSTMtOFFSM2RYR0NTdmw5bGt5dDJCRzlxUzFUX1E?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022045"
+ },
+ {
+  "title": "비와세 회장: 인수합병의 가치는 거래 자체에 있는 것이 아니라 시너지 효과에 있다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDJmV3dBZzNwdTJJNDIxUzZfdnVhOTR3d1FrNjBfTzhxOW9jQldGMGhYTXdUVFRRamJ1NWt6bGxSd2cyeERSS3JxWV9yM2RlZURqWlpJLW5PQmh2OFRVcm5kWHBWZERGa3I1U180cXNPa3JIaThSQXY3cS11SXFnTWMyelN2OXplUUpvSnc0R2dhZmpuc3pqV05UWmpCLUFuSTZ3ODhQdw?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022044"
+ },
+ {
+  "title": "JLL 베트남의 바흐 타 씨는 \"외국인 투자자들은 신중한 반면, 국내 투자자들이 인수합병을 주도하고 있다\"고 말했습니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaHBTX2tMeVlXcDVheE51ZHp3STdVUlhpTE9QMnZqd0NZX0JFWlAwajhSSXpkcmZhZk9rMnVyN0duQVZNRU5QeHZHb1hVTXlvTU0zRmxLNFlMbnprRWw2V1hxSURnbnhmcVh3ZUI1MWV3bExRS0Q2MVA3ZXY4R2lWRjFoZHZucWhMS3J2ZkZlVjZMNFhDSWNPTzNyMjQ?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022044"
+ },
+ {
+  "title": "부산은행·경남은행 합병 논의 테이블에 올렸다 - 부산경남대표방송 KNN 뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xTWc2LUUzZVdqdUM4UHZ4OGJZdmdNcWpQQ0tTYWJGVTM4cGdoM21DQ053NEM5SF90Z3cwaFVyUjd2dUIzeWc2YjlTeUl0VFZqbU5Fdw?oc=5",
+  "sources": [
+   "부산경남대표방송 KNN 뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022042"
+ },
+ {
+  "title": "미공개 M&A 정보로 200억원대 ‘꿀꺽’…상장사 임원 등에 부당이익 2배 과징금 - 경향신문",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRFVvcHNCMVJBYWp0OEhrZzljQXd5YVRvUC1aZFZPQ2c4UHRjYWxLZVd4blZZM202R1JldWJNR3hDZklzejBuVWRUdDg0d0FESk1rRlczX3NkTEJIMGlR0gFfQVVfeXFMT2VEVW9wc0IxUkFhanQ4SGtnOWNBd3lhVG9QLVpkVk9DZzhQdGNhbEtlV3huVlkzbTZHUmV1Yk1HeENmSXN6MG5VZFR0ODR3QURKTWtGVzNfc2RMQkgwaVE?oc=5",
+  "sources": [
+   "경향신문",
+   "뉴스저널리즘",
+   "아시아경제",
+   "청년일보"
+  ],
+  "outlet_count": 4,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022034"
+ },
+ {
+  "title": "청라 홈플러스 ‘주상복합 개발’ 인수의향서… 주민들 “오피스텔 포화” 반발 - 경인일보",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HLVhYRXB4SlJtQ1Ffek5rYTdUaDR2TWdsMEZyYUpaX2tzUWlUazZlZXJfcmVuckZtcU9xcm5lejRGMHVCX0FhbVU3YndRS0ZlQ2c?oc=5",
+  "sources": [
+   "경인일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022024"
+ },
+ {
+  "title": "마벨, 루멘텀 인수 효과 우려에 목표주가 하향…\"지나치게 과장\"-BofA - 이데일리",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3d1QVNMNndTNDBVdnB0NXBEVjZ6elN0Q21ncnJPVkhGSnNaVW9FdGF1SmVrc04tQlhUMEdKRF9JYS16Ukg0NTkyVGxKeVltamJsb1N1UWxBMXhlVDVQTlQ2cWktX3d3VXVDLTJJXzVrOF9JTFpENUtnaklhTHhGMA?oc=5",
+  "sources": [
+   "이데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022021"
+ },
+ {
+  "title": "ACBS 수석 경제학자: 2027년부터 인수합병 시장이 더욱 크게 개선될 것으로 예상합니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMUY2N1N3S0RYVk9qWERfZWpZYnU5UDlldjhPaWh0STQ0aXR6enNkQklRTExORkJVMThmVHNFMEtpVWwwX09WaEFmc2V3WHY2NGpCa3FRX1paWjMzRG9UeHlQend6S3U5c05SVzMzRkxRQnFUQWJUSXk2SWo1V2hRLXVRUDM2SExKREk2UXptdE1kbWM5a3hBaE5aNDdNVG1fbXRFYnlKREdhQjVwMklYVWRn?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612022016"
+ },
+ {
+  "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보) - 연합뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XRTM0ME5XY0lmR3hDbkR6UUZvSldFdHNXakdiN09nRnNYQ01JekdkczVxSjkzZ3laWVMwOGlnN0p0TGlBU3FIUW83UnVLeF94NVNzTXFNNVhVMjjSAWBBVV95cUxQQWp2bDJNeEhpUWxTZHVyWlJ6M2hJTzkteHVxYWRXM3hMRjJKa194dzlNOUlmUHFxS0hnMnhPd1NkbGJuSERRZFFWZ2JQX2Z2S0VzOTEybTM1aF9hM3pwR0c?oc=5",
+  "sources": [
+   "KB Think",
+   "www.ebn.co.kr",
+   "금융소비자뉴스",
+   "뉴스핌",
+   "서울경제",
+   "서울파이낸스",
+   "아이뉴스24",
+   "연합뉴스",
+   "연합인포맥스",
+   "자본시장뉴스",
+   "쿠키뉴스"
+  ],
+  "outlet_count": 11,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612022012"
+ },
+ {
+  "title": "상고마 테크놀러지스, BRC 인수 프로포마 매출 7억7400만 달러 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lc2lFZWlKcG1YLTYySFp2bVlPLVF5bGJGZjNFNTNOVmpnd094R0pULURiSVBvT1lyQU5DdXZrZXE1OUp2VkdBLTB0OFEyaXJlSFE?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261106",
+  "last_seen": "20261203",
+  "pub": "202612022006"
+ },
+ {
+  "title": "BofA, 인수 리스크에 마벨 테크놀로지 목표주가 180달러로 하향 - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KM1M5MlBhYlZPNWFwUDVOUWRuOGlQZ2t3YVBwak44SHdNcVdXY3lHenBCeUpRWnFCODhGcHViZlhOZ3ZSbS1hdGJfUExsQm90QnY5ZGR3VjF6bmRvTmxPUWc0U2hzLTJ1OC1BYVBCeEI4QmF2?oc=5",
+  "sources": [
+   "Investing.com 한국어"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612021957"
+ },
+ {
+  "title": "[금융 HOT 뉴스] 합동대응단, 미공개 M&A 정보로 200억원대 부당이득 혐의 포착 - 비즈월드",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MN0RHa2R5MlJtNWdHNjVsOC1oOWVzZ3o4QXdOMXpuZWZrTVRUMktxV2pWSUhtZjV4bDNTRm9wWS1lUHZWekJVRm9kUzVMN1pxUjcyR3dzdXlCTW45eHhnY0RFNkJyWjZEMFd3?oc=5",
+  "sources": [
+   "뉴데일리 경제",
+   "비즈월드"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021954"
+ },
+ {
+  "title": "호치민시는 부동산 인수합병(M&A)을 주도하고 있으며, 베트남 기업들은 투티엠 지역에 막대한 투자를 하고 있습니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3F3UDBpdGlEM2NTUUlTX1hPTllmcTYwZWVwV1dpd3JKSUtJZkRDdXBPWHhZc1hTUGZRVXhuT0dROV9ZRC1TQUVTdGdJVnVlUnd4ek5HdVdIVTFLZk5TcVFWN1ZtYkNpWENJYU1JWGlHelFsZTUybGUwT0YwZFhmNXBpeHdHZFNjczYyX3FwdW5UQzdnNGtHaVhvcTJLYlZBbWc?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612021950"
+ },
+ {
+  "title": "인수합병 거래 구조: 외국인 투자자를 위한 법적 과제 - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWk5nSjJnX2tIOGo3ZHdHUVRJd3NFQ0ZqdDFKUjhIY2k0TllKanQ4dFl6bEpuRTlWYmp4cDVNNHFXTXVaNUhCYklnSnZKTXJkUmJNRGJyWkF4UzZVdjFyY3ZfanZvVUtkQ0dNbHVncWNyb1pQaElTbnlkLTBnQ3JLVlMyTnFSeVlDWWI0QXZFSQ?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261122",
+  "last_seen": "20261203",
+  "pub": "202612021938"
+ },
+ {
+  "title": "[지정권 쥔 도·창원시 대응 촉각] 경남·부산은행 합병론에 ‘도·시금고’ 변수로 - 경남신문",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80bjJvSm96REJrRkhkdjZaT0x2eHplVVFsUW9IRkpDTVYzWktoLVViUkM2X2ZmQkdSZUhkbHFoN0M4LW9NcVgxOThlbXh0eHN3YTlBaUoyemp4dw?oc=5",
+  "sources": [
+   "경남신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021913"
+ },
+ {
+  "title": "[초점] ‘AI 급등주’ 성호전자 임원, M&A 정보 유출해 200억원대 부당이득…내부통제 구멍 By 알파경제 alphabiz - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LREVSOElWeEZST1Q4YWNSNGVGbmloQ3dlN3h3c3lBWUxFTUJaUmNtMkstLURmeFk2eUEyallKanRVUW1YS282X2E0c25kZ3ZFcTNJSXhEM19DSjZidndDdUFlUE9SaDdlVTRHWjVvWDI?oc=5",
+  "sources": [
+   "Investing.com 한국어",
+   "알파경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612021907"
+ },
+ {
+  "title": "[단독]“국가에 의한 적대적 M&A” vs “공적 인프라”...디지털자산법 공청회 격론 - 서울경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05V2p5VTF4TXpsZklkd2FmMm5RUjhES3o3cmV3TjNDeUJmbWJxbERVY1FjSTE1WUxrMW43RUhzNnJDWElIcXVsNURoc19JMGhUVGfSAVNBVV95cUxORTJLbWNtOTlTRGFOYm9QelZpVUh1TTRPSEh6bWNuRGtwMGtObjZTNmtZenA2TXRISnhQQndna3lYdHhhWEU3bVV2R3NNT2tZS2U0RQ?oc=5",
+  "sources": [
+   "서울경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021904"
+ },
+ {
+  "title": "2026년 베트남의 M&A 시장은 국내 자본 유입에 의해 주도될 것입니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUYyOTlVZHVaZVY1b1NXM3poREtHU2Y3czNCbGkwUUFtU2pRUlMtM1FSQUIxTmhSVENYN3RPbVdHTm5pa1M4a29nSDd6aHpNRzVDNWdkMVVVbE9CZjBVeTN0VzFaTTNNci1RVnV0VDc4VDR3dG01X0lINkViWUpKeUx0VDFPdw?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021902"
+ },
+ {
+  "title": "Asuransi Bintang, SMDR 지배주주에 Rp145,33 miliar 규모 자산 매각 - IDNFinancials",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPLTBvV2EwZEgzOHRQWDRjaU9aR3RpOG82UFl5M1JHak53TFlDTlV4eHZtUk9DYnRadkk3ZzRqY085UUNoVjk2eWVOa09ySHhwbXpiX0dxVkZsRVJKaGF5NUVHLUluY1NJc085V2VyVTlnTElmUF9xWEtjRkZURHFFRkpZaDVoMFVaczZXZjJXRE9ZU0V5Vkw2X0Q3YjFNbHVncmlDanpOa0ROOUk4UkdBUWVfMHBVTEVBamRfcHRLUmhRQnBzT0RnWjlnd3JscXZOalRmQy0ySE1MTWZpcG96dGlsRzQ2MVdEb0RUeG9TakVJd3NrNUoyWHJnVDYzeVlPQ1ZleVZhSkJWVzBWYlVJWTln?oc=5",
+  "sources": [
+   "IDNFinancials"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021845"
+ },
+ {
+  "title": "\"인수 제안 즉시 공개냐, 검증 후 공개냐\"…베어허그 입법 쟁점 - 뉴스핌",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Nnd3WmN0c3BfS2ZmUGVLT3NTcUFkdzRRVzhVdEY5bjltVTJNYUhVN0ZMTEhQMGQ2Um01Qks5VWhoaU0zZWNkeXQ1cUt6OG5hbzNKVEJ4VnN5OWpX?oc=5",
+  "sources": [
+   "뉴스핌"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021840"
+ },
+ {
+  "title": "49% 지분 14억 헐값 처분…MBK파트너스 1.3조 손배소 직격탄 - 한국신용신문",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZVUVmLUhIUnpMUFhpYTNCZEdSc2prWFlOclRjVGdqRVl6VG84cUU3NzNXVmcxX1VidmxRb0J4TndhYUNibkx2MDVGN2VXb2Y1Z3J5T01YVUVNNVNhUVA0N1RCbzZkLW51TVVF?oc=5",
+  "sources": [
+   "한국신용신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021823"
+ },
+ {
+  "title": "유진투자증권, 다올증권 인수…몸집 키우지만 자본 부담 커지나 - SR타임스",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwV2ctLWpXb05fbTVBcXRMbEtVOU1wVlVRb0s3QWhqWG1SbjJFOERzVVFXYlZEMUdlSnFHWTZXYWhZbW54dDJiajU0S040NWxONUgzYm5RTFlxR1pNZWJid3dtYTZCdGloVHdr0gFrQVVfeXFMUDBXZy0taldvTl9tNUFxdExsS1U5TXBWVVFvSzdBaGpYbVJuMkU4RHNVUVdiVkQxR2VKcUdZNldhaFltbnh0MmJqNTRLTjQ1bE41SDNiblFMWXFHWk1lYmJ3d21hNkJ0aWhUd2s?oc=5",
+  "sources": [
+   "SR타임스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261127",
+  "last_seen": "20261203",
+  "pub": "202612021822"
+ },
+ {
+  "title": "[유진-다올證 인수] 부실자산 부담 가중, 자본적정성도 '불안' - DealSite경제TV",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCeFM2ckQxWjhrWHRLMVpOWmg2RWZTMXBmVU1Ha1MxbEVwNVFwTEpRUU9UbzFoR1VzZzFURTlCVHdLZVd1bVpzU3dSWFd5NzA1bGhBcjdB?oc=5",
+  "sources": [
+   "DealSite경제TV"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021804"
+ },
+ {
+  "title": "유진그룹, 다올투자증권 인수…합병 땐 자기자본 15위 도약 : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnl1ZWNpckpEMkNFQ3pPZEQ3eHBLLUpvRDUxYlhEeGJYSWc4LTFxNUtuWUlwMl93ZjlFZUl3R1N6RW4tdE1oVFNCMkUybGVVb2dSWjYzbWV0bnRXekRwTWpoOGFxSnJUV2ZJb25teThWUkJBdzhwTDVnZVBnZjRhT0p0UzFKdk1DaDZtMHZOTQ?oc=5",
+  "sources": [
+   "Naver Blog",
+   "딜사이트",
+   "생생비즈플러스",
+   "한국경제"
+  ],
+  "outlet_count": 4,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612021803"
+ },
+ {
+  "title": "한국형 베어허그…인수 제안 어디까지 알리나 - 스트레이트뉴스",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yeE9pZnBWNkJQWng0QVBRazRYeGU4WEp3aVdHMFluQUFfYlRRNk1BaEVvbmlsQ0Rfd3g4N2oxRkRPLVl6bWNFRkM4VjEySTJydG0yMko2RDJ6UngyME9yWlFZN01kVWM2OWFJREwxeWQ1QTDSAXdBVV95cUxQWWM1bmFERk9DNTg2a0xKUjB4V1ZtdzYxOTBhdFpjSjBvMDk1S0RrWUltUG5aSjRQU0QwNUx5Y1ZBbjZOSjZFY1paRjZHNlZacWh3cWR4aHNDMk9hMjJQU3NsODlYamZvQmNzZWVBdDNOd3BPb3k3TQ?oc=5",
+  "sources": [
+   "스트레이트뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021802"
+ },
+ {
+  "title": "'M&A 본능' 부활한 유진…\"AI시대, 판 뒤집을 마지막 기회\" - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TeWR4Q1ZITEl1cGJYLXhyckt4WUxMSFg0eDVra3hCTktyRFIyekRTNFBHOGEtU3FiNkgzZ1VVM3BGYlF2OGQ4YlZydFRQNll1Q3JtWmJCM1JBZw?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021751"
+ },
+ {
+  "title": "베어허그법, 정작 ‘대주주 지분 매각’은 비켜가나[자본법안 와치] - 에너지경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZnVMRHJUTldxOW1qQVZpMjY4VzFfZUtpaGJ0SEJSUTVudHFtNjJGZldKVFUtR1pjUUhVbFpBcHk3TjJxUGxHM1hUc3lpakNVZ0xhcWx5bGFEVDA?oc=5",
+  "sources": [
+   "에너지경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021744"
+ },
+ {
+  "title": "‘HCN 인수 5년’ KT스카이라이프…흡수합병으로 돌파구 찾나 - 이지경제",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oZTQ3MFNwb3E2NDQ0ODBweE1MMzVrb3otTm5YclN5MVZ5Y1Fla3NadVhMQ1BKSm5DZXVLUXNwbV9mX2JERmhlYnpjZ1hKY1IwR1NYVkI1V0M5MlFrWHNxV0wybjJCM0ZTbVcwVExB?oc=5",
+  "sources": [
+   "이지경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021734"
+ },
+ {
+  "title": "미공개 M&A정보 이용 수백억대 부당이득 취득집단 적발 - 동양뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGVWwxekZTRXg0ZEZvZFF2RnUxUW5wWDBGalJBS1FRLTFidDc4ODJvaEU5cFUxWlZuLTBvMGNodkVHZkhSX3NfcGVJRTlJVUZZbmtuMnhyc1hqeV85LTZmSURuSlItRUo3dWc?oc=5",
+  "sources": [
+   "Daily NTN",
+   "www.intn.co.kr",
+   "뉴데일리 경제",
+   "동양뉴스",
+   "한국아이닷컴"
+  ],
+  "outlet_count": 5,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612021720"
+ },
+ {
+  "title": "‘M&A 미공개 정보’ 공유해 200억 부당이득...당국, 20곳 전격 압수수색 - 투데이신문",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBselpwYzFoR2FEUUFSSXcwMkJmUWJVc0c3NjVXeGhJZ3czclllSl85VmdXRGpQTldQeGR4UnFYNVpNU2laMUlYalpMX3NXRm1zSk82blFjVURnWEdOa2IxckZWTjRqcHhuOEo4aWpBb9IBb0FVX3lxTFBselpwYzFoR2FEUUFSSXcwMkJmUWJVc0c3NjVXeGhJZ3czclllSl85VmdXRGpQTldQeGR4UnFYNVpNU2laMUlYalpMX3NXRm1zSk82blFjVURnWEdOa2IxckZWTjRqcHhuOEo4aWpBbw?oc=5",
+  "sources": [
+   "투데이신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021719"
+ },
+ {
+  "title": "오스코텍 김성연 \"주총 재소집\", 상속세 분납…지분 매각설 일축 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBURzc5X1J0c2JRT0E0dXpIYUdLS3ZMQ0tReFdNLVVYakFCUGdQaVo4WXBjVFBDT1h1V0lHa2s3SURaOGRYYWc?oc=5",
+  "sources": [
+   "매일경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021719"
+ },
+ {
+  "title": "퀀텀레일 \"앤로보틱스 주식 50억원어치 취득…지분율 6.9%\" - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qYkcwUjZ3UlJzdk1fbkkxSllBSlBHRUZ6VGRxYU11TkN0Yjk0SjY5MUVna2g3RUxaWGxLRVBsSUtqNUl5eDA5dHJVVFZubE50T1E?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612021717"
+ },
+ {
+  "title": "성호전자 전·현직 직원 2명 미공개 M&A 정보 이용 혐의…대주주 일가 제외 - 핸드메이커",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qSGtjSDJRY3Fmb1dKekhRcTg0MXlHblFUZDRpYnVldzJ1Q19vdmZsTXp4QUdpRWt3Rk14bzdmZWRUNUhudjFiNmpzdGEwcXFUVlpBaFpteTJFUGxicnBzLU1ZcGlGTzDSAWtBVV95cUxQcXBGdng2N0pqdnFpVmMzTWE5MU44MWE4YThSa0dhNTJhRTA5cjhtMWE0TXJIRmtvUTVqWms5TU5uTElKVG9PV3d3ZXVlNnRJdEt3Y1FmZ1pxWkZHRExxd2VKQ2pGX2lhZUVyRQ?oc=5",
+  "sources": [
+   "핸드메이커"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021706"
+ },
+ {
+  "title": "트럼프 정부, 엔비디아 주주 되나…'지분 인수설'에 주가 들썩 [이상은의 워싱턴나우] - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wRUZpNnI2V0dibVhxVUxpYUduZFBsV0RfTWNpQlYyNURNRF9QTm5jZUtMcHkyeElQc1pUVmd6cEpGZl8tQi1Bdlc1VDFnWDBLUHZQSnhLNEZiQQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021706"
+ },
+ {
+  "title": "경영권 노리는 '곰의 포옹'…이사회의 역할은 어디까지 - 비즈워치",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqLWIyU2Rwa3EtT3ZYcF9iNC12MThpODdBbzdhSkJMckE2aTRxXzB5NU50cVBEb3JKcnloNmsyaWJaWk5OU0dJU2Rwd0VMamNfNkRSd1E5b3o2MkNhYU5MUExkOVlycVJZWFE?oc=5",
+  "sources": [
+   "비즈워치"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021700"
+ },
+ {
+  "title": "유진證의 다올證 인수에서 드러난 ‘코리아디스카운트’ 논란 확산 - 시사저널e",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DWkp2RkVkWEIxUE5wWkc1dkZ3M00wOTljcHRsNDZlMlJyQndHdmFoMlB0RXVScnBsM2g1UlMwamxHcElqVlR3M1ZUUlRyRzBWSFRlbjFReTM2QmdTck14REJZd2EyNGgwWXNzRWRFYU8xUdIBdkFVX3lxTE5WUTFZRjZidEZsckFaZjhlUUdsLWFNcFdVYlFEUTdNc0VyRnZWbWNBenp0S01iWGQ0YzJhbjBNU1pqSTNBVkVEcjlzT0QxSEZjVkgzcWZWX1lZLW5KQ3c1OHg2X2pTSUY3eUhzRFJqUkJXeUdzSVE?oc=5",
+  "sources": [
+   "시사저널e"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021640"
+ },
+ {
+  "title": "삼성전자 DX, 수익성 개선 총력…경영 효율화·대형 M&A 병행 - 비즈트리뷴",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qa3VqMFEyWGI0eHhwcFJSLVg3UDZKVEZzdXEwMTRTMTFNRlI4SGJoT3gxa2o1SHhPSUpLV3BaSlQ0VkplR1FZU3Q0X3FsZE84MkwyNS15RWRZS0ZVdXg1eXdLd2NlYzQwMDRWVG80cjc?oc=5",
+  "sources": [
+   "비즈트리뷴"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021639"
+ },
+ {
+  "title": "[THE COMPASS] 포스코홀딩스, 자회사 지분 팔아 '2500억 자사주' 소각한다는데... - 한국금융신문",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QbDVRcGJnQlVobTVtbXFBNFZiWlRmdWMwNU9DMkNhT2NzWTIyOFNYNEpFM0pjTTExWm4xLTlYVVozSjRXbVJtMGdOVkhCLUM0dHJ1QVR5VERKUFRfS3ZDcnBZRVloYkpLZjllejVDVVhuZXJLbXZCYVJRbEw?oc=5",
+  "sources": [
+   "CatchNews",
+   "비즈트리뷴",
+   "직썰",
+   "철강금속신문",
+   "한경매거진",
+   "한국금융신문"
+  ],
+  "outlet_count": 6,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612021625"
+ },
+ {
+  "title": "유진의 다올증권 인수 …'신의 한수', 아니면 '승자의 저주' 엇갈리는 평가 - 논객닷컴",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wd2JjdkpOdEU0NlJNckd4bXJJZGF0U25nWTRJTmtvX0c3NWhGQWdwRGh5RF9mWU1JWEpwMGhkb1NMRXFVTXJkSW0xU3FGTWJWb3dKLVEyUE5EYU5RaG9QM1NsUVYwalg1cnlN0gFrQVVfeXFMTXB3YmN2Sk50RTQ2Uk1yR3htcklkYXRTbmdZNElOa29fRzc1aEZBZ3BEaHlEX2ZZTUlYSnAwaGRvU0xFcVVNcmRJbTFTcUZNYlZvd0otUTJQTkRhTlFob1AzU2xRVjBqWDVyeU0?oc=5",
+  "sources": [
+   "논객닷컴"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021625"
+ },
+ {
+  "title": "한국형 베어허그 제도 도입 논쟁 살펴보니…“공시 의무화하되 M&A 위축 부작용 줄여야” - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maHU3akNsMVF5WDRkOEtkWWxqRlBXY0p1Sjg5Qzl1MDZjYWk0eHVZdkNzandubzYxMnViU1VGSEFlM1g4UG1XM01TMjRaM1NZNkE?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021621"
+ },
+ {
+  "title": "박성훈 의원 “코인 거래소 대주주 지분 왜 20%”…금융위에 근거 요구 - 부산일보",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OLS1XN0pabmYzbHl1TUxmUWNpbkx0RHd3YURZdmttYkZWUW9BRC1kZXRSSEg1dVdFT2dRbkl5ZndjZ1J3empTV0g5SXNyZ29FM200YTl3aWFqRmhKNTlxZGpscThsQUQ2MDZoaE9zMVcwWnI3?oc=5",
+  "sources": [
+   "부산일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021611"
+ },
+ {
+  "title": "상장사·사모펀드 운용사 임원, 미공개 M&A정보 악용 - 중기이코노미",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWEExVkQ4N2lUUC13UFZrMlJLOUVQc2lZQTVoOW14UHZxa3dPOU1lWjJyaVNjSG01R3RCVG14cFpPYjBuWTJ5cFRDblZFNktLckRiQ3NJNmRDQkhLa1Z5WGZjcWZxLUpBNXc?oc=5",
+  "sources": [
+   "중기이코노미"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021603"
+ },
+ {
+  "title": "'강제매각 명령' 조항 뺐지만…사실상 강제매각으로 우회 설계 - 이데일리",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd21lQVNhbHBVMmJHejVUN3hjRndLUFZLcWhsRFB3RXlsSlBIYmZibkhtT2h6UE9GeXdremdvcWxhcEx6aTk2U0ltVW5jRk5tVFJ3S3JkWXFSLVJVaUUtdS16OGZ1d2dwcWlUcjJaLTRqaTU0b1hVWDROeVNzeWlrdg?oc=5",
+  "sources": [
+   "이데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021602"
+ },
+ {
   "title": "세종창업벤처포럼, 2027년 창업지원정책·M&A 성장전략 공유 - 대전인터넷신문",
   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNElNbFNHanBvMGtRZ0dvN012aGt5NlFOTkd3M1JFSnVNSnNhUVNwOGpZZ05tRnJMM1htSlFsN2RLanFpcHc4MGVlTHQ?oc=5",
   "sources": [
@@ -7,7 +833,18 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612021558"
+ },
+ {
+  "title": "국경을 넘는 인수합병: 작은 거래에서 큰 기회가 생겨납니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3E3XzIxVy1wS1BQQW11UWtDMzNJWG84Zi1FLXR4MF9MclhKdmZsVXM2Z3p5RVAtWDRqWFBUSldIVEpJRTNoaDItS3JSME93NUlyd2lSUjk0b1R3N0dhVWFEMGpfVTJ5dS1TU29Cci0yT3Bjb004TU55am5pcmhpX2hHVHBEYXd2MXJSR1pB?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
   "pub": "202612021558"
  },
  {
@@ -18,7 +855,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021551"
  },
  {
@@ -36,6 +873,17 @@
   "pub": "202612021540"
  },
  {
+  "title": "日 타이드스퀘어 30억에 매각…고려아연 투자 손실 현실화 - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0dKN2Z3UkdWWGV4U3ktX1E5d2ZXUnRZUHNXLTFFcU1jeEJoZHBtRkJaMWQ0emtZb05XbGZ5VE9Ob1haVXlDTmZWNDAyX2QyZjhyOGdjOVFjd09fWXdoZHNaNEx0ckN0T1lMUlVrNVhLZGc1bmRFY3FPekJ2S3NNdmRyQUJkdERf0gGcAUFVX3lxTE0zaEZ5eXJDRkpPYllBZ1RjZWhYX19Ic0tpNVdIVC0ybmV5RDlsMlVhYnhDOUFNYWtHNnZfTkRZTldWZGlZNlBKN2E4dDA2RjhiSnRZUXF2M0FhUUFMS2NxVmZ3aVVEc05GVXFIR2N2cVRwd0JBbzRzbjd0QmVXQ3FDUDBwUGxQZEg1Q3RtbmhyUXJoVmZFUjg0OFdrTA?oc=5",
+  "sources": [
+   "Chosunbiz"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021531"
+ },
+ {
   "title": "미공개 M&A 정보 어디까지 퍼졌나…합동대응단, 전달 경로 추적 - 뉴스후플러스",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pTjBtYXBtaGZMd3hndjg2bmlXUlUyUHhXZWVvTkRDWDNKREtFV0hMVzE3UkJfOGt5OHVuTWFWVzFrYjhZdm5zM2c4SUU3QTlGbzZSa3l4dVlVZmV3SXo5YXRPemxBQ2xqLUNEZnR3?oc=5",
   "sources": [
@@ -47,56 +895,6 @@
   "pub": "202612021530"
  },
  {
-  "title": "M&A 미공개정보로 200억대 부당이득…상장사·PEF 임원 적발 - 뉴스토마토",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZGFiRklDcVJnTlJTMnppWktTWk9VOGFpbUdXeExyMVhIeG1CMFViVzllQlFwbXR0ZEl1b3Z0ODE3dHQ3NTF2czl3SEFVQThucjZ3cDlKY0ZROUhkWVhkNA?oc=5",
-  "sources": [
-   "CBC뉴스",
-   "Chosunbiz",
-   "ESG경제",
-   "IT조선",
-   "KBS 뉴스",
-   "MBC 뉴스",
-   "MTN 머니투데이방송",
-   "SBS 뉴스",
-   "노컷뉴스",
-   "뉴스1",
-   "뉴스웨이",
-   "뉴스저널리즘",
-   "뉴스토마토",
-   "뉴스투데이",
-   "뉴시스",
-   "뉴시안",
-   "더퍼블릭",
-   "디지털투데이",
-   "매일경제",
-   "매일경제 마켓",
-   "매일신문",
-   "매일일보",
-   "생생비즈플러스",
-   "서울STV뉴스",
-   "서울파이낸스",
-   "싱글리스트",
-   "아시아경제",
-   "아시아투데이",
-   "에너지경제신문",
-   "연합뉴스",
-   "연합뉴스TV",
-   "이데일리",
-   "이투데이",
-   "인사이트코리아",
-   "전자신문",
-   "청년일보",
-   "쿠키뉴스",
-   "파이낸셜뉴스",
-   "파이낸셜투데이",
-   "한스경제"
-  ],
-  "outlet_count": 40,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612021525"
- },
- {
   "title": "명문대 동아리 이어 또 ‘정보 카르텔’…M&A 한 건에 200억 챙겼다 - 중앙일보",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FZWE2MkJHNEFiaGVldmFFN1NPQi1yMUtQcU9hU3Z3M1RaWmJmQjNieDREUUtXRFgtbGE3OXcwUjhiUUc3LUFKc1Q3eXBaOFZRUDFpb0F3?oc=5",
   "sources": [
@@ -105,7 +903,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021522"
  },
  {
@@ -116,13 +914,14 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021518"
  },
  {
   "title": "포스코홀딩스, 자회사 지분 매각대금 10% 주주환원…2500억원 규모 자사주 매입·소각 - 리더스팩트",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUWZrLU4ycGlaT25aNjRQRGJub0JfWHZpTy1mX2xiakJ6ejJyaHMyVWswTzB3OXoxV1V4STBhS0g4aWFPR2t1bF9hSzYyOXhoenFlUHZnQjhrRDkybWxRTThvUDducVo0U2xUU2ttSHE?oc=5",
   "sources": [
+   "Daum",
    "뉴스웨이",
    "더트래커",
    "리더스팩트",
@@ -135,9 +934,9 @@
    "직썰",
    "철강금속신문"
   ],
-  "outlet_count": 11,
+  "outlet_count": 12,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021514"
  },
  {
@@ -148,7 +947,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021504"
  },
  {
@@ -159,7 +958,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021503"
  },
  {
@@ -181,27 +980,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021500"
- },
- {
-  "title": "상장사 임원·PEF '결탁'⋯'미공개 M&A' 정보 200억 부당이득 - 아이뉴스24",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaMU03RGlGUzhlM3NyNlB4bjAtcEw0UkMyeG1KMmpWUG1qUE1RNDRMUlp4a2tMNXRjSjNwdkpfTV9RNmlGdHFTakdfVQ?oc=5",
-  "sources": [
-   "KB Think",
-   "www.ebn.co.kr",
-   "금융소비자뉴스",
-   "뉴스핌",
-   "서울경제",
-   "서울파이낸스",
-   "아이뉴스24",
-   "연합뉴스",
-   "연합인포맥스"
-  ],
-  "outlet_count": 9,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612021459"
  },
  {
   "title": "구다이글로벌 중소 브랜드에도 글로벌 날개, 천주혁 M&A 결실 넓혀 IPO '10조 몸값' 도전 - 비즈니스포스트",
@@ -211,7 +991,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021458"
  },
  {
@@ -223,18 +1003,30 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021457"
+ },
+ {
+  "title": "[단독] 'M&A 미공개 정보로 200억대 부당이득'.. 연루 상장사는 성호전자 - MTN 머니투데이방송",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JdTRsQ1hfcUliQkMzenQtVFRyb3RmejdiTXZFSU1WbHFuMkVjVHkzTm9hMVh4YVA3U2ZxNDQ4X3RLdEQtUzU3Rm1QWGJ0S3lqTHdOb1E1bVJtYmthWjRv?oc=5",
+  "sources": [
+   "MTN 머니투데이방송"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021444"
  },
  {
   "title": "M&A 정보 미리 알고 주식 매수…상장사 임원 등 11명, 200억원대 부당이득 적발 - 경기일보",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhYVl0dFBzNHRhZlJmek13aE8wdTB1NVV1RFZSZ3hFeERVeFV5WXBtWGdhWV9pQnFkOXVZUW11bHJ6X1JIcHdEc0RuXzM3b3k0RlhIYWxoUkpXc1E?oc=5",
   "sources": [
-   "경기일보"
+   "경기일보",
+   "서울경제"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021439"
  },
  {
@@ -256,7 +1048,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021434"
  },
  {
@@ -268,21 +1060,8 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021428"
- },
- {
-  "title": "주가조작 합동대응단, 미공개 M&A 정보로 수백억대 이득 취한 집단 적발 - 한국아이닷컴",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aWjc2VzB4dFhWWEpzZy13Y1pfRUFzM2lXeFJLWnJ5QTEtMUk3bWpKdlhtbG15SVhFX3M5Tk9rX0R4cEpCM3JTTTVaNHIxdVZKeXVtSHNsOHB2LUdESG9Gal9LbUhRZjItejZF0gFvQVVfeXFMT08zWkZtQ19ONWNRdXhwQkZ3ZE92SlprcXdnOW5xZ0ZLN0oxWHRsOENKMDhGT3ViSzFiLUNzblFCRGRub0JVM1V0TE9XSEpGbTcxelNDVnFHaVBrTmNBRTVTVTNYTDk4SjMtNTlXdzF3?oc=5",
-  "sources": [
-   "www.intn.co.kr",
-   "뉴데일리 경제",
-   "한국아이닷컴"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612021425"
  },
  {
   "title": "디지털자산기본법에 거래소 M&A 셈법 복잡…네이버·미래에셋 금융사업 전략 '변수' - 더밸류뉴스",
@@ -305,7 +1084,7 @@
   ],
   "outlet_count": 3,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021406"
  },
  {
@@ -316,7 +1095,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021403"
  },
  {
@@ -338,8 +1117,19 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021356"
+ },
+ {
+  "title": "센스톤-앤앤에스피, 맞손∙∙∙인증 게이트웨이 공동 개발 및 사업화 추진 - 한국M&A경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tNWt6WDFrSHlQZ2JZR0c3SlpfbVhMQVMwMWc0Rm9BVGp6MzJJak9faEN0QTJNRklySF8zck9VZXRTYXJNeXZNeEdQVktHVWdGT2ZfQ3hrbWhKZ1JseTNDYk5WQWEtX0Jq?oc=5",
+  "sources": [
+   "한국M&A경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021349"
  },
  {
   "title": "\"브랜드 육성에서 인수로\"···APR, K-뷰티 산업 재편 나섰다 - 뉴스프리존",
@@ -360,8 +1150,19 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021337"
+ },
+ {
+  "title": "코스닥 상장사·PEF 임원 결탁…단일 M&A 정보로 200억대 ‘꿀꺽’ - 대한경제",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NcXVycS0yN05kYndmQVZmSnd0N1gyM1hDVkota1lsOExMaWxhMjI1Z2tJdGNSQTR2V2xEbkNydUk3MlBQU2tMdVFFRkFXQTYxT0p2dWpmellpZHlHNzBtME1KNnEtRmZEbVM3eEU1N3BLMmlO?oc=5",
+  "sources": [
+   "대한경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021336"
  },
  {
   "title": "[글로벌 특징주] 산토스, 미드오션 인수설 재점화에 12년래 최고치 - 뉴스핌",
@@ -371,7 +1172,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021325"
  },
  {
@@ -393,7 +1194,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021309"
  },
  {
@@ -404,7 +1205,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021305"
  },
  {
@@ -415,7 +1216,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021304"
  },
  {
@@ -432,6 +1233,17 @@
   "pub": "202612021302"
  },
  {
+  "title": "지분 못 사면 집 내놔야…GH·LH 지분적립형 의무 법제화 - 한국신용신문",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xN0ZBVjRDMXg4TFh0QXNfbENLa0VTRm1YQVUxeGtvcEJCVTBCeTNZdzNiaXZXajdyZDFFREExY01IWk9WZElXQXA3c3hnR01tLVpsRjlTRWVNWGlFM2FLcEZpZDRyTVFYaXJz?oc=5",
+  "sources": [
+   "한국신용신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021241"
+ },
+ {
   "title": "'유상증자 축소'에 '자산 처분' 행보…한화솔루션 \"한화첨단소재 매각 검토 중\" - 청년일보",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uRnNTb1pzYnZqN1VVWHd4Q3JXUlRjVWhMNndOdGhXa2dpRVlWQkVJS1RYZjFhX0dVODBFYXNIQW9ZMFJJVFJ6RmJIdTZfRFlTb0otWTJxdkpRUVV1SDB2N3FXLW5nbjA?oc=5",
   "sources": [
@@ -439,7 +1251,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021200"
  },
  {
@@ -451,7 +1263,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021154"
  },
  {
@@ -462,7 +1274,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021133"
  },
  {
@@ -474,7 +1286,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021130"
  },
  {
@@ -534,7 +1346,7 @@
   ],
   "outlet_count": 50,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021128"
  },
  {
@@ -578,7 +1390,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021107"
  },
  {
@@ -593,18 +1405,6 @@
   "pub": "202612021106"
  },
  {
-  "title": "테슬라·스페이스X 합병 급물살…최대 쟁점은 '주식 교환비율' : 네이버 블로그 - Naver Blog",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWpkYzFLQ1lSdHVOQklnSkVGT1BWRnZuN0Q1SC0zY0tDZmhyYzlSaFp0LXZIeWxLRVpqODRreVJZRGx0RnM5U25LLWV0Rm9PeGw2bkw1V2JPdFYzR0Z5SjZpaWE0UmxIVjc2eFhPTURKM29NRUZCX0ViTFp4ZUdZZ3Y3dUM5OGVEMVZfcUZtUQ?oc=5",
-  "sources": [
-   "Naver Blog",
-   "딜사이트"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612021104"
- },
- {
   "title": "M&A 꿀 정보 공유해 200억 챙긴 금융 엘리트…내부자 카르텔 적발 - 한국일보",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByZ0dYMXRscHBsRmJpSmxCSEZ6WVg4czZuWVRxaGwyX2pzalZ0bWJ0aHAtZ0lRbjRiN0JSZkV0SmNlZjEwdnU5UHF4aHdCYmJka1ZuX21uVGN3Y1k1RUJ6Y0xSZUtwbjRmRk51RTVHM2FpSjjSAXNBVV95cUxQcmdHWDF0bHBwbEZiaUpsQkhGellYOHM2bllUcWhsMl9qc2pWdG1idGhwLWdJUW40YjdCUmZFdEpjZWYxMHZ1OVBxeGh3QmJiZGtWbl9tblRjd2NZNUVCemNMUmVLcG40ZkZOdUU1RzNhaUo4?oc=5",
   "sources": [
@@ -612,7 +1412,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021104"
  },
  {
@@ -623,34 +1423,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021103"
- },
- {
-  "title": "M&A 미공개정보로 200억대 부당이득…합동대응단, 11명 수사 - 조세일보",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nN042MHFXMzB0M2hlSU82dHNWSHlxVk15LWl1V2F4WXZ5ZWFSVHl1UFFlTFpsVjFjeVRYaU1OMTJCQjBmeUNHaFBwX2tka3pNWndMZ3dCOVJ3THM5TWU2aEdIVEptcVFpTnBxVjV2dw?oc=5",
-  "sources": [
-   "BBS불교방송",
-   "CBC뉴스",
-   "kmnanews.com",
-   "news.bbsi.co.kr",
-   "sisaworld.kr",
-   "금강일보",
-   "뉴스웍스",
-   "더팩트",
-   "데일리굿뉴스",
-   "동아일보",
-   "매일일보",
-   "아이뉴스24",
-   "연합뉴스",
-   "인포스탁데일리",
-   "조세금융신문",
-   "조세일보"
-  ],
-  "outlet_count": 16,
-  "first_seen": "20260929",
-  "last_seen": "20261202",
-  "pub": "202612021100"
  },
  {
   "title": "미공개 M&A 정보로 주식 사고팔아…200억 부당이득 11명 적발 - BBS불교방송",
@@ -662,7 +1436,7 @@
   ],
   "outlet_count": 3,
   "first_seen": "20260929",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021100"
  },
  {
@@ -673,7 +1447,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021100"
  },
  {
@@ -706,20 +1480,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021055"
- },
- {
-  "title": "[초점] 영업익 88% 급감한 삼성전자 DX…‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이 By 알파경제 alphabiz - Investing.com 한국어",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dFRpMkRBaU9Xb2F1UGFRNkV5V0ZONlc0VVpFVFJ2aFViZEd4OVZqQlEwZmdFYUtneERVcENZVG5GY01lejVrcXk4SXJZNk92Rld0cGtobExVajE3X3poRjNXRV90MWQ1Vk1PeTktTk0?oc=5",
-  "sources": [
-   "Investing.com 한국어",
-   "알파경제"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612021052"
  },
  {
   "title": "인기협, 가상자산 거래소 대주주 지분 20% 제한안에 공식 반대…\"사실상 강제 매각 압박\" - 와이드경제",
@@ -729,8 +1491,20 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021047"
+ },
+ {
+  "title": "다올증권 매각…회장은 1만3007원, 주요주주는 5511원, 일반주주는? - 네이트뷰",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXdlJadFpTcGdOTFdPeG1iaFlsT3RsbXZCWWRMS0J3dHJSM2NJb1FfaUV1a3BZRDZaY083YkhOMTFfbW1ic0dkc3l1X1V4RDZqVGdOTtIBWkFVX3lxTE5qa0FGdDRkRnFQRGdzN01zakpWdWdIenhEUnVyanN1TFZXZVBMMU1nUkQzalpsSkw5akd1SThDaldDRzRhbWNyZnE1QUZOcjlUU3dpS0o0VW1mQQ?oc=5",
+  "sources": [
+   "네이트뷰",
+   "비즈워치"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261202",
+  "last_seen": "20261203",
+  "pub": "202612021036"
  },
  {
   "title": "유진투자증권, 다올투자증권 경영권 확보 나서…3,002억원 투입해 합병·자본 확충 추진 - https://www.thedailyeconomy.kr/",
@@ -742,7 +1516,7 @@
   ],
   "outlet_count": 3,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021034"
  },
  {
@@ -752,12 +1526,17 @@
    "SBS Biz",
    "TradingView",
    "뉴스웍스",
+   "뉴스저널리즘",
    "매일경제",
+   "매일경제 마켓",
+   "머니투데이",
+   "미디어펜",
    "비즈니스포스트",
    "서울파이낸스",
    "스마트비즈",
    "스페셜타임스",
    "시장경제신문",
+   "연합뉴스",
    "이코노미스트",
    "이투데이",
    "인베스트조선",
@@ -767,21 +1546,10 @@
    "핀포인트뉴스",
    "한국경제"
   ],
-  "outlet_count": 17,
+  "outlet_count": 22,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021030"
- },
- {
-  "title": "다올증권 매각…회장은 1만3007원, 주요주주는 5511원, 일반주주는? - 비즈워치",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUVVNYXNoY29Fel9acV9tQWhpNVZMenJUUTVpNFNNdVlmSU5ka0hmVlpGNy1DanVRT1JsbGJ4VEtPUkJpLUlTcy1CSlhobjZCdkdoX3g0aTFiOERUYi1KcWw5b21ySW91MUE?oc=5",
-  "sources": [
-   "비즈워치"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612021029"
  },
  {
   "title": "[유진+다올증권] ① 합병 땐 자기자본 15위 도약...현대증권 도약 모델 재연 By FinancialPost - Investing.com 한국어",
@@ -791,7 +1559,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021023"
  },
  {
@@ -806,6 +1574,18 @@
   "pub": "202612021020"
  },
  {
+  "title": "인기협 \"가상자산 거래소 대주주 지분 20% 제한, 사실상 강제 매각\" - 뉴시스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZTJRX2ZlbF85VjZ0aEk5TmEwYXo2cXlSMW1yNEJ2b0lSaHVBcVhRcS1EUXphcEc4NXpJUFVCSTVSRzdIenp0aXJlUkxZNi1VQjJzQlQzVHBYbnJPTExhRdIBeEFVX3lxTE1qWmN0WGZoUG1peGlaWUhlWDI1SXo5aXNFellJbmpJT0pyZ0Fna19fdlEwT0VqTVBaVm51T1N6S1JKdUhKZkJOajg1d01laENnM2lORVFXX05yNGdTOHlfRjhyZXFjS1hReERmeXZOZWliQWZteDh6Vg?oc=5",
+  "sources": [
+   "뉴스핌",
+   "뉴시스"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612021012"
+ },
+ {
   "title": "Tsingshan 팔라듐 알루미늄 제련소 Weda Bay의 대부분 지분 매각 - IDNFinancials",
   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2pHX1BpWjJwenB4ak11NVZJdkQ1eURHTHR2RHpMTUlWaENHeUJNYlV1X2lVNmdLN0J0QTQzcG05ODFHc0FuNXNYUUNCTFBVY2dJZjhSb256VGdSVkNmRlpPTk5LalEtb1JGNHhFVzlVdGpjaWNQX09ZN1ZmVGJUbkZhREpqUnhTMzROaFpjMGFaa0MzWGdidHpuZ05yMndIV0MwT3FvSzNFdllsbW8yMDdEa3NiNDhjZTdVV1JrOHVxWXBCNmpFUGNfeWFsbjNGMG5Fd0N1ZWtSV2MwMzJjQ2tZaHg3MFBDbXM5TEUzei15Tm9vVl90WmRNRVRrSzBHcjlKZk9KZzJsNmNEcFF5cU5SOTBxaS03aWRzbU9YTmlJM1JMN1duYXdqN1gyRk5CSWFGZkNZZXBSMVd1bWRYZkJmMGZPY3NUbVI3VVZkbw?oc=5",
   "sources": [
@@ -813,7 +1593,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612021000"
  },
  {
@@ -827,6 +1607,17 @@
   "first_seen": "20261202",
   "last_seen": "20261202",
   "pub": "202612020952"
+ },
+ {
+  "title": "[스타트업 법률 가이드] 스타트업 M&A, 고객정보 처리에서 놓치지 말아야 할 것들 - 프라임경제",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Kc3VoSFowTERDYWkwVFpnQWxuaDNhUV9Wa0JOWEJCc3RBNTdNTVM5M2hoVmM4UXlYYUN4RTJuYkpwWEV2N3NvVmREeW1kdldvM1NrUHp6UTJFYkJxUnZhNzl6bXA5NWxTU2NBNGx2bDVmUQ?oc=5",
+  "sources": [
+   "프라임경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612020948"
  },
  {
   "title": "유진투자증권, 다올투자증권 지분 50% 인수…자본 확충·비즈니스 경쟁력 강화 - 자투리경제",
@@ -897,7 +1688,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020829"
  },
  {
@@ -908,7 +1699,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020828"
  },
  {
@@ -919,7 +1710,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020824"
  },
  {
@@ -974,7 +1765,7 @@
   ],
   "outlet_count": 34,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020816"
  },
  {
@@ -1009,7 +1800,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020722"
  },
  {
@@ -1031,7 +1822,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020720"
  },
  {
@@ -1053,7 +1844,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020704"
  },
  {
@@ -1064,20 +1855,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261007",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020700"
- },
- {
-  "title": "B. 라일리 파이낸셜, 상고마 인수 반영 합산매출 7억7400만 달러 - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DTVZhLUFqczFKakxpUU9RSkVQRk5LM2wtZU11TVhyS0FobzV4ZF9CZ3A4c3VTel92czZxSW5VT1V4NmpKU0xpZW0zU1BCMUZlQ3c?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261106",
-  "last_seen": "20261202",
-  "pub": "202612020659"
  },
  {
   "title": "Enhanced Group, DEAG 인수 앞두고 신임 사장·임시 CFO 선임 - Investing.com 한국어",
@@ -1110,7 +1889,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020641"
  },
  {
@@ -1133,7 +1912,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261120",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020621"
  },
  {
@@ -1157,6 +1936,17 @@
   "first_seen": "20261202",
   "last_seen": "20261202",
   "pub": "202612020619"
+ },
+ {
+  "title": "소프트뱅크, AI 선구자 엔비디아 잔여 지분 매각에 주가 하락 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xYjFwYXA0SEpIWkdrT2dva1FFR25NczAwOEZXUVdXS194anZ0LU9Fc1RjX1k3dG8tSmVITFU2d3M2aERDSksyY2N4NmFROFgzRE1GVWs0T21TZmZvbkV6d1NyOWRzaTgxT0xETWpwMHE0dGdyQ3Zz?oc=5",
+  "sources": [
+   "TradingView"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612020618"
  },
  {
   "title": "유진투자증권, 다올투자증권 경영권 인수 - 연합뉴스TV",
@@ -1183,7 +1973,7 @@
   ],
   "outlet_count": 18,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020613"
  },
  {
@@ -1205,7 +1995,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020605"
  },
  {
@@ -1261,7 +2051,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020410"
  },
  {
@@ -1329,7 +2119,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020110"
  },
  {
@@ -1341,7 +2131,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261126",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020050"
  },
  {
@@ -1352,7 +2142,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020039"
  },
  {
@@ -1374,7 +2164,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261112",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612020018"
  },
  {
@@ -1388,16 +2178,6 @@
   "first_seen": "20261111",
   "last_seen": "20261202",
   "pub": "202612020010"
- },
- {
-  "title": "A. O. Smith, 5억 달러 이상 규모로 중국 지분 81% CPE에 매각 - 뉴스 및 통계 - IndexBox",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2xuRXZUMUJyOEYtTmYwRXhOMGpPRHRHTWJzcXBYRDY3M051eWJKYS1oRE1KZ1lLLS1Ebmo0a0M0cWxYS1JfamJRUG84ZFlKZTUxN0JlQlNBaVJQVm1Ob2tnSmh3WVBkWi0yS2FWeENUVlhCRDY5b3BBZ1RWSDBLeUdRQzY1VEprSm1hYUFsLXh5NjFWdmZSbDVOeFFzbHdyUzNWa01VQmo?oc=5",
-  "sources": [
-   "IndexBox"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261029",
-  "last_seen": "20261202"
  },
  {
   "title": "브랜드인게이지먼트네트워크, 액셀러베이트 지분 확대와 멕시코 시범사업으로 주목 - 매일경제",
@@ -1420,7 +2200,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261030",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012335"
  },
  {
@@ -1444,7 +2224,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012321"
  },
  {
@@ -1455,7 +2235,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012313"
  },
  {
@@ -1478,7 +2258,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261125",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012234"
  },
  {
@@ -1489,7 +2269,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012227"
  },
  {
@@ -1501,7 +2281,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261103",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012158"
  },
  {
@@ -1513,7 +2293,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261103",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012111"
  },
  {
@@ -1559,7 +2339,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012046"
  },
  {
@@ -1571,7 +2351,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012040"
  },
  {
@@ -1583,7 +2363,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261030",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012005"
  },
  {
@@ -1594,7 +2374,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012005"
  },
  {
@@ -1605,7 +2385,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612012004"
  },
  {
@@ -1616,7 +2396,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011950"
  },
  {
@@ -1627,7 +2407,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011941"
  },
  {
@@ -1668,6 +2448,18 @@
   "pub": "202612011829"
  },
  {
+  "title": "유진투자증권, 3002억원에 다올투자증권 인수…자기자본 2조원대 중형사 도약 - 포인트데일리",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTDZISGUwWVAzMG5raUpVN19mekFtMmNjU19uVVRzZVpuUG9pR0N5STdMbTN2MUNoSUZLNDFqUjI1a1ZrUVhka0w1U3ZaRGt1aE1abEJwUkQ4Y3lMZEhHVUQ1WUdhSmQ5T1lYVDlwaWHSAXRBVV95cUxOMDl5OC00Z1R1SXFYQU1ZbGpsUUlTNjNCNDJhanlGU2RfYl9xZzYwbk9DcHdVYmU5QVg4eGtWUUVsN0U1c0tXbjVIUS1leTR3NVdKTlVKenJjcEJkNEVOSDZPckRJWmNWa1VwX21OTlBmaWlLQw?oc=5",
+  "sources": [
+   "생생비즈플러스",
+   "포인트데일리"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612011823"
+ },
+ {
   "title": "SK㈜, 에코플랜트 지분 취득에 1.9조…단기 CP 두 달 새 62% 증가 - 블로터",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZzlQSy00RFREaEc4c3BzQU1iQ3Jvci1Ea2dRNXRud1EyUUI4TEx4aXFrc0xQbzZQZV8xNDJXbkZuX3VLVnpyT0JEdjVNeXN5UE5wRXI0N0RzU0d0cGtGeGozZ2ZQdjBRUW5aUtIBbEFVX3lxTFBMZzlQSy00RFREaEc4c3BzQU1iQ3Jvci1Ea2dRNXRud1EyUUI4TEx4aXFrc0xQbzZQZV8xNDJXbkZuX3VLVnpyT0JEdjVNeXN5UE5wRXI0N0RzU0d0cGtGeGozZ2ZQdjBRUW5aUg?oc=5",
   "sources": [
@@ -1675,21 +2467,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011820"
- },
- {
-  "title": "유진그룹, 다올투자증권 인수…합병 땐 자기자본 15위 도약 - 딜사이트",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaSDV4M1VkU2JaTmhVRHp4dUE5dE95RmtqQzM2OXppeE1IbFF3dy15R3BNblBnR1BDUlZFaERoLXJOVm1mS09oRDlWbllBU2c?oc=5",
-  "sources": [
-   "딜사이트",
-   "생생비즈플러스",
-   "한국경제"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261202",
-  "last_seen": "20261202",
-  "pub": "202612011819"
  },
  {
   "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA - 매일경제",
@@ -1700,7 +2479,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011818"
  },
  {
@@ -1713,7 +2492,7 @@
   ],
   "outlet_count": 3,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011812"
  },
  {
@@ -1724,19 +2503,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011755"
- },
- {
-  "title": "2026 베트남 M&A 포럼: 가치 재정립, 미래 창조 - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekdRMmx0MXR1X2kydmNiMmhmaFB1MXczZUpLYkVPelhHSzNENmpRVTZaYVA5SlgtTm5kVmloYTd2Ukx2M2FxVmlNcnQwZjZsTHFtcWstOWpaeFNULVdTMXF2RS1VZ3U1b3pDSTVjMXJaY3gxZjRob0J0eG8wOFpSamlDUVFhTV9DelZQOUs5aTlRMW1LUk1wbQ?oc=5",
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261021",
-  "last_seen": "20261202",
-  "pub": "202612011748"
  },
  {
   "title": "유진투자證, 다올투자 3천억에 인수 … \"2년 내 합병\" (종합) - IT조선",
@@ -1761,6 +2529,18 @@
   "pub": "202612011743"
  },
  {
+  "title": "유진證, 다올證 인수… 2년 내 합병도 추진 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jVHJnQkd4X0QyMWo3LVhFckZESHc2dkFkYVl0eWVmWDlWcXgzbm1obWVMQWNONURGZUJVYTZkWE84M1JuYUZXZWpLMURMQmFaU1E?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261203",
+  "pub": "202612011741"
+ },
+ {
   "title": "[검사장비 삼각구도①] 엑시콘, 745억 지분 매각…본업 확장 승부수 - Daum",
   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByZERrcTVWNE5vTmNpWEJfMUtvcXJzTzVUMDNBdF9ydk9BVFJPbXlUYV9pMTZHZXV0c1JvdUNkOGNXZWR1S1E?oc=5",
   "sources": [
@@ -1769,7 +2549,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011740"
  },
  {
@@ -1780,7 +2560,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011740"
  },
  {
@@ -1791,8 +2571,21 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011739"
+ },
+ {
+  "title": "유진그룹, 다올투자증권 인수 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObnFOczRJTGRiN2NEUUtVVGh1UzRYdnNSUmpSQVFGSlNCcmZnV0tMLUNtaXhOTmp0aURmdlhoeG5PcnB1OUV6VHZyTVlGY2VKMnJJN1RWaUg1QQ?oc=5",
+  "sources": [
+   "뉴스퀘스트",
+   "뉴스핌",
+   "한국경제"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261201",
+  "last_seen": "20261203",
+  "pub": "202612011738"
  },
  {
   "title": "고경모 유진투자증권 대표 다올증권 인수로 중형 증권사 통합 시너지 증명(종합) - 아주경제",
@@ -1814,7 +2607,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011737"
  },
  {
@@ -1894,21 +2687,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011720"
- },
- {
-  "title": "유진그룹, 다올투자증권 품에 안는다…이병철 회장 지분 인수 - 뉴스핌",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5Mi03aXl6T3JiYnk0MmFtWVlMYlg2NHAxSTFvR3RPMlRtLUtNOFJQUkRoMEtockFxNlBBS3BDRThBTEFIMVB3RVlUYjM0ZzI5Z19hMTBCYmVGT1Rs?oc=5",
-  "sources": [
-   "뉴스퀘스트",
-   "뉴스핌",
-   "한국경제"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011719"
  },
  {
   "title": "현대건설, ‘힐스테이트 청계 센트럴’ 견본주택 오픈∙∙∙“청계천과 트리플 역세권” - 한국M&A경제신문",
@@ -1953,7 +2733,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011710"
  },
  {
@@ -1977,7 +2757,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011709"
  },
  {
@@ -2021,34 +2801,8 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011700"
- },
- {
-  "title": "백산 \"美 팹리스 업체 주식 133억원어치 취득…지분율 1%\" - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uOEttb1ZsMjZZZFJNS1VycGZKZ1c1WWo5MEItSTRXR0pXQkp6QzZrYWhUWHdNczczRWR0VnA0RXJhNlhrRlNTb0lTOFl6eXdZcHc?oc=5",
-  "sources": [
-   "매일경제 마켓"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011650"
- },
- {
-  "title": "포스코홀딩스, 자회사 지분 매각대금으로 2500억원 자사주 매입·소각 - 직썰",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mV1NsbEtNb05nZWRGQ3NjQUxNSnZLN0E5ZW1YMENwYWVCSzdnWXBvTi1ZQ0ZrUHFDUzhyYXlqQml1SENqa1ZXS1pOX21MZGI4Z3FEOGZwUjFrN24tTXppRlRxU3FSQ0pHWGwzVtIBbEFVX3lxTE9mV1NsbEtNb05nZWRGQ3NjQUxNSnZLN0E5ZW1YMENwYWVCSzdnWXBvTi1ZQ0ZrUHFDUzhyYXlqQml1SENqa1ZXS1pOX21MZGI4Z3FEOGZwUjFrN24tTXppRlRxU3FSQ0pHWGwzVg?oc=5",
-  "sources": [
-   "CatchNews",
-   "비즈트리뷴",
-   "직썰",
-   "철강금속신문",
-   "한경매거진"
-  ],
-  "outlet_count": 5,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011645"
  },
  {
   "title": "유진투자證, 다올투자 지분 50% 인수한다 - 매일일보",
@@ -2069,7 +2823,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011644"
  },
  {
@@ -2081,7 +2835,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011641"
  },
  {
@@ -2103,7 +2857,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011636"
  },
  {
@@ -2114,7 +2868,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011636"
  },
  {
@@ -2136,7 +2890,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011630"
  },
  {
@@ -2169,7 +2923,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011624"
  },
  {
@@ -2193,7 +2947,7 @@
   ],
   "outlet_count": 3,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011607"
  },
  {
@@ -2241,7 +2995,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011551"
  },
  {
@@ -2252,7 +3006,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011550"
  },
  {
@@ -2285,7 +3039,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011524"
  },
  {
@@ -2296,7 +3050,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011520"
  },
  {
@@ -2308,18 +3062,19 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261102",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011518"
  },
  {
   "title": "자회사 지분 팔아 주주에게 돌려준다…포스코홀딩스, 2500억 자사주 소각 - 한경매거진",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTVpEcUJoaXpiUkJTSlQ1ajB2TEdzdnE1MnFRNm1WVHBRVnVyc1d0enhhZXlpMGdaQUQzMG1jb3c1M18weVdXTkV5RWhCQjhiR2RVcmtWeEV6SUVROVktMWdKZFdPOU5qTGJRUw?oc=5",
   "sources": [
+   "철강금속신문",
    "한경매거진"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011517"
  },
  {
@@ -2400,17 +3155,6 @@
   "pub": "202612011408"
  },
  {
-  "title": "부동산 인수합병 프로젝트에 대한 '관심'이 변화하고 있습니다. - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QRXZzRDN5WFlpTkJfYU5DOGViYmp5MDJCU2lYRkV6aUNLaXc0bXR1S2hJNmQwUDFudUNUa25BZmttVlFxaVFiOWtsWENRV1h6bzVTbkM1VVMzT2VOLTBianJWQTZSa3FTUDM0amlPT1pqek5RWV80eTVn?oc=5",
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011357"
- },
- {
   "title": "경영권 지켜낸 이병철 회장, 왜 매각 카드 만지작거리나 - 톱데일리",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ka1B3MW1UYnBTX1lxS0ROV0REUFZVcG9lMjV2aDl4ZVJiM0M2dXl5djlDNFUxMHpfcTVULXRNZXRiU1JvZlQ4dlpNR2FZRkth?oc=5",
   "sources": [
@@ -2418,7 +3162,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011356"
  },
  {
@@ -2429,7 +3173,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011356"
  },
  {
@@ -2474,7 +3218,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011332"
  },
  {
@@ -2564,7 +3308,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011144"
  },
  {
@@ -2630,7 +3374,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011100"
  },
  {
@@ -2652,7 +3396,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612011013"
  },
  {
@@ -2685,7 +3429,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010911"
  },
  {
@@ -2753,7 +3497,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261030",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010711"
  },
  {
@@ -2786,7 +3530,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010700"
  },
  {
@@ -2798,7 +3542,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010633"
  },
  {
@@ -2832,7 +3576,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010602"
  },
  {
@@ -2899,7 +3643,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010503"
  },
  {
@@ -2967,7 +3711,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010132"
  },
  {
@@ -3000,7 +3744,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261201",
-  "last_seen": "20261202",
+  "last_seen": "20261203",
   "pub": "202612010122"
  },
  {
@@ -3392,17 +4136,6 @@
   "first_seen": "20261104",
   "last_seen": "20261201",
   "pub": "202611301948"
- },
- {
-  "title": "Wells Fargo, 인수합병 우려에 Salesforce 목표주가 215달러로 하향 - Investing.com 한국어",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSUZ0ZHl3VUV1dUVTOHFzQkRILVJwTkpFWUhfeHlZdEhQWWhQS29OclZJUWNHb3A3ZWFHVzZ3VkdsWFphc1gyWFRsM3QwZ3I3TFZTM1RkX0pKYlRjOHQ5RTh5eW1pTjEyTkZhVzJDRUtmVFNk?oc=5",
-  "sources": [
-   "Investing.com 한국어"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202611301943"
  },
  {
   "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥 - 한국경제",
@@ -8005,17 +8738,6 @@
   "first_seen": "20261127",
   "last_seen": "20261128",
   "pub": "202611261702"
- },
- {
-  "title": "다올투자증권 인수전…몸값보다 무거운 자본확충 부담은 - SR타임스",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11ajNmc2dHd2lvRFlUVlZkdENUb3V0dlNNUUdRUDhvQ3VJa1lDLUtITHFVZG45N0ZSeVRjT01laW1zdTNZcTFubVZnVkNPVWcyRnZjWUxMVzVHaFpPUFJtUHk4YWlWelJVR3Q00gFrQVVfeXFMTXVqM2ZzZ0d3aW9EWVRWVmR0Q1RvdXR2U01RR1FQOG9DdUlrWUMtS0hMcVVkbjk3RlJ5VGNPTWVpbXN1M1lxMW5tVmdWQ09VZzJGdmNZTExXNUdoWk9QUm1QeThhaVZ6UlVHdDQ?oc=5",
-  "sources": [
-   "SR타임스"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261127",
-  "last_seen": "20261128",
-  "pub": "202611261701"
  },
  {
   "title": "다올證, 매각 추진 속 저축銀 지분 222억 추가 취득…무슨 거래? - 이지경제",
@@ -14688,17 +15410,6 @@
   "pub": "202611221600"
  },
  {
-  "title": "국경 간 인수합병에서 외국인 투자자 심사를 위한 이론적 근거. - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0duQXY4OE9QS0Zydk1zY1gzdk55cFJHbnUzSEJhZXBXeGlUVi1lV3l4OC1URmlDV09fdjNiZ29MbGhuM2x1UzI4YmcxYmlZaTJHZkNNVHZFeFMxZjFTUUY4SGFFSFo0cVo2RXlmajJBVEFhZlpkakVEUEJyNE5lY1dleXZEbkVaRHhySm1kN3ZnbEFjblJCNkVGeWJFNE9z?oc=5",
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261122",
-  "last_seen": "20261124",
-  "pub": "202611221553"
- },
- {
   "title": "CTP의 베트남 SLP 5억 달러 인수 사례에서 우리는 무엇을 배울 수 있을까요? - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTNpamt5eW92ZTZtSUFuUHQtaGFwR0VsZkZIZVlqVlNIcTUxT3dCNGNJN3lsNm1kLXdOZmlvSmdIWXNtQjFkcFMtWlktTFNaVzBMbk5pTWVKQjFxUjl0ODhoeGNfOWsxM3FMZ1NnMWVvWjBMWTNzMW1WT0l6QlpYNUJyZGxXdl9BanJsZV9DVWU4NWd1RmVUamlHTzJBdXc?oc=5",
   "sources": [
@@ -18043,18 +18754,6 @@
   "first_seen": "20261119",
   "last_seen": "20261120",
   "pub": "202611190720"
- },
- {
-  "title": "퍼마파이프 인터내셔널, 3분기 수주 6500만달러·인도 법인 51% 인수 - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOeHlWSUl5d1QzT0U1QjZqcjFfNkFUOWZ4d0lwRmtLb2xHVWE3LW95SHJBWXhEcWcxNUg4RFAwa0JjdllyLW9KTjBUbzFaUDRHbXc?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261111",
-  "last_seen": "20261119",
-  "pub": "202611190702"
  },
  {
   "title": "인수 문턱 낮춘다고 주가 오르나…적대적 M&A의 딜레마 - 이데일리",
@@ -32358,18 +33057,6 @@
   "first_seen": "20261106",
   "last_seen": "20261108",
   "pub": "202611060644"
- },
- {
-  "title": "파이브9, 레벨AI 3억2500만 달러 인수..전액 현금 지급 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0RTRnNTlUdFkyNkxZVFhWTlpmWEw0WHJZem11Q0htWkxBSmQyNTNSc1lQQ3VHVVNUUDBZUzQ5eUE0bzFQN0h2eVRMYTY4VXB4d0E?oc=5",
-  "sources": [
-   "데이터투자",
-   "매일경제"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261001",
-  "last_seen": "20261108",
-  "pub": "202611060623"
  },
  {
   "title": "윌댄 그룹, 맨티스 인터미디에이트 인수 완료… 2억 8500만 달러 규모 - 데이터투자",
@@ -65258,16 +65945,6 @@
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lLVNVWHdxYy1kZmJralYydUNJMm5vUzRYeHVHZ1hGdmY3a0tXZERvNjBSWFVCaENHV21TbW1xTDhjUFo1Rks2c3lwSE42emhPdnRYdV9BbjVINW5laG9TM0NrRDdGOGdQWExZSE5B?oc=5",
   "sources": [
    "알파경제"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20260929",
-  "last_seen": "20261001"
- },
- {
-  "title": "“M&A 정보 먼저 샀다”…200억대 부당이득 적발 - 뉴스후플러스",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kYjN4LXZ2NkhWRm0xd3hsa3VSSXNoQklaRUhjaFVrRXg0dlZJSllta0NwbGF0X0JkbW5Fcm5kc2psNVNfeFNMbG5NSk5tQkNOYllXMlBLUUFHV2REZkxyRmFEZlpkZF9IWWpoV0VR?oc=5",
-  "sources": [
-   "뉴스후플러스"
   ],
   "outlet_count": 1,
   "first_seen": "20260929",
