@@ -1,10 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>45ST0DVXRDZY43VM</RequestId><HostId>ErQ+qAUZ5IRD4Usoh4S7vXgZ34S+lWNaJCbVAtqkE37iqvh1dg
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>MN4HH34GXPVM7E9M</RequestId><HostId>791pIH7YnK91m+gWmUBK3Tp9BtQ1hs3w1qPnz7NTrpmTZDduxr
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>S3P05MM49JN8KWE4</RequestId><HostId>Kxep+qGuFceL69ANCkhaYXYSPJiHSFsIG+NqY5LIUV+2N3AH6i
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>MN4RQ61B5B8RR4JZ</RequestId><HostId>mLUiqwaSE3qj/wa/+PSkOYbqNUNQFbwPTBjnxhZptsFVjoxtRG
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>S3P1GXSF3DM5QB2T</RequestId><HostId>U7jg27Jz+nzAiAMrzsXbhHCxN1bLkvGAcSvD3t04e1MfbK+d/n
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>ACWJ4GQY40DZ6VH4</RequestId><HostId>jgzCO8c3wXDRI+yxWP/s3Eu1hJPSJUHvp3cWG8cJFDZN59Ke06
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>1Q5HZ8F6PYXD8YRY</RequestId><HostId>vpwQXPtvpUZCNgYdfvwGObyqvSzGgFcYF9Ik3IzVLmwLwrB+8x
-  2026-12-02 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2408건 (이번 신규 0건, LLM 0건)
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 2, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A-W            Vestfundr, LLC                                                2089980     20261202    edgar/data/2089980/0002089980-26-000006.txt                                                
+  2026-12-02 8-K 164건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>ACWM23Q623AGH26T</RequestId><HostId>9EBvgsDinfJymVyTo9AGnl7y6mMsx/Amz9qnlMyG3/odyDJVJJ
+  2026-12-03 8-K 0건
+새로 확인할 8-K 164건
+저장: 딜 2423건 (이번 신규 15건, LLM 0건)
