@@ -620,11 +620,9 @@
   "market": "K",
   "report_nm": "주권매매거래정지              (영업양수도)",
   "category": "영업양수도",
-  "detail_attempts": 5,
-  "no_detail_api": true,
+  "detail_attempts": 1,
   "detail_done": true,
-  "summary": "오르비텍이 영업 양수를 결정했습니다.",
-  "summary_src": "title"
+  "fix_v": 6
  },
  {
   "rcept_no": "20261202900216",
@@ -1634,9 +1632,12 @@
   "market": "Y",
   "report_nm": "합병등종료보고서(합병)",
   "category": "합병",
-  "detail_attempts": 4,
+  "detail_attempts": 5,
   "detail_done": true,
-  "fix_v": 6
+  "fix_v": 6,
+  "no_detail_api": true,
+  "summary": "우성이 합병을 완료했습니다.",
+  "summary_src": "title"
  },
  {
   "rcept_no": "20261201000200",
