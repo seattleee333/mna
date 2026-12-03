@@ -620,7 +620,7 @@
   "market": "K",
   "report_nm": "주권매매거래정지              (영업양수도)",
   "category": "영업양수도",
-  "detail_attempts": 1,
+  "detail_attempts": 2,
   "detail_done": true,
   "fix_v": 6
  },
