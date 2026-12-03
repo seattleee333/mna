@@ -1,5 +1,28 @@
 [
  {
+  "title": "하트 행크스, 스트랜에 주당 4.60달러 현금 피인수..64% 프리미엄 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rdVItS3lkNklqaWJacGxoLV9VdHpnMkgwbEd2cUFuSVhfRHJOamlaaVA5M0oydDV4UWo0TzAxV1dlMXM0WG5zalBKUWFXSkprQnc?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261121",
+  "last_seen": "20261204",
+  "pub": "202612040457"
+ },
+ {
+  "title": "'머스크 제국' 합병...손해는 스페이스X 주주 몫? - SBS Biz",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpdmxIUW5UR3lMcVVKNEUySmN3cFgxcmxDaWV6V3FmVkF4N0JSSjVjTDVmekFoOWpUTXQwVjZCaUxtNi1ObHM0UjM5Z3FJenU5X0ZZ0gFYQVVfeXFMTnhuU1ZYOWZ4VUtxU25lcE5ZSF9nRWJ4eWRZZmlLd0dfb25lWkhSS1ROdnd0ZG9qOTJXalBTQ1ViOW5qdGlTY0J0S0VnUUdsQ19OSXlWRzEtSA?oc=5",
+  "sources": [
+   "SBS Biz"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261204",
+  "last_seen": "20261204",
+  "pub": "202612040451"
+ },
+ {
   "title": "Waymo, 직원 지분 5억 달러 매각 논의…기업가치 1,400억 달러 - 블룸버그 - Investing.com 한국어",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nVncxaXhDaUItX3pyU2ZjRW5OME9iSnlYS0NVMVhFSE1CUDE2UEJZZmxJbG9FY2NDZWUwWTFkR2JZWVd1ektmMk15UXVhR2hjalVBTURpdkF0YTR1VWJsSkY1cjRmRnVkaDJLQ3oxdUY?oc=5",
   "sources": [
@@ -102,11 +125,14 @@
   "title": "“M&A 정보 먼저 샀다”…200억대 부당이득 적발 - 뉴스후플러스",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kYjN4LXZ2NkhWRm0xd3hsa3VSSXNoQklaRUhjaFVrRXg0dlZJSllta0NwbGF0X0JkbW5Fcm5kc2psNVNfeFNMbG5NSk5tQkNOYllXMlBLUUFHV2REZkxyRmFEZlpkZF9IWWpoV0VR?oc=5",
   "sources": [
+   "경기일보",
    "뉴스웍스",
    "뉴스포스트",
-   "뉴스후플러스"
+   "뉴스후플러스",
+   "조선일보",
+   "조세일보"
   ],
-  "outlet_count": 3,
+  "outlet_count": 6,
   "first_seen": "20260929",
   "last_seen": "20261204"
  },
@@ -178,6 +204,17 @@
   "first_seen": "20261204",
   "last_seen": "20261204",
   "pub": "202612032235"
+ },
+ {
+  "title": "홍리 그룹, 쎌 에너지 지분 20% 8000만 달러에 인수 계약 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RT1k0NUczMTlVT003SDQ1Q1llQW1zTVNHWkgxMlV3ODRYY2dNWmFsUmRKTmxQMGdQZzhZdTVHbk04azRtSG1LYm5OQW0wNFZncWc?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261117",
+  "last_seen": "20261204",
+  "pub": "202612032228"
  },
  {
   "title": "Berkshire Partners, Teraco 잔여 지분 Digital Realty에 매각 By Investing.com - Investing.com 한국어",
@@ -717,6 +754,17 @@
   "pub": "202612031418"
  },
  {
+  "title": "그래디언트, 현금·자회사 지분가치 2,056억 원…시가총액 47% 웃돌아 - 한국원자력신문",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUWhDUmFucXhfRG4zdW0xZTRTOGRWMEk0cnRaSkd3LU5NZkFUbllIRmhXUXBtY3N4eWhIQTFDaTJWNkNEdHduSldQZF9wQnowN0pHSWIzdmdzUjZOV3dveVNjWEcwZUxqWHZv0gFrQVVfeXFMTlNRaENSYW5xeF9EbjN1bTFlNFM4ZFYwSTRydFpKR3ctTk1mQVRuWUhGaFdRcG1jc3h5aEhBMUNpMlY2Q0R0d25KV1BkX3BCejA3SkdJYjN2Z3NSNk5Xd295U2NYRzBlTGpYdm8?oc=5",
+  "sources": [
+   "한국원자력신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261203",
+  "last_seen": "20261204",
+  "pub": "202612031418"
+ },
+ {
   "title": "상상인증권, 매각 협의 넉 달째∙∙∙최대주주 지분 절반 담보로 묶여 - 한국M&A경제신문",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cDhrTXF4SEFwdUtXYnVockFWNzBfaEo4aDFDcDlGSHhqYVFnTVVhVVBHYjAtOElfdUdTVG1OWUt4ZUUyR2VCMENZU2ZfRTQ1eGVUYXlkOXZXMkNqX2NiR0xRTnhKdkZwT3c?oc=5",
   "sources": [
@@ -828,17 +876,6 @@
   "first_seen": "20261203",
   "last_seen": "20261204",
   "pub": "202612031325"
- },
- {
-  "title": "그래디언트, 현금·자회사 지분가치 2,056억 원…시가총액 47% 웃돌아 - 한국원자력신문",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMUIwWXZrY3g5QXozQkNFdXlPLTctcXFGajNGT2JwbU03MFdFUDB6RkRDdXJaZ3RHX3p4TkEzX196eEZaMG84MmQtVDZsWUJ3cXFvcFl3NnZpdmxWSkVYdURSVl9zVXPSAWtBVV95cUxOU1FoQ1JhbnF4X0RuM3VtMWU0UzhkVjBJNHJ0WkpHdy1OTWZBVG5ZSEZoV1FwbWNzeHloSEExQ2kyVjZDRHR3bkpXUGRfcEJ6MDdKR0liM3Znc1I2Tld3b3lTY1hHMGVMalh2bw?oc=5",
-  "sources": [
-   "한국원자력신문"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261203",
-  "last_seen": "20261204",
-  "pub": "202612031258"
  },
  {
   "title": "스페이스X와 테슬라 합병, 생각보다 수월할 수 있는 이유는? - Benzinga",
@@ -1423,8 +1460,20 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261203",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612030646"
+ },
+ {
+  "title": "MESHFLOW ACQUISITION COR, HGP 합병 S-4 초안 비공개 제출..원전 상장 추진 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rNXJMLW9LMF9CMmlyd0lGNTR4RndMRkYyb1RweXNNMXRhdGFrUFpGeVRWaW5mRTBaSC0wdnB0ZWpnTWdzS3A2enJHVU03Zl92VGc?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261204",
+  "last_seen": "20261204",
+  "pub": "202612030636"
  },
  {
   "title": "드릴링 툴스 인터내셔널, 솔티어·폭슬리 인수 승인 표결 내년 1월 4일 주총 - 매일경제 마켓",
@@ -1435,17 +1484,6 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261203",
-  "last_seen": "20261204",
-  "pub": "202612030635"
- },
- {
-  "title": "MESHFLOW ACQUISITION COR, HGP 합병 S-4 초안 비공개 제출..원전 상장 추진 - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16XzdHYjVTeVJPdE91ZUY3YW1lVUJsMFdrZzJDNS1YNzFlaF9XcmJQbnZ5MUZ4TDdQcGtneEFoZ1l0ckNUN0xZR2tSLTM2WGd5a1E?oc=5",
-  "sources": [
-   "매일경제 마켓"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261204",
   "last_seen": "20261204",
   "pub": "202612030635"
  },
@@ -1839,7 +1877,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261103",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612022209"
  },
  {
@@ -2690,7 +2728,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612021457"
  },
  {
@@ -3182,7 +3220,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612021055"
  },
  {
@@ -3526,7 +3564,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261202",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612020722"
  },
  {
@@ -3550,6 +3588,17 @@
   "first_seen": "20261202",
   "last_seen": "20261204",
   "pub": "202612020720"
+ },
+ {
+  "title": "LG생건, 2100억 투입한 해태htb 결국 매각…수익구조 재편 방향에 쏠리는 관심 - 소셜밸류",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tZEt5SGJfSkctbjYzRU9fbGtoRkhaX01VZG5LZ25vYjRrdmR1TjA2eXhROGZqMm95aEo2MTYzbjRlYzJaQ2NfcEQ3aHBzc1M1SzFTeWd3WmFFb3ZqNEgzUFZ2MNIBbEFVX3lxTE1NZ0hlQzFuTUJiTEN0N2RWU3h3X1VfMkQ4QTA1dmFDMUtBUlI1X3B0ZWRMaDBZZTFvS1BRNnBYSzJLNDdhQVFzeTVLQW1WNTNEWlNfaTJMeEZ4N1ZYbGpQMS0yOENEcXg1amp4QQ?oc=5",
+  "sources": [
+   "소셜밸류"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261204",
+  "last_seen": "20261204",
+  "pub": "202612020716"
  },
  {
   "title": "[오케스트라PE-KMCT M&A]② 대기업 '비핵심'에서 독립 동관기업으로…KMCT의 20년 - 블로터",
@@ -3626,7 +3675,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261202",
-  "last_seen": "20261203",
+  "last_seen": "20261204",
   "pub": "202612020633"
  },
  {
@@ -17900,18 +17949,6 @@
   "pub": "202611202314"
  },
  {
-  "title": "빌컴 홀딩스, TPG 컨소시엄에 60억달러 피인수..31% 프리미엄 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEM1JMRGc4THZuS0FtX2FGN1JtR1ZtRXF2RVVWaE1IWS1yQ1FjRzlQSGFFVVIxdU5EZTF0RGprNjlEdTBxdmc?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261121",
-  "last_seen": "20261122",
-  "pub": "202611202306"
- },
- {
   "title": "합작법인, 지분율보다 헤어지는 조항을 먼저 씁니다 - 브런치",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lNklUMTBEb1ZDLTRVQmNldmxHVDVGeTB5bVlDeDhKenhHVHpSUFB5dzc5ZG9Uc0FfaS1PRWk4TGVoR0p1Q2otUm1JSTF5dw?oc=5",
   "sources": [
@@ -23279,17 +23316,6 @@
   "first_seen": "20261117",
   "last_seen": "20261117",
   "pub": "202611170455"
- },
- {
-  "title": "캐내디언 내추럴 리소시즈, 어드밴티지 에너지 25억3000만 달러 인수 확정 - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBheWs5S0dLbzIzb0tHQ1FHVmYzZGFQQ1lGUkRkRGpuUzlNQ1hkcUlqS3U2MHZVeDNPZlJkZkFMM09US3dVcmZNV01nWU9KdGdUQ1E?oc=5",
-  "sources": [
-   "매일경제 마켓"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261117",
-  "last_seen": "20261119",
-  "pub": "202611170422"
  },
  {
   "title": "파토스커뮤니케이션스, EOF 지분 100% 인수 계약 - 비건뉴스",
