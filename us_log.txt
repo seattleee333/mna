@@ -1,10 +1,10 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>EN8KRXBFN6HMVJMG</RequestId><HostId>9bL+mdAqvP7nJ+WhbdLDBfoTQPFOCRbbAUOQ0yVk7+HOWjL5HZ
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>CEQ52XR3ES96NEWF</RequestId><HostId>TCbInvJvkjCX4I5nlAgc3WIehJdIPAoz/qDM4U4aHuwjMDX4ye
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Q1TWEVCJNMYZVFJS</RequestId><HostId>Y+xgB0wgilCowhQvunIJdtQ6OUt4nrh+xSy+Owflnpw+DTeqSf
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>71FKFH9B18A699VA</RequestId><HostId>bWwGOQl19Ys02WdHsefzc8RWJ7sm9EUhxDQolXdsoTrGpYh7XW
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Q1TGAGK1KA2MBW3E</RequestId><HostId>+U4FO23PlrXW/DNfbisbnci6IOStxOyNJHn1hREqA/PVCDghiw
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>71FZ9CNECK685DN0</RequestId><HostId>OhUNsGa2vzkU//2K+yr+eu+UnQuAS2POroN45i2R6zbGjXKc1O
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Q1TS55FW22PKSEGY</RequestId><HostId>OAKlVrSdtfAkvGfBXfQjl47jKKeFFjwyIfff5LMwZrH6WdzP3J
-  2026-12-04 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2431건 (이번 신규 0건, LLM 0건)
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 4, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              MINISTRY PARTNERS INVESTMENT COMPANY, LLC                     944130      20261204    edgar/data/944130/0000944130-26-000031.txt                                                
+  2026-12-04 8-K 197건
+새로 확인할 8-K 197건
+저장: 딜 2441건 (이번 신규 10건, LLM 0건)
