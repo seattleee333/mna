@@ -1,5 +1,17 @@
 [
  {
+  "title": "[다올투자증권 M&A] 대주주는 1만3007원, 개미는 3180원…경영권값 불균형 : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNjFOaWcwRlZNaG5nRFhETjdoM0wwQTlmVzdPTFFQenNwblhOWF9uMWZGa1c3aE1Zb2hpVmlMWmF3d2sxcUpxMTN6VGVEVUxlbXh2LVZvcUJIQjZsdTJqOEhVVnRBQ1JUV0c4OV9pTmNMbDlsbXNOOU4wSDk2M3FTbmpKcnJPZjFPV2tKTWtNUQ?oc=5",
+  "sources": [
+   "Naver Blog",
+   "딜사이트"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261203",
+  "last_seen": "20261205",
+  "pub": "202612051214"
+ },
+ {
   "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’ - Chosunbiz",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSzRqVGltc1M1eThxdHZ4UnktMndqUllTekdsLXFfU3BxSkxVOTdMSG5DMTN5aVpkbHZQVDNCNHJqVXdYUXBuV3NxeFV3ellSVkhxZVhycDFReUZLLUhBNGxIdkV2cHhIRTY0eVpHeHc1QklQWW45bUxqd05VQm9WLTdyYkrSAZgBQVVfeXFMTXh5LWhrTS0yUlpzejZLeWtidGVoVHNCeGtQTXIxb2cxOTNBR254X2U1TUZCbmptLUxaenRKOFN0SHVXeTQzVlQ5cnFVYnFZZFpnTHoxbEFXNHlNSm03U2FyN3ByaTZhVHNTZmNDMkNhTnVTeVdTdktkdkxDbXFzWkUzMktydEhIRUNZNmFOYUFCbTZOdC1kVVQ?oc=5",
   "sources": [
@@ -49,18 +61,21 @@
    "뉴스토마토",
    "매일경제",
    "매일경제 마켓",
+   "미디어펜",
    "서울경제",
    "세계비즈",
    "아시아투데이",
    "연합뉴스",
+   "이데일리",
    "전자신문",
    "조세금융신문",
    "지디넷코리아",
    "코리아리포트",
    "한국경제",
-   "한스경제"
+   "한스경제",
+   "헤럴드경제"
   ],
-  "outlet_count": 17,
+  "outlet_count": 20,
   "first_seen": "20261113",
   "last_seen": "20261205",
   "pub": "202612051117"
@@ -3440,17 +3455,6 @@
   "first_seen": "20261203",
   "last_seen": "20261205",
   "pub": "202612030719"
- },
- {
-  "title": "[다올투자증권 M&A] 대주주는 1만3007원, 개미는 3180원…경영권값 불균형 - 딜사이트",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55S05YRDJ4RWxZR3RzSXo5YUtrcUN3eTlpa2dRNmlVQ0syVzJWSFlqak42aGlzc0MtLWkzUnVBZktNckRKVXZKNjZXS0VBTlk?oc=5",
-  "sources": [
-   "딜사이트"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261203",
-  "last_seen": "20261204",
-  "pub": "202612030715"
  },
  {
   "title": "SILICON VALLEY ACQUISITI, EigenQ 합병 기업가치 30억 달러 제시 - 매일경제",
