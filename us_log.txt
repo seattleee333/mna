@@ -1,10 +1,8 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>CEQ52XR3ES96NEWF</RequestId><HostId>TCbInvJvkjCX4I5nlAgc3WIehJdIPAoz/qDM4U4aHuwjMDX4ye
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0RD1TB5W17GS14DN</RequestId><HostId>iO+y00r9aHQ9omvIuSXmV0zSPeOGYIhCZ3+miYK4W64PmhpD19
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>71FKFH9B18A699VA</RequestId><HostId>bWwGOQl19Ys02WdHsefzc8RWJ7sm9EUhxDQolXdsoTrGpYh7XW
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0RD5CP3K16MZN3WS</RequestId><HostId>TRXgvjqsxIjBRCc2hnQ2UTtTd3+cgWVRr6xCHr34QmfPhRVqZX
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>71FZ9CNECK685DN0</RequestId><HostId>OhUNsGa2vzkU//2K+yr+eu+UnQuAS2POroN45i2R6zbGjXKc1O
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0RD7G478AHP96TCX</RequestId><HostId>qTaQbutwE0w4q3jSum+VMiprkSITg/kNNQUvULi0oc80Sqew7E
   2026-11-26 8-K 0건
-  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 4, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              MINISTRY PARTNERS INVESTMENT COMPANY, LLC                     944130      20261204    edgar/data/944130/0000944130-26-000031.txt                                                
-  2026-12-04 8-K 197건
-새로 확인할 8-K 197건
-저장: 딜 2441건 (이번 신규 10건, LLM 0건)
+새로 확인할 8-K 0건
+저장: 딜 2441건 (이번 신규 0건, LLM 0건)
