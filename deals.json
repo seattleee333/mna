@@ -22,6 +22,26 @@
   "detail_done": true
  },
  {
+  "rcept_no": "20261207000055",
+  "date": "20261207",
+  "corp_code": "00923826",
+  "corp_name": "일월지엠엘",
+  "stock_code": "178780",
+  "market": "K",
+  "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+  "category": "유상증자",
+  "kind": "capital",
+  "direction": null,
+  "buyer": null,
+  "seller": null,
+  "target": null,
+  "amount": 2999996685,
+  "note": "증자방식: 제3자배정증자",
+  "summary": "일월지엠엘이 제3자배정증자 방식으로 30억원을 조달합니다.",
+  "sum_v": 3,
+  "detail_done": true
+ },
+ {
   "rcept_no": "20261125100016",
   "date": "20261207",
   "corp_code": "00631518",
@@ -30,8 +50,10 @@
   "market": "Y",
   "report_nm": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )",
   "category": "합병",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "SK이노베이션이 합병 증권신고서를 제출했습니다.",
   "summary_src": "title"
  },
