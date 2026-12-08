@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>6H10YWDTZ1A7W1D5</RequestId><HostId>2CcRjs7pBqppH4AzOHESLDvxPJtpNy1tHN1U5OuAbZWRRkU6dr
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>JHR0FE71J5G0BHDX</RequestId><HostId>tMmk0DDua4p+/aLmVRVfV97JIAULLSkMRB9pWcYe4/jikhfL3g
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>6H19VJAQ8H6FBJQ6</RequestId><HostId>9rSwk5F40mRuS3vR0ePy18MUI0aVXz40ocKGfPKH3woAaGBoQK
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>JHR9D5N12TJ5F49J</RequestId><HostId>df2g4GievSEJbc3WMz8X9yyvJmrdjrCJOXem5PglXXIthMMVYr
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>6H10PVF4XGJQMPEB</RequestId><HostId>oBOAvgX2ECxwweCYB/GWDjC7FpwI07SnEIZOvW+LQB3GyiO41B
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>JHR0H2A8PGVW4NJ5</RequestId><HostId>M8GcXWZpjJ+MKo0R2gxGvqgb2uE8Dx1tB6xlVvvzrRgfta2TDX
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>WNTE531R9HPCD16R</RequestId><HostId>E2uIcKdStutlDbZ5Yg0kq7szXMk070Xe8oKigL+CXP+H/Zm2Wk
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AK9FRCRY19KX94WB</RequestId><HostId>kFQf/BPg/Otsx79tRB288zxZlBZhv3VugWJvMw8UIrBIFYe5nc
   2026-12-07 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>WNT6Q01A1RT9V1G4</RequestId><HostId>kDgKoOIhHiIwEKENqt2fSs7AbnuXVJqAsn9SGzxldSgd4/abHs
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>K2N843GS88BDX9FF</RequestId><HostId>Scij20NvN058+GD0pKwqbiDZRr34DwP/Xc8rcSm1sbSiiEXma3
   2026-12-08 8-K 0건
 새로 확인할 8-K 0건
 저장: 딜 2441건 (이번 신규 0건, LLM 0건)
