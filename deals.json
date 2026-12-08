@@ -1,5 +1,22 @@
 [
  {
+  "rcept_no": "20261208900627",
+  "date": "20261208",
+  "corp_code": "01214743",
+  "corp_name": "더네이쳐홀딩스",
+  "stock_code": "298540",
+  "market": "K",
+  "report_nm": "타법인주식및출자증권취득결정(자율공시)(종속회사의주요경영사항)",
+  "category": "타법인 주식 취득·처분",
+  "raw_probe": {
+   "fetch_failed": "notzip:<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
+  },
+  "no_detail_api": true,
+  "detail_done": true,
+  "summary": "더네이쳐홀딩스의 종속회사가 타법인 주식 취득을 결정했습니다.",
+  "summary_src": "title"
+ },
+ {
   "rcept_no": "20261208900340",
   "date": "20261208",
   "corp_code": "00276083",
@@ -96,6 +113,40 @@
   "summary": "ESR켄달스퀘어리츠가 이에스알켄달스퀘어에셋2호위탁관리부동산투자회사 지분을 345억원에 인수합니다.",
   "sum_v": 3,
   "detail_done": true
+ },
+ {
+  "rcept_no": "20261208000297",
+  "date": "20261208",
+  "corp_code": "00602279",
+  "corp_name": "그린플러스",
+  "stock_code": "186230",
+  "market": "K",
+  "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+  "category": "유상증자",
+  "kind": "capital",
+  "direction": null,
+  "buyer": null,
+  "seller": null,
+  "target": null,
+  "amount": 9999995500,
+  "note": "증자방식: 제3자배정증자",
+  "summary": "그린플러스가 제3자배정증자 방식으로 100억원을 조달합니다.",
+  "sum_v": 3,
+  "detail_done": true
+ },
+ {
+  "rcept_no": "20261208000290",
+  "date": "20261208",
+  "corp_code": "00545716",
+  "corp_name": "롯데렌탈",
+  "stock_code": "089860",
+  "market": "Y",
+  "report_nm": "주요사항보고서(주식교환ㆍ이전결정)",
+  "category": "주식교환·이전",
+  "no_detail_api": true,
+  "detail_done": true,
+  "summary": "롯데렌탈이 주식교환·이전을 결정했습니다.",
+  "summary_src": "title"
  },
  {
   "rcept_no": "20261208000255",
