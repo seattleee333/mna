@@ -1,0 +1,152 @@
+{
+ "date": "20261208",
+ "base_dates": [
+  "20261208",
+  "20261207"
+ ],
+ "pick": {
+  "score": 70.7,
+  "buyers": [
+   "배럴"
+  ],
+  "target": "컴포트랩",
+  "amount": 59200000000,
+  "cat": "타법인 주식 취득·처분",
+  "kind": "stake_in",
+  "date": "20261207",
+  "market": "K",
+  "corp": "배럴",
+  "stock": "267790",
+  "rcept": "20261207000409",
+  "summary": "배럴이 컴포트랩 지분을 592억원에 인수합니다 (인수 후 지분율 100.00%).",
+  "rcepts": [
+   "20261207000409"
+  ],
+  "structured": true,
+  "news": [
+   {
+    "title": "배럴, 컴포트랩 인수",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qSm5GTWJCWlpZR3VncjlzS0RCaXlqeFZ0dU1pM1JtTHU2UFFDZXRvSGc1TkdtVTVyUkVGUjZlZEJXaW01aDNqWWZKNkMyN2p3YUJ0dFVlVTNNT2MtellR?oc=5",
+    "src": "스마트투데이",
+    "n": 1,
+    "pub": "202612071726"
+   }
+  ]
+ },
+ "others": [
+  {
+   "score": 70,
+   "buyers": [
+    "롯데렌탈"
+   ],
+   "target": "",
+   "amount": null,
+   "cat": "공개매수",
+   "kind": null,
+   "date": "20261207",
+   "market": "Y",
+   "corp": "롯데렌탈",
+   "stock": "089860",
+   "rcept": "20261207000420",
+   "summary": "롯데렌탈이 공개매수 결과를 보고했습니다.",
+   "rcepts": [
+    "20261207000420"
+   ],
+   "structured": false,
+   "news": [
+    {
+     "title": "[M&A 캘린더][12월 7~11일] TPG, 롯데렌탈 공개매수 대금 결제 : 네이버 블로그",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODJzd2JPcG1NTHBxVWE3amlObVE4MHc1cldaUWpiLVI4UzdOMzZEeGtSdDNDeXR0RmlnRHE2cXZrOENKT01Id0Y2ZVR0Rjh1eE1pa0F4MmFSdFZpQzNBSUs0R0d6ZV93OVpKdjM4VEJxa1pkRVo4Vy03SDJSOXVDWk43blZQSkFNamtGeTZobw?oc=5",
+     "src": "Naver Blog",
+     "n": 2,
+     "pub": "202612080631"
+    },
+    {
+     "title": "롯데렌탈 공개매수 응모 83.4%…상장폐지 문턱 95%까지 52만주 남았다",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3alJKdlNIM1ZyVHBZQ3ZwSXQtY05GZjhFU1p3dURMR0JuY3FOek5DdWVaV3EtN1gtblNMZmRXbXBob0N2dWFjWmRWZ0I1RlRrbkJJc2dvUDJab2duM09hYnNXTmJtNkR3N3c?oc=5",
+     "src": "중기이코노미",
+     "n": 1,
+     "pub": "202612081015"
+    },
+    {
+     "title": "[롯데렌탈 M&A] 2조 투입한 TPG, 상장폐지까지 남은 절차는",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HN290ZDZFM3Z5VndlcHFQS3hud2N0aWVjM2ptUFFMb0dfUnppQTczeUxFSHRBNmVtSW96bkJDeC1HeV9QR1QyUElyU2RKcjFDV3I4Z3JaVlBjYm5nNGdQQ25Vd0tzX3NY0gFsQVVfeXFMTjFFREdwOGlmYzNmUlN4U29TV2NoQUZ5SmJYejByVzFudlJJVmZiTkd2VlItVGxWSkV0VTFGcVdvSVByaXFBZi16TUpGR3k1V29jS0hDdUZtS29wWEtBbkVsTEg3VF9yZjVGQXZx?oc=5",
+     "src": "블로터",
+     "n": 1,
+     "pub": "202612072252"
+    }
+   ]
+  },
+  {
+   "score": 65.8,
+   "buyers": [
+    "엔켐"
+   ],
+   "target": "THE GROWHUB LIMITED",
+   "amount": 596880000000,
+   "cat": "타법인 주식 취득·처분",
+   "kind": "stake_in",
+   "date": "20261207",
+   "market": "K",
+   "corp": "엔켐",
+   "stock": "348370",
+   "rcept": "20261207900652",
+   "summary": "엔켐이 THE GROWHUB LIMITED 지분을 5,969억원에 인수합니다.",
+   "rcepts": [
+    "20261207900652"
+   ],
+   "structured": true,
+   "news": []
+  }
+ ],
+ "sector": {
+  "id": "consumer",
+  "name": "식품·유통·소비재",
+  "n": 112,
+  "years": [
+   25,
+   20,
+   27,
+   14,
+   26
+  ],
+  "label": "유지",
+  "median": 225,
+  "news30": 105
+ },
+ "news_top": [
+  {
+   "title": "유진투자증권, 다올투자증권 경영권 지분 3002억 원에 인수 추진…위원회 “일반주주 보호 미흡”",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FS294VUREWDlsMVhhWlNLYzBMS1RXcjN5Y1R6b0RPMVpkZGJPVVU3amV5VEIxczduazFEMU5NNzhrbWFYRlBWTUFuMzF3YzNEMEdDVFNmeXJndjM2c0FtcEFobW5yTXE2OWZYSVBuc9IBb0FVX3lxTE9FS294VUREWDlsMVhhWlNLYzBMS1RXcjN5Y1R6b0RPMVpkZGJPVVU3amV5VEIxczduazFEMU5NNzhrbWFYRlBWTUFuMzF3YzNEMEdDVFNmeXJndjM2c0FtcEFobW5yTXE2OWZYSVBucw?oc=5",
+   "src": "CEO스코어데일리",
+   "n": 54
+  },
+  {
+   "title": "삼성전자, 20조 규모 美 데이터센터 냉각업체 모덱서스 인수 추진",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaDRESGFXSGREV0Z3SGl1aXRQRTJRYzV1QVdWUXFnSXpLamdmdm82eWRkNjB5RUlrXzRpdFRFSERUX0dLV1RRR21ENGtYclF3cllrUF8zNDNwZFIxaUdXeWF1eFNaNnBPXzdCZ1dDNA?oc=5",
+   "src": "Chosunbiz",
+   "n": 34
+  },
+  {
+   "title": "삼성전자, 美 데이터센터 냉각기업 모덱서스 인수 임박…역대 최대 M&A 되나",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtX0NvblllOE50VVh0OTNHUW9JOHZDRHNNZUZ6U1dnSWQxSTBfMGlrMDNlTlRjTklxNEktdlZmbEFpaElSeFNPbUxmU1VTUEd0T2UweExPZk16SWg2RFppMWRibHBjQWRGSTJJ0gFvQVVfeXFMT213T004XzVvZXRjVmJhbkZ2dFJOMkRNSDg5X0pZcGY0QzJlZjh6V1ZFWFpRRXBpQUh4aFVyRXRHdXBrVnJRZ1QyU090N2xNYlVPMjV1amstZjlaYlhnTkxPSjY0NHE1Vmh2enVnZTE0?oc=5",
+   "src": "Chosunbiz",
+   "n": 25
+  }
+ ],
+ "text": {
+  "headline": "배럴, 컴포트랩 지분 592억원 인수",
+  "short": "배럴이 컴포트랩 지분을 592억원에 인수한다고 공시했어요.",
+  "explain": "한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.",
+  "context": "식품·유통·소비재 업종은 최근 5년간 상장사 인수 공시가 112건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 225억원이에요.",
+  "disp": "공시일 12/07",
+  "amount_text": "592억원",
+  "linkedin": "[오늘의 M&A] 배럴, 컴포트랩 지분 592억원 인수\n\n· 공시일 12/07 · 타법인 주식 취득·처분\n· 금액: 592억원\n\n배럴이 컴포트랩 지분을 592억원에 인수한다고 공시했어요.\n한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.\n\n식품·유통·소비재 업종은 최근 5년간 상장사 인수 공시가 112건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 225억원이에요.\n\n공시에 적힌 사실만 정리했어요. 인수 목적·지분율 등 자세한 내용은 공시 원문을 확인하세요.\n\n#M&A #인수합병 #기업인수 #오늘의딜 #식품유통소비재 #컴포트랩",
+  "linkedin_comment": "더 많은 오늘의 딜과 업종별 동향은 여기서 볼 수 있어요 👉 https://seattleee333.github.io/mna/deals.html",
+  "instagram": "📌 오늘의 M&A · 12월 8일\n배럴, 컴포트랩 지분 592억원 인수\n\n배럴이 컴포트랩 지분을 592억원에 인수한다고 공시했어요.\n\n📊 식품·유통·소비재 업종은 최근 5년간 상장사 인수 공시가 112건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 225억원이에요.\n\n공시 사실만 정리했어요. 자세한 내용은 공시 원문에서 확인하세요.\n더 많은 딜은 프로필 링크에서 🔗\n\n#M&A #인수합병 #기업인수 #오늘의딜 #식품유통소비재 #컴포트랩",
+  "note": "공개된 공시를 정리한 참고 정보이며 투자 권유가 아닙니다. 보도 내용은 확정되지 않았을 수 있어요.",
+  "related": "- 배럴, 컴포트랩 인수 (스마트투데이)"
+ },
+ "score_note": "공시 규모·보도량·거래 유형·시장으로 계산한 주목도 점수",
+ "blog": "blog/20261208.html"
+}
