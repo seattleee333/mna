@@ -1,5 +1,959 @@
 [
  {
+  "title": "하만 인수 때보다 통 크게 질렀다…삼성전자 '현금 19조 빅딜' - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10eXE0SWVET3gxek9GdnRwYXFNN0NKSV9CcTRpNXJaOTRaNEVGZHN5WllULVYzaHFIY2pmenNTa2VHQ2lnSXdPNktOOXZHR0tHblJYSjIxakhSUQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091326"
+ },
+ {
+  "title": "유진-다올 M&A에서 불거진 '1주 평등' 논란…상상인증권에도 불똥 튀나 - 비즈워치",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzNEdDMWg4Y0dXNFo5bU8tRTltVkpzM3VSNHBPdG9TeFMwYnhEX0pNdFphNll1YkZYUFd2VmlrV21RY2tKUV92ZEp5TDM1OGNMVWJHdm84NThZdGtzWE5SZlhMR0w5blNoVGc?oc=5",
+  "sources": [
+   "비즈워치"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091323"
+ },
+ {
+  "title": "삼성전자, 145억 달러에 美 모덱서스 인수…AI 데이터센터 냉각 시장 공략 - 더테크",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2RGJmSGN1RjJKeXhmbmx6VTdoMU5DOUJpYzVydXlUQVlMQW56RC15X1hlRFNtTms1cUNtZ0dOWVNCWlBYdTYtNTNwa0t6bGNMdXRtcFZnVEpzMVNRZmJQcTZxMA?oc=5",
+  "sources": [
+   "Chosunbiz",
+   "KIPOST",
+   "SBS Biz",
+   "기계설비신문",
+   "뉴스저널리즘",
+   "뉴스톱",
+   "대한데일리",
+   "더테크",
+   "디지털데일리",
+   "딜사이트",
+   "스트레이트뉴스",
+   "연합뉴스TV",
+   "제민일보",
+   "테크데일리",
+   "현대경제"
+  ],
+  "outlet_count": 15,
+  "first_seen": "20261116",
+  "last_seen": "20261209",
+  "pub": "202612091304"
+ },
+ {
+  "title": "상속세 삼성 12조·한진 2700억…청호나이스는 매각 - 자본시장뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93WVdudTlZeTVXaDF5V3lJd1JzMzN4WDhtTVJadC1iUFBuRkk1NENucHdITldTREZDSHN4WjhjenJuVW0tX2oyb2UtMERUYmhPMzlqcWRRR1RWa3NVRmFld3ZJbk1tU2s?oc=5",
+  "sources": [
+   "자본시장뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091300"
+ },
+ {
+  "title": "삼성전자, 19조원에 미 냉각·공조 설비업체 모덱서스 인수 - KPI뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yYl9FNE13bWtPZlZKVWNIR2lMS3RPWS1ydFhDSnRacmRSTnVhbHFSTzlaMlNXTUY0SGFuMlF4Um1tcy1Mck5Fb3dOU3lqRHdyS2xMMHg4a9IBU0FVX3lxTE1UYzVoRjJ1ZXFnczkxTzE5SXl1SWZUNnJiUHVxbXNkV2FyQVZpajJndHo1Z2E3UjFpdkM4VmU1STJGbllzclFoUEo1UF9tLWdXWWlj?oc=5",
+  "sources": [
+   "KBS 뉴스",
+   "KPI뉴스",
+   "SBS Biz",
+   "SBS 뉴스",
+   "경북매일",
+   "글로벌경제신문",
+   "뉴스토마토",
+   "매일경제",
+   "매일경제 마켓",
+   "미디어펜",
+   "블로터",
+   "서울경제",
+   "세계비즈",
+   "아시아투데이",
+   "연합뉴스",
+   "이데일리",
+   "전자신문",
+   "조세금융신문",
+   "지디넷코리아",
+   "코리아리포트",
+   "한국경제",
+   "한스경제",
+   "헤럴드경제"
+  ],
+  "outlet_count": 23,
+  "first_seen": "20261113",
+  "last_seen": "20261209",
+  "pub": "202612091231"
+ },
+ {
+  "title": "[핫스톡] 삼성전자 모덱서스 인수에 냉각·공조株 급등…삼성공조 ‘上’ - 뉴시안",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTFZwZy1WU1dPRmxOZ3BUMU9oYzMyMFdMcXY0QzdTbk9wRWxUbTBxblN5eDhydTIwM19pbnQteGhGNzNYZGxaWmZtQXE4QUExUXBXa0VIOXd5VU1ENW1ERDFZdE8wRi1MZ3hPUA?oc=5",
+  "sources": [
+   "뉴스핌",
+   "뉴시안"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091213"
+ },
+ {
+  "title": "삼성전자, AIDC 냉각 통합 솔루션 구축···추가 M&A '포석'? - 서울파이낸스",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mLTVpall4ODNmYkF0czdfTTJvbmg2RjBCLV91TDhCanNrS1pBdGduNjQtQ0J2TVdBLTNlTHlVMGpubFdRb2xmQ3NwSHhxLVEtYkp4YWkxbnljMGgtbEc1UEZaYXA4clNxMFE?oc=5",
+  "sources": [
+   "서울파이낸스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091200"
+ },
+ {
+  "title": "삼전, 美모덱서스 19조에 인수… 북미 AIDC 공조사업 승부수 - 문화일보",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTEJMQmJlOG5vZ1NiWUNGRUNQR2taNnpqOVlIaHBXekgyQ3c3UURiSzY2Mm92cnR4T2JJWmprUmVUNnd3NEVzcTBOaUtxa1VW?oc=5",
+  "sources": [
+   "AI타임스",
+   "IT조선",
+   "경기일보",
+   "경북도민일보",
+   "국제신문",
+   "뉴스1",
+   "뉴스저널리즘",
+   "동아일보",
+   "디지털데일리",
+   "매일경제",
+   "매일경제 마켓",
+   "매일일보",
+   "문화일보",
+   "아이뉴스24",
+   "이코노미스트",
+   "주간한국",
+   "증권일보",
+   "지디넷코리아",
+   "채널A",
+   "코리아리포트",
+   "톱데일리",
+   "한국경제",
+   "한국일보"
+  ],
+  "outlet_count": 23,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091154"
+ },
+ {
+  "title": "[M&A] 대동, 구조조정 삼일회계...재무개선 한양·키움 자문사 선정 By FinancialPost - Investing.com 한국어",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UZFVlSTA5SmRiaXY1TENNeXg4V3JrZDFlZ3ZIZmh6cV81QXhPS3l1Tlk5VGRGYUVMeFQtSTNDU0RydnNabFJiUEd6bklpUXRPczdsbDFmQzhjU3lkZy1sOGR5NzBFMDFIaTRXQVhLQms?oc=5",
+  "sources": [
+   "Investing.com 한국어",
+   "파이낸셜포스트"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261124",
+  "last_seen": "20261209",
+  "pub": "202612091154"
+ },
+ {
+  "title": "하만 인수 10년 만에 최대 빅딜…삼성의 냉각 사업, DX 부문 적자 메울까 - 중앙일보",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZlZIZ2hFNl85S213LU5jc3NpOEFKMGcxbVNFN0VxMWxCUVpYWXNuRkRNUy1vcTZXUW9lNWtNamFGM0hxczdCNThLRXJGZ041Q1lISnpB?oc=5",
+  "sources": [
+   "미주중앙일보",
+   "중앙일보"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091147"
+ },
+ {
+  "title": "VIP운용, LF '경영 참여' 선언…물류센터 2700억 매각 정조준 - 리드경제",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQWZFOWx6aFhucEhpUzJFOGdQZVIxdjlZLVc3Sl9oTHEzWXpkQXh5bE9RS1FQVlZBcGFuUmx6dlB3dW15MWIzd3Myd0c2bFcxSmFhbG13Uy1Iell4MnhxU1FOUDVKbHpfczAzRUtmUGU?oc=5",
+  "sources": [
+   "리드경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091143"
+ },
+ {
+  "title": "반도체 계열사까지 2.3조에 매각 추진…최태원, SK하이닉스 넘어 ‘AI 제국’ 승부수 - 데일리25",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqYlNjUTdkUl9LQkJSMjlfeERrX2xBck05MHpRQ3o2NDVUZk5vSGxiTDlUOG5qOTc3N3dKRHZoanhyQTd1N2ZhUU9kRjg2Z3FuendUMU9WNzFLSjhMU09qQXlXUkQ5bFVQVFNNcQ?oc=5",
+  "sources": [
+   "데일리25"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091140"
+ },
+ {
+  "title": "삼성전자, 미국 모덱서스 19조 인수…AI 냉각시장 경쟁력 강화 나선다 - 필드뉴스",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRGJ6UUs3Vko1eUMwSDJvZlliTTZDRkRSWWZpZlR4RmRWRW50dXBFS0pabTdGY2xxaEQyN0R6YzJfd1RrVU50Y3lWdmd5eXl5UmFJT1pDRFMybHhrb2lrSVVVc1A0TlRlUmFRVNIBbEFVX3lxTE5hRGJ6UUs3Vko1eUMwSDJvZlliTTZDRkRSWWZpZlR4RmRWRW50dXBFS0pabTdGY2xxaEQyN0R6YzJfd1RrVU50Y3lWdmd5eXl5UmFJT1pDRFMybHhrb2lrSVVVc1A0TlRlUmFRVA?oc=5",
+  "sources": [
+   "뉴스1",
+   "뉴스포스트",
+   "연합뉴스",
+   "연합뉴스TV",
+   "필드뉴스"
+  ],
+  "outlet_count": 5,
+  "first_seen": "20261114",
+  "last_seen": "20261209",
+  "pub": "202612091134"
+ },
+ {
+  "title": "삼성전자, 美 모덱서스 19조 인수…하만 넘은 역대 최대 M&A - ER 이코노믹리뷰",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdHBfQm4yZGZhNVNxN2djMzZjX0xLcUM4SHprQzdUVTZLZU5fd0JPeEpQNVBHUEozUEJVeWhGY0hJeE1ZcGdVLTRqTE9nLUxrTU4wclBVT3Fmd2N4Tkl1UDJTWW55U1I2VUJSVg?oc=5",
+  "sources": [
+   "ER 이코노믹리뷰",
+   "www.ebn.co.kr",
+   "강원도민일보",
+   "뉴스웨이",
+   "메트로신문",
+   "생생비즈플러스",
+   "스페셜타임스",
+   "인베스트조선",
+   "중기이코노미",
+   "파이낸스투데이"
+  ],
+  "outlet_count": 10,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091129"
+ },
+ {
+  "title": "[Epic Why] 삼성전자 역대 최대 M&A, 모덱서스 인수 속내는? - 글로벌에픽",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ed0puOGFjWnJoQlpneThtWmdtalcwQUVJV21qN3M1RjR4OWNDSHUta1NwVG56MEdsWGJYQWx2U1hPQ3dSMkJqeVl2aDZ3YnVENFZKeG16U2swUV8xTmRSb1llOHdCbjByUTN5QXdmUmt6RFA5cXRnSzFRdEU?oc=5",
+  "sources": [
+   "글로벌에픽"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091118"
+ },
+ {
+  "title": "[단독] 국책銀 보험 자회사 합친다…IBK연금보험·KDB생명 합병 추진 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaVF6QXF6MlBkcHA5c2lGRksyTzdDWDQwSDdEcTlSbmxBcUFIajRWVVRSU0NLUmtBUUxlOHZqelBTN3FYWWd0VU9LVVZ4WFlINjdkclFPM21PQQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091112"
+ },
+ {
+  "title": "자본시장委가 저격한 '50%+1주' 의무공개매수제…속앓이 깊어지는 금융위( - 뉴시스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WcWV4R3MycWtjdDJKbGplRjBQUlIwdXRFNnV0RVhWdVNNUmZ3NERIRlRKMWNkWTVaUzNCVm1DdXNfOWlDUXdpbE9NTUdtdjRVUlZGU3o2VzlWTXQwTEV6T9IBeEFVX3lxTE4zUThKczNiN0hSMWdMVUh1OHZWX2FGQWtNNFZCTmpXcWowQ3NlUGxRMS1uRmt2N1gwZVRiMVZMUHJlZXhzRXI3c3JxeG9FRHN3Y1pNZFg2anEyVVc5VVZCS29GcW9WdjNUazV2RXQ2MkhpX2FSUDhISA?oc=5",
+  "sources": [
+   "뉴시스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091108"
+ },
+ {
+  "title": "[마켓인]'79년 역사' 대동, 경영권 매각 나선다 - 이데일리",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3ZNVUxwRUV5Y0NwWEtLSzVEWGxwbDYxdUhtVi1HdENDNDVtOTJqTTNrUTBrQlRUMmV5SHlqWWZ2SVJZdzg5YzdPY19DX1NrY3VxMWNNdzhEa3BuMUZDbmZOeDMzLXRVRUExMmlUOVhTR1dPaktiaTB1MVdfOFE1WA?oc=5",
+  "sources": [
+   "이데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091107"
+ },
+ {
+  "title": "유진·다올 M&A로 불붙은 소액주주 보호론…“경영권 프리미엄 일부 일반주주와 나누자” 목소리도 - 에너지경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKTXdXMTVxWUt1S2JCNjNUOGFMWU9zZVFaUUc5WmlWUDlMd0xmWkc3NVdOekk5UXVmbDBDMHFna3dBSmVQZUx1TjJYYV9aaGdqTG5CR21LbEN6WHZKOGpMRXdUNA?oc=5",
+  "sources": [
+   "에너지경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091105"
+ },
+ {
+  "title": "‘국내 농기계 1위’ 대동, 비상경영…M&A 가능성 열어둬 - 시사저널",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrWnRmQkd0M0Eya0FjTExmQmpUc21rWXpkQVhyblNVbHpLSGJ6WVE5UGdnRHd0TGFKdWxrbjBFajlaYkRhc3R5ZEk5ZGFYSXdqZnNUQmt5SUl3cXR6WlRDWnpCUmVKNXRaeGtQM3FDNNIBc0FVX3lxTE1RdFNHRXFUQmNpVFpFYkRENkJmek1IVGp4VWFHOUE4Y2RNYkhDOUhCNlhvbldtZ1NrdEtNcElfNEp4RXgtR1NmVlpEYndRTWtTTmZlTW03R0FSSk1JUnZIQXZXV3RsTDVMNUlGM3hteUg4UG8?oc=5",
+  "sources": [
+   "시사저널"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091104"
+ },
+ {
+  "title": "[M&A] 웅진, 렉스필드CC 매각 추진...프리드라이프 인수 부담? - 파이낸셜포스트",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82Tm5XODRwdEdaQlJfWjIwRWNQdG1XZ0kzQWs1TmNlNHVLQUw1MW42ckFDNkNIN2JVWktwdUloeE5KcXZ2NnNldndiTURXRFVwSm1WYXBJWVB2eXRuSV9EenJ5eG10NUN1Wkllc2h3VlU5MEQ0?oc=5",
+  "sources": [
+   "파이낸셜포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091102"
+ },
+ {
+  "title": "하만 1.8배… 삼성전자, 역대 최대 M&A 픽은 '냉각' - 디지털포스트",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KQjJsbFY3Yy1IbkR4TXVkYVpfLUNaUnp0UE5BMWFDa2lkYnNuekEtcFBYQno5VlFUSXFPVGYta210OFNhX3N1akFUdUlCMTg4bUdDZHhldHVqelRSN0p5VzRITlpRbzEyUlBv?oc=5",
+  "sources": [
+   "디지털포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091101"
+ },
+ {
+  "title": "[단독]KDB생명 매각 돌파구 찾는 산은…IBK연금보험과 합병 검토 - 머니투데이",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HQzZLTHFfLUpTTUVENEE2dWl2UGc4WHMwZlZ2Q0JkWUVHNzVkd0hpcDlKeWtfVXBZTW5BeTNwcWY4VFJrcDhvTVRwVWpmOG45VE55VnhWZ2dzb3M2Ni1GX1V2NmdpNU1mSUlv0gFwQVVfeXFMUFFPSWgzSmtVYlBDY0o2NkJ5bEN2WGwwNWZsNTV5Z3V4bmNqY1RuSmM2akNRSGhTRElQQmxKNHM5R2VtNjRQNGpURHlOZmZsX2JDeHg5Rk9keWJKaE5nMnlkWE9GcnVaQXNaWWx3VTZZTQ?oc=5",
+  "sources": [
+   "머니투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091055"
+ },
+ {
+  "title": "하만서 모덱서스까지…삼성전자, 10년 만에 다시 쓴 M&A 역사 - www.ebn.co.kr",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZVBaQXlmWFlPUlZ3ZXdWUFIycGZqeHVUTFVwRXpLV25JSDJlY0lTM25La2YzUmtRemlLNks3a0xKV3hmWGowWmhQX2dnWmR6WHpFbDQ2WGRVRmxyZVFBWFhxZ2l5QzFO?oc=5",
+  "sources": [
+   "www.ebn.co.kr"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091046"
+ },
+ {
+  "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 - 서울STV뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTkdFMUJ1d0V6MVRjZlZKTmJ0ZjdZZm5RVEhBS3V4XzBIZ2JpdzEwbE9teVlGNF9jNVNOZklPMnBDOERkSjc2MnRPOV90Vk5tZnNkdVhORnhIVlUtdUZ6QUpYbE1nTnc?oc=5",
+  "sources": [
+   "Chosunbiz",
+   "DealSite경제TV",
+   "Dosya Haber",
+   "Investing.com 한국어",
+   "KBC광주방송",
+   "KBS 뉴스",
+   "M이코노미뉴스",
+   "SBS 뉴스",
+   "경북도민일보",
+   "경북매일",
+   "경향신문",
+   "글로벌이코노믹",
+   "냉동공조저널",
+   "뉴데일리 경제",
+   "뉴스인",
+   "뉴스핌",
+   "대한경제",
+   "더퍼블릭",
+   "데이터뉴스",
+   "마켓인",
+   "매일경제",
+   "매일경제 마켓",
+   "미디어펜",
+   "부산일보",
+   "비욘드포스트",
+   "서울STV뉴스",
+   "서울경제TV",
+   "서플 뉴스",
+   "세계비즈",
+   "아시아투데이",
+   "엠투데이",
+   "연합뉴스",
+   "오피니언뉴스",
+   "위런치",
+   "위키트리",
+   "이데일리",
+   "재경일보",
+   "전국매일신문",
+   "전남일보|진일보",
+   "제민일보",
+   "조선일보",
+   "증권플러스",
+   "지디넷코리아",
+   "키즈맘",
+   "티제이비",
+   "한국경제",
+   "한스경제",
+   "헤럴드경제"
+  ],
+  "outlet_count": 48,
+  "first_seen": "20261205",
+  "last_seen": "20261209",
+  "pub": "202612091041"
+ },
+ {
+  "title": "삼성의 깨어난 M&A 본능…AI 핵심 기술 선점으로 DX 체질 바꾼다 - 헤럴드경제",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PYW9zVGZyM19uVnFvVUlHeHFjNThRQ2t0dFFvRjdvN0ZTQ1NPS1BYWktPdktaWnNaT1RYNWtqQXowU1FEdUp1YVVCU3FYRFMwTHBiVWE4NA?oc=5",
+  "sources": [
+   "헤럴드경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091039"
+ },
+ {
+  "title": "삼성전자, 역대 최대 규모 M&A로 AI 인프라 투자…DX 자원배분 속도전 - 인베스트조선",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GZzBmMlpHZW5sR1R3bzNQN0ctTEVENkE0Q0xGMUxZTXd1MGtxMDlTYTFmY1N3ZUhReG5MSEdnWnZFUXBWZHBobXVNQWZVcFZKNzFyUDJXbzVyTHktUUJnOGlVYlNQeEIyNlJBYjBEMDdTUQ?oc=5",
+  "sources": [
+   "인베스트조선"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091036"
+ },
+ {
+  "title": "삼성전자가 산 모덱서스…3800만달러로 운명 바뀐 M&A 고수 - 아이뉴스24",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRnFfVlpUUVRaODI3NDJSeFpzZkF4dHNMazJWWi1ncUsyd0xndnlLb0RwTHAyV0Jma3JGT05PVWVaQXFveFhPY0ZVYw?oc=5",
+  "sources": [
+   "아이뉴스24"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091031"
+ },
+ {
+  "title": "코스피, ‘슈퍼 목요일’ 앞두고 약세…삼성전자 19조 M&A에 냉각주 급등 - 경제타임스",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByblo0Z1EtVjcxc3BlMThRWWtTcTlEamNDRENOb3VUaGJpWmFNZ2tfN3BGcHJTMzRqREZhOGsybDhFZHlJem01bmFRbDE2bDY4S29J?oc=5",
+  "sources": [
+   "경제타임스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091025"
+ },
+ {
+  "title": "[단독] '남궁견 판박이' M&A 행보…스텔라PE 미래아이앤지 - 한스경제",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1VnY0MktWR2VrWXVKVkRYcC04em1aWk9hZ3ljZWY0RDRlVEkyY0U2RlZRS09wbHEzRWxzdDh3LU9EczJDejJUQnB0SDMxVjVkSFozdm5FRlh2SzU4RzJzWWNNMHNNaGlsVGV1bTB2UdIBb0FVX3lxTFB1VnY0MktWR2VrWXVKVkRYcC04em1aWk9hZ3ljZWY0RDRlVEkyY0U2RlZRS09wbHEzRWxzdDh3LU9EczJDejJUQnB0SDMxVjVkSFozdm5FRlh2SzU4RzJzWWNNMHNNaGlsVGV1bTB2UQ?oc=5",
+  "sources": [
+   "한스경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091023"
+ },
+ {
+  "title": "자본시장위가 띄운 '시가 대비 4배' 다올證 경영권 프리미엄 논란 - 뉴시스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GUGxWWW5PdDRYbmpzc25BaVVkd054bnhiZzF1WGtQRWk1ZVBUd25QeVpqb3BQM1lvRzZ4SFp6a1NMamFrWmlYSzV4T1ZSaFZGclJzWUNUVlV0eU5PeEQ3MtIBeEFVX3lxTFB2MHg5VFJRTUxSdjVIcGZVdWo2dXBwY0xWZzlPcy1ZQnpvS1RGZFE4bU5vREREV3BYZjk4WWc1aGh6LUpfYktJd3dmNnc4YVlsb3ZBY0s5ZVI2TmE1a0M3ZnFrSDVyN2dFVTdmd0JQVHBOZnM4ajVESg?oc=5",
+  "sources": [
+   "뉴시스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091017"
+ },
+ {
+  "title": "삼성전자, 하만 이후 최대 M&A…19조 원 들여 냉각 시장 진출 - 스타뉴스",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KbkQyUUhwb1AzVGxzM3NnbW1xUkZ2MkxNY1R2VGt3ems4UTd2eVc5QWZ1aDBKZVJ4U1pHTXgyVG5hQmlYTFVrTTR6TDV2ZjFQMVF1dFFvQ2hRd0JhNDU5Y3o2NmNVUzhDZ0ZjV0NBY19IYnZyNDlPalZaSVBlWm8?oc=5",
+  "sources": [
+   "매일경제",
+   "머니투데이",
+   "산경투데이",
+   "서플 뉴스",
+   "스타뉴스",
+   "연합인포맥스",
+   "오피니언뉴스",
+   "제민일보"
+  ],
+  "outlet_count": 8,
+  "first_seen": "20261205",
+  "last_seen": "20261209",
+  "pub": "202612091015"
+ },
+ {
+  "title": "호주, 中연계 희토류 투자자 4곳 제소…노던미네랄스 지분 강제 매각 추진 | 더구루 - 뷰타임즈",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6blRnc1BtRy1Gd0ZuZDc5enJPdFU2ckRQNDVsNjBVQVp3aW0xN0NIWTEzeUpGVHl4OGJpem4tbUYwanV3RzlzcEhyUXBoNzRJY2RjWjNCQl9lZ9IBX0FVX3lxTE14ZVpIb1hKMF90NmM5eWg4MGhNeDl3MEM1ODJFYWVIcVliWHBGaEtaM0FqOHpIOVlicFVlS19UWnQ5dms1RWpMQ2F5SUtNMXZ4Zi1iVlRENm1ZZWxMOFcw?oc=5",
+  "sources": [
+   "더구루",
+   "뷰타임즈"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091015"
+ },
+ {
+  "title": "9년 만에 초대형 M&A…삼성전자, 공조·전장 양날개 완성 - 아시아타임즈",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FNnhEbkphalhYNnBoWlpMREFZODZWQ2lMbmdsUzI0aTBUMjFxSUtPcExjdGhnMW5QM2N5ZnkxR2FSdG1nRWxqNzdYT0FlUDM1V2ljS1d4N2dIUzlfNmc?oc=5",
+  "sources": [
+   "아시아타임즈"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091006"
+ },
+ {
+  "title": "테슬라, 스페이스X 합병 무산 후 '사이버캡·옵티머스' 압박 직면 | 더구루 - 뷰타임즈",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfQ1plSi1lemVLcW4ybVN0LWhYZDlVek5hREx6VXRJdVFiTjRFZ0tSS0RtdUxHaUhCc251MVlaSFJnVmt4cHZDX2lvYkhKM0NxdmNfY2VoUEY1d9IBX0FVX3lxTE1nX1RPUWN2V1p2Nl9lTTZ1Vjk1Z1QzLUZPTVFWZGI1UjExQVRuUlFSU3BBRloza25GdjhRYjVrR1VLTzY2MjU5SWo4YXFOajRKQmxmaHdoZjM2QnlCaGpN?oc=5",
+  "sources": [
+   "뷰타임즈"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091003"
+ },
+ {
+  "title": "삼성전자, 美공조회사 19조원에 인수…“AI 시대, 성장동력 확보” - 뉴스;트리",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JMHoyV1BmRHM3NU84a0R0U2VXVTc5UW5OdG5meVI4SmVYa1F3ZVIxYkstZkpBcGdLb3FoWUZKbDFCQk9jZWtSdXFDVV8wX2V5Z0M1dDdhWkNFbDhsQjlTZ0Vn?oc=5",
+  "sources": [
+   "OBC 뉴스",
+   "뉴스;트리",
+   "뉴스웨이브"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612091002"
+ },
+ {
+  "title": "삼성전자, 창사 이래 최대 M&A는 미국 냉각설비기업... 공조사업 새 성장 축으로 - 법률방송뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CU3l1dF9yejRVZmI1cGxrd3pBak8xM1lCNDljSjVYUUtRTkZkMFlLRHFoRTBac0ZaVGYzbUdRUVMycWRyT1NaZlBlTzFyNV9PZEk0Y0xtcExiZWNteW1TTkVJaXI?oc=5",
+  "sources": [
+   "법률방송뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090956"
+ },
+ {
+  "title": "대동, M&A 등 자구책 검토 주관사 선정…구체적 확정 사항 없어 - 파이낸스투데이",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQVI5SV82M2tkZC0yRExqX3BYRFVWakQ4TmY4Rk0taldPM1cwU3JuMy1YaFozc3Fia0h6VFVlX3RfQm41Sk1DWjg5WGZyQUVBYWRFLVh2VTl2czBMakJtRVVVM0ppaGF6aFVybw?oc=5",
+  "sources": [
+   "파이낸스투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090948"
+ },
+ {
+  "title": "[특징주] 삼성전자, 美 냉각·공조기업 19조원에 인수...관련주 강세 - 에너지경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSXBHU1loVUk2UHlJS1VQaXotaFB3dldSd2luTVBHelhkQUNnc3cwOUpaWFJLRXZ0NURyUmxtc2gzRThDNHMtX3kzZEdCN01VMU1sSFNOZFhOQ0haOUZNUW9CMA?oc=5",
+  "sources": [
+   "에너지경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090947"
+ },
+ {
+  "title": "LA 레이커스 버스 가문, 잔여 지분 17.8% 매각 합의 - 이투데이",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03YjdjR29vdEp0SS1LZUpWdGJkd01EXzYwZC05UWlGeVVmTFh0dVRCWnNhd0E0QTlQa0JKVXdaQTBQNDIxT3MtdU1Ecmt1ZjZPWXE3Ng?oc=5",
+  "sources": [
+   "이투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090947"
+ },
+ {
+  "title": "삼성전자, 19조원 투입해 美 AI 냉난방 공조 기업 인수…노태문 DX 집중 후 첫 M&A - 라이센스뉴스",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TVF3alB6NU5EWGlIWWNUeTlzWnFTeFF1bUlYdVFrMEJ5VS1scDJxZ3B0UDB3ZjBDT2FjREhrVzRNSVNBNU51MF9DX3Y5OFhBUWo4eVNveHJIWDJqMjhGcnd5WkdLaENZWkJz?oc=5",
+  "sources": [
+   "라이센스뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090945"
+ },
+ {
+  "title": "다올증권 지분 100% 다 사라고?…논란 커지자 자대위 입 열었다 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92NDRNVW5vamxMNjJWeFRiVlhDSVFMSVpBZ196dWtsdUtQZW1yQ3FPbDExS0J2cFFhRHRmaHg0VlYzaUNNR3Q1VWNONU15cXBTeW56ZVUwV1Bodw?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090942"
+ },
+ {
+  "title": "삼성전자, 美 모덱서스 145억달러에 인수…“AI데이터센터 주도권 잡는다’ - CEO스코어데일리",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4MnNRSnd5aVlPSFVBRFZxUEZtaDhCYU5PbXg3ODNuM0wwb2htR3FNOW9DYWl0aXZPakRoZC05U3dxcVE0NWJtaDVYOE1RZWd2ZmhfSHpSakhUS3pKbDFkc1VHeXpVQ0Ju?oc=5",
+  "sources": [
+   "CEO스코어데일리",
+   "지피코리아"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090941"
+ },
+ {
+  "title": "이름만 삼성인 '삼성공조' 상한가…美 모덱서스 인수 공조주 강세[핫종목] - 뉴스1",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03QjhVR2VRS0NVSnF4aFFSTlNfdUVRVXNJQU9iVVlJVFJtSGFwLTNSRllEVGliX0J0NEhUdDAyd1dBcUFONkJWY2RzS1hfU29uU3Zkbkw1Q2xUWFB0N3d3?oc=5",
+  "sources": [
+   "뉴스1"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090941"
+ },
+ {
+  "title": "삼성전자, 美 자회사 19조원대 유상증자…M&A 재원 활용 - 아이뉴스24",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yNFhWcUw5U1ZNVDlqN1FKQngtSlhHZGRHcnR4TWMtcXdGeUpRSjJ4dy1TN2xTTlFkb2FQNUtSanFtWE1PLVcxeFNqbjM?oc=5",
+  "sources": [
+   "아이뉴스24",
+   "한스경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090939"
+ },
+ {
+  "title": "쿠시먼앤드웨이크필드, 수서동 로즈데일빌딩 매각 자문 완료 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nUEx3OURmQUlVd2MwcVgzbjVnQkFkQ1dTNHFka0wzaXBkYzM3LWllVDZhS3gzdlJJUWhYc24wd1FaWVBIdTFYOGxWOXVTT3VOeFE?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090936"
+ },
+ {
+  "title": "삼성전자가 19조원에 인수한 美 모덱서스는 어떤 곳? - 데일리브리프",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZaDdTcEhaV2JJY3ljeVAzOW5OTEc2SjZUM0tvejFMbE8yMEZPTk96WlJsa1VqTl80MC1zSlVHTmV4d2ctWWR5dEJkcTJYQjZRZ29EX0Fpa0dvWTBuaFFJVlNxUTV1c2VsNF9SQ01R?oc=5",
+  "sources": [
+   "데일리브리프"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090931"
+ },
+ {
+  "title": "[특징주] 삼성전자, 역대 최대 19조원 M&A에도 2%대 '하락' - 글로벌이코노믹",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzl6eVhCM19KNzZTNkFzU3RGaHRxelpsRkRoWTdFMWhZOTJEQ2FlOVhDS2lfbUt6dmo4Vjl1dVBtOUJYMnpJdjFwdTN1Y050blQwUVFRZGxFaU9MNWF1SExBS0Zsb2lBSGp1aWwxbzdvcFVwUDFkUGdLMHNwZ2tvQWpmNA?oc=5",
+  "sources": [
+   "글로벌이코노믹",
+   "브릿지경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090927"
+ },
+ {
+  "title": "테슬라·스페이스X 합병 무산…‘머스크 제국’ 제동 걸렸다 - 더나은미래",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OTUhXTlBFWDc3M0NwMVdmRGVsRHcxYTBqZlF1OFZuLUFLTGhjN0JfXzBrbTBoeGJDd3V0Wkczem9wMzk5R2owTHY2cERLVEdGUkE?oc=5",
+  "sources": [
+   "M이코노미뉴스",
+   "경향신문",
+   "국제신문",
+   "글로벌E",
+   "글로벌경제신문",
+   "더나은미래",
+   "매일경제 마켓",
+   "매일신문",
+   "산경투데이",
+   "서울경제TV",
+   "세계일보",
+   "시사1",
+   "애드뉴스인천",
+   "연합뉴스",
+   "연합뉴스 한민족센터",
+   "연합뉴스TV",
+   "이슈밸리",
+   "한국경제"
+  ],
+  "outlet_count": 18,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612090924"
+ },
+ {
+  "title": "자본시장대전환위 \"유진證에 다올證 지분 100% 인수 요구설 사실무근\" - 뉴시스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wQTJsNVRUX21xanZEcXhCYy1mUVpaRmdvMThEQk1VNnR6VDhqc0Vvd0RaYWpZYV9XZVpnTVJvNmdkblFGVjVWcDdHc0ZRdk90OWxlN29HT3haSEhhWC00UtIBeEFVX3lxTFBmNncyOEZQeC1DcUFwTThUay1nTXJLd2REMXJyY1RWSC1EcUxURi05N3hWdnpmMWIyREZ4VU0xQ2lhN0xOd2R1WFRTSzZWUjk2bVZkR1ZwTHQ5V21xNTlFd1YxQlFyWkVKLWZ0X0hOQUFpZUx6WjVERA?oc=5",
+  "sources": [
+   "뉴시스",
+   "연합뉴스",
+   "이뉴스투데이"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612090924"
+ },
+ {
+  "title": "[이슈분석] 다올 품는 유진투자증권, 증권사 합병에 저축은행 재편입까지...자본건전성은 과제 - 더퍼블릭",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMzEyc2t6eE04UjRrUENwNVBfdXJMUVZodFJkbWgwRENHcC1iSXNJYU5aZGx2bVVETFJxZkxxNWE0aE12N3RMNWsyalBmanRtRkx1cjBINzdqdEluUGpyRnFjd0REblQtS2hvN2JMQdIBb0FVX3lxTE9sMzEyc2t6eE04UjRrUENwNVBfdXJMUVZodFJkbWgwRENHcC1iSXNJYU5aZGx2bVVETFJxZkxxNWE0aE12N3RMNWsyalBmanRtRkx1cjBINzdqdEluUGpyRnFjd0REblQtS2hvN2JMQQ?oc=5",
+  "sources": [
+   "더퍼블릭"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090913"
+ },
+ {
+  "title": "삼성전자 미국 냉각기업 모덱서스 19조에 인수, 노태문 \"AI 인프라 토대 구축에 반드시 필요\" - 비즈니스포스트",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TSTQ3RjFiQ0JMQURUNlVwb3FYU1F4eUl4R3FObkVSdktsZzlhZmJ1ejJUNG1vei1NZGl3VjJYd3hwVzNSLXRsb0RNeUFXbE54SVRweHJxZ2d5eWVMaVU5N3ZFT294NFB6X1htdnJsMG5ZZmc?oc=5",
+  "sources": [
+   "비즈니스포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090910"
+ },
+ {
+  "title": "JB금융 자사주 소각에 ‘15% 한도’ 압박…삼양사 내년 또 지분 판다 - 에너지경제신문",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81YzVpQmVXS3BDX2V6bjlkN0phclpXU0kzTUtjNEdaX3RFRTVCaXZuNk1CaGdzUmQ0X2wySHJ1d0d4V0U5RklfaWNiRl82T29SQVQ1MkxhUjFIeDQ?oc=5",
+  "sources": [
+   "에너지경제신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090910"
+ },
+ {
+  "title": "트론 최대주주 브레이브모닝, 보통주 6730만 주 추가 매각 계약…지분율 약 59.6%로 낮아져 - 데이터투자",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Rmk4UnJxU3prTHFueFBWTm9qMUk3akh4eTBCdkhPZzJDdTJjYXprOEoyQzktakQ1WFM5U01fRzRoY3h1bGxOOUtldktFRVRBeVJaaS1OdXRvMUxib3hGUTE0VFIwUXVKamtKWUlueW9oVkU?oc=5",
+  "sources": [
+   "데이터투자"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261124",
+  "last_seen": "20261209",
+  "pub": "202612090901"
+ },
+ {
+  "title": "“펩타이드 인수하면 내년 매출 7조”…삼성바이오로직스 목표가는 하향 [오늘 나온 보고서] - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3SjZYZGhDc2dQZlpZZ0luUnRSOU1SOWZnSkJtOGVXU2F5WkZVd3g2ME1wVkp0amhWS3lLcGpsMy1OZFVsc3dxem5HQjBSTW9JQ3c?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090854"
+ },
+ {
+  "title": "삼성전자, 19조원에 美모덱서스 지분 100% 인수…역대 최대 메가딜(종합) | - 연합인포맥스",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pSnlmN2ZNU2toTDVYWl9VNWh6b2lUci1vV3FaVXduRnVpUXNVcVhBV3FMTkRuclo0eHFNUFo2M215VU9VQjYtbElwVkQzaFo0WHRoM0xlNHZOMjJSSVlNNVR5RGNGSzVjSERpVXdON1hWV3VE?oc=5",
+  "sources": [
+   "연합인포맥스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090851"
+ },
+ {
+  "title": "[뉴스모음] 농슬라’로 떴던 대동, M&A 매물로 나왔다 外 - 딜사이트",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SYjFlcWhUUlJkUFhNNHg0d0ZBc2lYQWNqV3Q2QkVpSldjUERhVjRRd3RRcDFrN1JHVGZUbmxldC12VDJJVWZjdmtqV1huQjg?oc=5",
+  "sources": [
+   "딜사이트",
+   "서울경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261112",
+  "last_seen": "20261209",
+  "pub": "202612090849"
+ },
+ {
+  "title": "스틱얼터너티브, 수서 로즈데일빌딩 2700억원에 인수 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5md010alZsTFZiaEIwUHFPYndfRHBsZU5kXy1JOTZjUVhIYUdCblBXX2lsMEhwejg4RXJYcDItZTFiWllYN3luckx3ZzU3ZXFXWUl0b3JGMGMwdw?oc=5",
+  "sources": [
+   "매일경제",
+   "한국경제"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261127",
+  "last_seen": "20261209",
+  "pub": "202612090849"
+ },
+ {
+  "title": "9년 만에 최대 M&A 기록 깬 삼성…이번엔 美 AI 냉각기업 - 비즈워치",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hQWFkcUlqS1pXX0FMTFVDMFNrNmJGYzd2SG9vR1hUTkdLSjdWVklPRjNiRElCM1Vya3FoVXhrSzl2MGJ6RDA2QmVfQXUtM0hrVTEyS2Q4VEZ2ZEh6dTBwQVZQWkU5Mld3NThfTg?oc=5",
+  "sources": [
+   "비즈워치"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090836"
+ },
+ {
+  "title": "삼성전자, 19조 쏟아부었다…사상 최대 M&A 승부수 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05dTJoMGx5ZGN5SDhRY1NUVXhucUVGSjRSd1NFYXV6MUZuZlJLN3dzb3ZWNE9SeEtvVlp2aExrenhldlV1dVN5VzloUENOSXNwU0lGS2tITEo1Zw?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090830"
+ },
+ {
+  "title": "[Biz 포커스] 삼성전자, 역대 최대 19조원 M&A 美 공조기업 품는다…AI 냉각시장 판 흔들까 - 뉴시안",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iOEFYZW5wZGZxSnNqVnlRTWdZMmxlQzBhYy1JUXZaTFFFQXlDLXJiSi1xdWxEY1lwejQtZXhIVnZfQXg1LVFGLU83cF92MFJjVlk5azVxSzA2cUhBbUE4b2MtR2tEMTJLN2FBaA?oc=5",
+  "sources": [
+   "뉴시안"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090826"
+ },
+ {
+  "title": "‘베이조스 참여’ 컨소시엄, EPL 리버풀 지분 38% 인수 : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSVjRwcldZOTYyR3drSy1KX1k4ZlVIa093T2dpbGc4NU8tLXZsRlNRZ3V3aEpSOWh1U0I5aThlS3ZmTGVZaTc4UndKMTZveHZpSXMtTnR5SVg3bGpjYzlYTGUzNXlxaERyYkEycWZn?oc=5",
+  "sources": [
+   "Dosya Haber",
+   "MAI 에이전트",
+   "매일경제",
+   "연합뉴스",
+   "이데일리",
+   "톱스타뉴스"
+  ],
+  "outlet_count": 6,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612090821"
+ },
+ {
+  "title": "삼성전자, 19조원 역대 최대 M&A… 美 모덱서스 인수, 하만의 1.8배 (종합) - 한국면세뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abTBHc3lJcEppazdSdURPV29Ca3JHUG02NzV0UC1PZHZVSHE0NXZBbkFzNHRUTHFlamhTeUVJUzE2X25xMnd5c1JKMVNDcktKYktWYWlWOWZwTnAtT0NFd1FodmVXbFFnUVE?oc=5",
+  "sources": [
+   "한국면세뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090819"
+ },
+ {
+  "title": "[2보]삼성전자, 美 모덱서스 인수…19조원 빅딜 - 전자신문",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOVjhtdGZ5QWRPQS0xdHZjTWdqWHJPN1lBTk1JU2VBVUdpYlNiUnRXLW5WTjlIMlVQaVliWHhEU1ZfSGJUYjBpVnNPcGxkZw?oc=5",
+  "sources": [
+   "전자신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090812"
+ },
+ {
+  "title": "삼성전자, 145억달러 초대형 M&A…AI 냉각시장 정조준 - 한스경제",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzU093bXZhRUlQVTNybU5MRGlHVUFNaGxXUUJDcVNTZU15OU1tS1JfNmJHZ2FfNEdMYzZ4dmk0WXFjRER3MW94V3ZKRWhLMFJyamRhaU5HOHkyM3ZhZXppeWFMRE5ZUjExajhF0gFvQVVfeXFMTVVzNkxBZmFuV0d6b092MkE5anF1dWtaTTExb0NqRzJHdEo4eGtjaGpXR0hBbWRDOXJIVjBBOENwOXhXSF92a05GVjQ5YXZ3QmNRVEtfQWpPeG9RSXNJS0JlYUhzSVc0bWNDeFpsM21n?oc=5",
+  "sources": [
+   "한스경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090808"
+ },
+ {
+  "title": "삼성, 21조 투자 美 냉각 기업 '모덱서스' 인수…AI 공조 패권 정조준 - 서울경제TV",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXbWowLWVqRG5YN3VDUDBqOUNCaFNFSGhkWVJSNXBaaWc4Z29TbV9OT3FoaHhkazNpWlVORm50MDI0c2JQWG5QWXBCVDZDUmJWRWt5dlpQOGpySVd1SFdBZFdCODk?oc=5",
+  "sources": [
+   "서울경제TV"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261207",
+  "last_seen": "20261209",
+  "pub": "202612090805"
+ },
+ {
+  "title": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92blpvYktwSFRUaVVCMzk5a1NFMFB2UVVla01WMURWQm4xNkhCWDlFVHJRSGN3Y3FZYWNockNyYXpvdHZWczVXb18tNU4zLWZyX3c?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090750"
+ },
+ {
+  "title": "[개장 전 주요공시] SK하이닉스 충칭 지분매각 부인 외 - 자본시장뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUEp3SXBJM3V5NkJLQWlrcS1aWXExdzEyaFVHSS1iTjlHUDFYM1RrRXlRSzEtRHB2V291NlZiRDlKajZOQXN3RW1BZXJMS1ZCaWhNcGk3S0Y1cmVxa3dJbmNZRGxYVGs?oc=5",
+  "sources": [
+   "데이터투자",
+   "자본시장뉴스"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612090730"
+ },
+ {
+  "title": "日 \"저수익 사업 팔고 AI반도체 투자하는 기업에 세제 혜택\" - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpWHpPQUtCNXZ5WUlWR2ZDQ0h1TEVPLWFmeFlYZENaZmlZd1QyQ0gwd2t1NTJ4S19PNTY1ZzhxV3Q2bERLQlByUkFfelNmS25JVlJUUGhZY2cyQQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090730"
+ },
+ {
+  "title": "[테일러메이드 M&A] 김창수 3.8조 새 승부…우선권으로 테일러메이드 품는다 - 딜사이트",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uYndURTZnN0JLbUlYZTVUaW5PNXFfZ0x2WDduRzJHeHV1aFBaVjZBWjBBX1VlRmNQUFh1NlJMMW9ZMEh3OFlISG5NbF9nNVE?oc=5",
+  "sources": [
+   "딜사이트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090709"
+ },
+ {
+  "title": "[모덱서스 M&A] 포드 엔진 식히던 110년 美기업…AX로 삼성 20조 타깃 - 딜사이트",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qNTFFSEItR1RLTU9md3FkVWpsdmlYUjUyeThBcnpOQXg5TkNoWERNVDZQVGR0SGFWX0NxbVBNTkJOVktJNWlWQlptUG9HMk0?oc=5",
+  "sources": [
+   "딜사이트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090703"
+ },
+ {
+  "title": "엑손모빌, 인도네시아 세푸 유전 지분 45% 매각 검토 - 토큰포스트",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DTmZRd3ZOR05CbkpJWWE0THRFY1cwdlRrRG5HSThMMjdPbDNpX0FOWmdROHA1cWxpVGNOQTNPX1diZklkRjZBbnc3OTJUQU9UWmo0LVFwY9IBXEFVX3lxTE1MelNhUUlzWTNHbzNTTVJtbzlpbW80T1dPOV9HOHlXbjgxOVBReGZrSVkyc2hOTFQ2cU12cjZzNklDVERqZ2dTR2FmMUViMzZueXJtczBIZGExRlhq?oc=5",
+  "sources": [
+   "토큰포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612090622"
+ },
+ {
   "title": "제타 글로벌 홀딩스, 티얼리움 인수 완료..연 매출 1억7000만 달러 추가 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NGFzcEExOXoxaDIyTndKVDducFZXLWNaN1lxanVOM3NNTVM1NFc1WkRVZGFTQ0J2RWt3WjZ3OXpZd0F1XzE3dWJCTjdEV1pBMXc?oc=5",
   "sources": [
@@ -54,6 +1008,17 @@
   "first_seen": "20261209",
   "last_seen": "20261209",
   "pub": "202612090545"
+ },
+ {
+  "title": "\"위법 아닌데\" 유진·다올 M&A '이례적 저격'...자본시장委 칼 뺀 이유가 - 머니투데이",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnVnY1S2xlVlNiMm1vTnBXSzloT0liN3FmTEdjUnppd2YtcS1sLXhQY3AySjBJcy1YWXJjMUpXWVREMXVIZnliaTU1MzdxWWhTZ0N6U2ZpWGFKbXVjMGhyLTh2aG83OFpl0gFuQVVfeXFMTjQ2dTZEYTM3YUIxaWZBXy1LcmNpb2lRaVB3WGVkd3poNmxqMVBLNDVzdEl2U1JUZFQ0X2RVMnFCVVZ5YzhRNHE1RFVwWlZWOXdpaEp3SmxEalBqNzF4aVVHYXA3WlRMOWVHaTFsMkE?oc=5",
+  "sources": [
+   "머니투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612090543"
  },
  {
   "title": "Anson Funds, Nexstar 지분 확보…인수합병·AI 전문 이사진 영입 촉구 - Bloomberg - Investing.com 한국어",
@@ -177,9 +1142,10 @@
   "title": "세계 최대 M&A 무산… 머스크의 반도체 자립 늦춰지나 - Chosunbiz",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0lVeEdBRDF3ajM0Q005YUpwbHJ5c3VDT2tkTzNabVM1UnRxWm5XQTFoVHZROElvUTFEREZPWm9wTXJ0SG5nVnc2Zk5fLV9NTlEydktIZEkzTWlBTGhQMlpmUHhncWNCTi16LW5JLXdDMzBQTFFKVjU4Wi1FM1dTV1BWbE8xdVRT0gGcAUFVX3lxTFB5YnA3LXZZVnFsXzcxUkdiWlU2ajV2TE02RERfdnd0dTNXV3YyUFVob1lPZ1JFR1VmODZncUp2QkdxNzU3c3Vfb3F2dkxrLXJ1ZDZBdGtDN0ZXOTg4blV0a2FUdzBlbDBxRmNBOVRadWloellzaDdVQXo3RFRSd3F2OThzcmRTaTBDclR1TXlHRW9nN3NuY3ZrMEd3Xw?oc=5",
   "sources": [
-   "Chosunbiz"
+   "Chosunbiz",
+   "조선일보"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261209",
   "last_seen": "20261209",
   "pub": "202612090031"
@@ -336,6 +1302,17 @@
   "pub": "202612082300"
  },
  {
+  "title": "캄스퀘어 안산데이터센터, 삼성증권 등 주요 지분 90% 이상 매각 추진 .. 매각자문사 선정 착수 - SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTExaVUFJQmEtWTJOUXBOeDYtOXVKLThFY1FpenBTNG4zREZ3TlpNN3JDTVNDdkRrLXRqWVNGb042NmFCUXNxQ0dIMU1rU204aFlla3daQjF6YlU?oc=5",
+  "sources": [
+   "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612082257"
+ },
+ {
   "title": "마인드 씨티아이, 엔하우스 합병 표결 1월 12일..주당 1.30달러 현금 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yS2VNa0FvSWowa0pTR091akxncll0akdUblpKYk83Z1VZQzJ1c05ZZk1CUmZRMkU5b0t6TUUwRkVIdkpPSUVOR1ZFZktyMUJmcEE?oc=5",
   "sources": [
@@ -414,6 +1391,19 @@
   "first_seen": "20261209",
   "last_seen": "20261209",
   "pub": "202612082158"
+ },
+ {
+  "title": "테슬라·스페이스X ‘초대형 인수·합병’ 무산 - KBS 뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YRU9SVFg5ZXBCTThreEZ6U0JoQlhkRnEwOUxhYlQtS2NpMnVtY2wyTVhTdnlyeUZRdThqRWJVaWhGVEhfZEVHVHlRZmJFcFljVU9XX3BVb3BGb19pQ0V0cHdLNFh5Zw?oc=5",
+  "sources": [
+   "KBS 뉴스",
+   "강원도민일보",
+   "매일경제"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261208",
+  "last_seen": "20261209",
+  "pub": "202612082146"
  },
  {
   "title": "테슬라·스페이스X 초대형 합병 협상 결렬…몸값 이견 못 좁혀 - 위런치",
@@ -543,21 +1533,6 @@
   "pub": "202612081928"
  },
  {
-  "title": "‘베이조스 참여’ 컨소시엄, EPL 리버풀 지분 38% 인수 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xcHZCYUVQQ1ZLUmlGU2NLY0RZclFSZXlWUW50eXdzS2I2N0gzVU1TWU5nZ1BUSTQtUERoaVRNb1hUQlhxSXZyVmFuemttOE1yVUE4?oc=5",
-  "sources": [
-   "Dosya Haber",
-   "매일경제",
-   "연합뉴스",
-   "이데일리",
-   "톱스타뉴스"
-  ],
-  "outlet_count": 5,
-  "first_seen": "20261208",
-  "last_seen": "20261209",
-  "pub": "202612081917"
- },
- {
   "title": "대동, 유증·경영권 매각 동시 '저울질' - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12VVc0RHZLaHFKOE81ZDRpLUFEX1F3ZVAtZ1owSkV2ejg3MGhDZnVLWnM0d2lIZFMwTmdiSDgwd3JCWThEOEE?oc=5",
   "sources": [
@@ -579,6 +1554,17 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612081833"
+ },
+ {
+  "title": "‘주주 차별’ 논란에…다올證 인수 조건 재조정 하나 - 헤럴드경제 미주판",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93OWNSRkwxd0FqMmRTcVpaU19JYThPN0tpYmk2OWpQdDh1STRMdWYwQ2N1R1lpT3NxSGMtLVEtc2N2dmljY2NzXzNWQjFxQzBmaWRfRzZJT3JXdw?oc=5",
+  "sources": [
+   "헤럴드경제 미주판"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612081832"
  },
  {
   "title": "[M&A 캘린더][12월 7~11일] TPG, 롯데렌탈 공개매수 대금 결제 : 네이버 블로그 - Naver Blog",
@@ -707,20 +1693,6 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612081738"
- },
- {
-  "title": "삼성전자, 美 모덱서스 인수 추진…AI 데이터센터 냉각 시장 정조준 - 테크데일리",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qa19oaG1zeWNnZkFmaUVnb2lrZEpENUxXU09EWjlrbXFVMExpQzMteWZ0eWJlel9TNWZfTDR2MXJtMV9kTHJ0V1F2TWNfNW5ndHlFSk40MVlxV2RSYjJRX09qaVd6MlAxTUhHaXRUS1F2UdIBckFVX3lxTE5Qa19oaG1zeWNnZkFmaUVnb2lrZEpENUxXU09EWjlrbXFVMExpQzMteWZ0eWJlel9TNWZfTDR2MXJtMV9kTHJ0V1F2TWNfNW5ndHlFSk40MVlxV2RSYjJRX09qaVd6MlAxTUhHaXRUS1F2UQ?oc=5",
-  "sources": [
-   "KIPOST",
-   "뉴스저널리즘",
-   "제민일보",
-   "테크데일리"
-  ],
-  "outlet_count": 4,
-  "first_seen": "20261116",
-  "last_seen": "20261209",
-  "pub": "202612081728"
  },
  {
   "title": "SK하이닉스, 반도체 후공정 담당하는 '중국 충칭공장' 지분 매각하지 않기로 - 비즈니스포스트",
@@ -861,17 +1833,6 @@
   "pub": "202612081646"
  },
  {
-  "title": "SK하이닉스, 중국 충칭법인 지분 매각 추진 보도 부인 - 데이터투자",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12OGhfaVFqYV81Z0xBcDNrbE94ejJZM3piaWJ3OTBUZlJmR2hIdmEwV0FfSTdTeHdfVmsxZTRMR0ozaGhQWHVOamo3aXhNbWJ6RTJvSERVajJqekQxaEVTNkJVTzJmVFF0UjBZb0hyUDVDbHM?oc=5",
-  "sources": [
-   "데이터투자"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261208",
-  "last_seen": "20261209",
-  "pub": "202612081644"
- },
- {
   "title": "에이피알 | 닥터멜락신 인수로 멀티브랜드 전환, 수익성 개선이 관건 - 네이버 프리미엄콘텐츠",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1l1QnlDN21CcTRCWmRfRVVtOFpFSGZ1Znl4d0NPQi1oNzhGSVp0OXlDOG4tWDFZT2IwZFVhbUtoQjFONUJ2U3VaN2tnQnFZS1luWUNwakdkYUloakIzY2UwNnVCc1Q5X3RBT2pjdTJOcEQxRjdxSUpmYVBJcVUzTGhQUHZLbGNJ?oc=5",
   "sources": [
@@ -881,17 +1842,6 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612081643"
- },
- {
-  "title": "[단독] ‘농슬라’ 대동, M&A 매물로 나왔다 [시그널] - 서울경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVkdQS2N0S3JXTngzOGZjXzBNNTZsU01TNjN1NGNuWWlpZlBacXdSdFMyOTNHdXBhWkxJSFc2cE1EczMxRUFiaWJfczJrQ0lIT1HSAVNBVV95cUxObS1WbHRHbXBVSWlRXzNLQU85endNS0xoN1VydmVrdHV2TUhsUk4xc0YyM2tVeEgzLXhRbDF1YkpxQmxZX1NDNEVkWGllYUV3Q3VhTQ?oc=5",
-  "sources": [
-   "서울경제"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261112",
-  "last_seen": "20261209",
-  "pub": "202612081640"
  },
  {
   "title": "'소액주주 패싱' 논란 유진증권, 다올증권 인수안 전면 수정 착수 - 논객닷컴",
@@ -940,29 +1890,25 @@
   "pub": "202612081630"
  },
  {
-  "title": "테슬라·스페이스X 합병 협상 결렬…일론 머스크 ‘AI 제국’ 구상도 제동 - 경향신문",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YeFY1ZmhybVhwWG5tVUJnNnVYSG91ODZpLXdaWnBxcHFZejZ4OVFVbjkyN1NUWC10V3ZNRmZXWlRPZGpyQ3NZdkxTd3JZWkIwM3RHaXROWFVQUQ?oc=5",
+  "title": "자대위 비판에 재검토 나선 유진…다올 인수 조건·1300억 지원안 흔들 - 더트래커",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbGhUT2xlc3hKWGhBYTJqN3ZqdDZXcTZFdGNhYlk3emtnNS1pSzJoVXczdmszSUd2c0dfbnVvekhDbnRHaExiUWRPYTFEaUdBUUNudUM2MTI?oc=5",
   "sources": [
-   "M이코노미뉴스",
-   "경향신문",
-   "국제신문",
-   "글로벌E",
-   "글로벌경제신문",
-   "매일신문",
-   "산경투데이",
-   "서울경제TV",
-   "세계일보",
-   "시사1",
-   "애드뉴스인천",
+   "Chosunbiz",
+   "IT조선",
+   "더트래커",
+   "매일경제 마켓",
+   "아시아경제",
+   "아주경제",
    "연합뉴스",
-   "연합뉴스 한민족센터",
-   "연합뉴스TV",
-   "이슈밸리"
+   "이뉴스투데이",
+   "자본시장뉴스",
+   "조선일보",
+   "포쓰저널"
   ],
-  "outlet_count": 15,
-  "first_seen": "20261208",
+  "outlet_count": 11,
+  "first_seen": "20261207",
   "last_seen": "20261209",
-  "pub": "202612081628"
+  "pub": "202612081629"
  },
  {
   "title": "테슬라(TSLA), 스페이스X 합병 무산…독자적 신사업 수익화 중요-NH - 인포스탁데일리",
@@ -1049,7 +1995,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261208",
-  "last_seen": "20261208",
+  "last_seen": "20261209",
   "pub": "202612081545"
  },
  {
@@ -1165,9 +2111,10 @@
   "title": "버스 가문, 새 구단주에 레이커스 지분 매각 합의 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xM0wtcnBOUlFnUnpHNlFHVjA2MHBCTjB6MXplclpfX3AxWG1VVmJ1eVF2MUxPSUNNSGo5T2U1cEJfQU1xM0Q4YllrOTZHR0JidHBN?oc=5",
   "sources": [
+   "Mezha.net",
    "매일경제"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612081431"
@@ -1226,9 +2173,10 @@
    "경기일보",
    "국민일보",
    "조세일보",
+   "한국경제",
    "한국일보"
   ],
-  "outlet_count": 4,
+  "outlet_count": 5,
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612081400"
@@ -1894,17 +2842,6 @@
   "pub": "202612080836"
  },
  {
-  "title": "테슬라·스페이스X 초대형 합병 무산…4000조대 빅딜 물거품 - 강원도민일보",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lYlNJYlFDbXROa3RNclhrbkctcnFIVkJ2RVdxaEhMTkF0Yl9CSmtvSHRocmJZQ0VGLWRqSUx4MUNvWXVoX1V6cTJBcF8tYmswVkYyc2d6M29zcDRFR1dtd3lkRW1VUjlP?oc=5",
-  "sources": [
-   "강원도민일보"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261208",
-  "last_seen": "20261209",
-  "pub": "202612080818"
- },
- {
   "title": "머스크도 못 밀어붙인 합병…테슬라 10% 급락 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MEVucURLb3dRQnFCXzN0bEwzUzQ2dWRyMEtFV3Q1QTdZTXBHX0ljNTZid0VKZEVhb2o0ZFdsbWl2dE5NNDBTa2VzcC1hYWRQTXc?oc=5",
   "sources": [
@@ -1925,6 +2862,17 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612080814"
+ },
+ {
+  "title": "추경호 대구시장, YTN 지분 팔아 '계엄군 군량미'라도 댔나? - 최보식의언론",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mSW10V2U1LUcwZk1DRkI2N2F6OW5RUXFYeTdLYXl5bG1pQ2YtNXFtYnBjMHpqQ0syQlZVamd6ajFaaDhVOWpoWElZTmItc2g3N3dJX2YyMGZPd09PcEFtSlNoM3PSAWhBVV95cUxNZWI1WkJTaGg1QWZkNjd3S0prR0JlRVdieGFlNzVVVmZsR1ZCZUpQbXNWVU9aN2dMVmszbUotdFl4d1hLMy1LRXVNTTZqWXNxTlhzNUhobkhEZllnOU02dXNsYjRNLVVEMg?oc=5",
+  "sources": [
+   "최보식의언론"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261209",
+  "last_seen": "20261209",
+  "pub": "202612080813"
  },
  {
   "title": "세즐 지분 39.6% 보유 찰스 유아킴, 보통주 최대 986만 주 매각 가능한 10b5-1 계획 채택 - 데이터투자",
@@ -2209,17 +3157,6 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612080600"
- },
- {
-  "title": "\"위법 아닌데\" 유진·다올 M&A '이례적 저격'...자본시장委 칼 뺀 이유가 - 머니투데이",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnVnY1S2xlVlNiMm1vTnBXSzloT0liN3FmTEdjUnppd2YtcS1sLXhQY3AySjBJcy1YWXJjMUpXWVREMXVIZnliaTU1MzdxWWhTZ0N6U2ZpWGFKbXVjMGhyLTh2aG83OFpl0gFuQVVfeXFMTjQ2dTZEYTM3YUIxaWZBXy1LcmNpb2lRaVB3WGVkd3poNmxqMVBLNDVzdEl2U1JUZFQ0X2RVMnFCVVZ5YzhRNHE1RFVwWlZWOXdpaEp3SmxEalBqNzF4aVVHYXA3WlRMOWVHaTFsMkE?oc=5",
-  "sources": [
-   "머니투데이"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261208",
-  "last_seen": "20261209",
-  "pub": "202612080530"
  },
  {
   "title": "오가니그램 홀딩스, 오로라 인수 독일 승인..주당 7.80캐나다달러 - 매일경제",
@@ -2678,50 +3615,6 @@
   "first_seen": "20261208",
   "last_seen": "20261209",
   "pub": "202612072234"
- },
- {
-  "title": "삼성전자, 20조 규모 美 데이터센터 냉각업체 모덱서스 인수 추진 - 엠투데이",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaDRESGFXSGREV0Z3SGl1aXRQRTJRYzV1QVdWUXFnSXpLamdmdm82eWRkNjB5RUlrXzRpdFRFSERUX0dLV1RRR21ENGtYclF3cllrUF8zNDNwZFIxaUdXeWF1eFNaNnBPXzdCZ1dDNA?oc=5",
-  "sources": [
-   "Chosunbiz",
-   "Dosya Haber",
-   "KBS 뉴스",
-   "M이코노미뉴스",
-   "SBS 뉴스",
-   "경북도민일보",
-   "경북매일",
-   "냉동공조저널",
-   "뉴데일리 경제",
-   "더퍼블릭",
-   "마켓인",
-   "매일경제",
-   "매일경제 마켓",
-   "미디어펜",
-   "부산일보",
-   "서울STV뉴스",
-   "서울경제TV",
-   "서플 뉴스",
-   "세계비즈",
-   "아시아투데이",
-   "엠투데이",
-   "연합뉴스",
-   "위런치",
-   "위키트리",
-   "이데일리",
-   "재경일보",
-   "전남일보|진일보",
-   "제민일보",
-   "조선일보",
-   "증권플러스",
-   "지디넷코리아",
-   "키즈맘",
-   "한스경제",
-   "헤럴드경제"
-  ],
-  "outlet_count": 34,
-  "first_seen": "20261205",
-  "last_seen": "20261208",
-  "pub": "202612072230"
  },
  {
   "title": "NYT, 영화 플랫폼 Letterboxd 3억 3,000만 달러에 인수 - Investing.com 한국어",
@@ -3344,26 +4237,6 @@
   "pub": "202612071649"
  },
  {
-  "title": "자대위 비판에 유진, 다올 인수 조건 재검토…1천300억 수혈도 불투명(종합) - 연합뉴스",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZkE4ZUM0bGZ3M25zeGFvRmxTVkhNTmZYbVQyaXl2a2gxd1BjOEFYQ2VINHNoUFRQV0M0WkRLX0JVZ0o1RmIwbDVUempFX1IxVDBvb0J4MDdha2_SAWBBVV95cUxOZWI3cXFUM2dYYjJNbWlXcDlUbkY2RmkxMmU2ZWh5UFhITm5wWnFFOWZLTFlLRlAya045R3RXMHVqRmZkX2NwRW90RjNzSGFUQ2xjVnU1OWxwTHhxX0M5bF8?oc=5",
-  "sources": [
-   "Chosunbiz",
-   "IT조선",
-   "매일경제 마켓",
-   "아시아경제",
-   "아주경제",
-   "연합뉴스",
-   "이뉴스투데이",
-   "자본시장뉴스",
-   "조선일보",
-   "포쓰저널"
-  ],
-  "outlet_count": 10,
-  "first_seen": "20261207",
-  "last_seen": "20261208",
-  "pub": "202612071644"
- },
- {
   "title": "[M&A돋보기/벡트로보틱스②] 경영권 인수 석 달 만에 임원 보상 강화…주주 견제장치도 완화 - 한국아이닷컴",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WeUJMTkhBUVRnYmtrRlU4LXNqZ1Z2LWxnYnBuaXp5Q0E2QmpOT1ZraFZFd0VMcllDenI1Y21YemhDd0FfSkdOWUtIbUVzSU5HRWpJZ3VHSVFTMFlZUHp1YmR0OWVXYnZ2ZmdYVlZSZ9IBb0FVX3lxTE5WeUJMTkhBUVRnYmtrRlU4LXNqZ1Z2LWxnYnBuaXp5Q0E2QmpOT1ZraFZFd0VMcllDenI1Y21YemhDd0FfSkdOWUtIbUVzSU5HRWpJZ3VHSVFTMFlZUHp1YmR0OWVXYnZ2ZmdYVlZSZw?oc=5",
   "sources": [
@@ -3499,17 +4372,6 @@
   "first_seen": "20261207",
   "last_seen": "20261209",
   "pub": "202612071600"
- },
- {
-  "title": "“삼성전자, 美 모덱서스 인수 근접”…성사 땐 최대 규모 - 서울경제TV",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CR1JHdWhMa0NiU1JlU05QM0dMSHpPVlpiVHJ5WGJNZjJXVFBWbU5tT3FiaEp6M1d1T3hsaXQ5TzA3VDFFb0FDTW96dWUtY25YcHBZVzJMR010aFFvRktUclJmWUI?oc=5",
-  "sources": [
-   "서울경제TV"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261207",
-  "last_seen": "20261208",
-  "pub": "202612071558"
  },
  {
   "title": "[M&A] 분할 7년만의 유턴…SK이노베이션, SKIET 흡수합병 본궤도 - 파이낸셜포스트",
@@ -4151,19 +5013,6 @@
   "pub": "202612071002"
  },
  {
-  "title": "자본시장대전환위, 유진증권 다올 인수에 우려 - 이뉴스투데이",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PZndIcm02b3pBRDJkZnkzNVJ4WmRDSGszQ3Q3aXRhbERvU1lGU0Y2YWdlaGhOSDBpQW5LdldLeXVjUFJVNGN3RkVxOXFlYW43NTRCOFZLd2prVWlvTEVIbVd5S2J1NkFJY1lzLXJzWlXSAXRBVV95cUxOWnV2dEdEWlhOWjgxNzg1VFlBaV8wR0VqTW1VNnBsbkEtR21kS2htdFpxeFVqM210WVVVQVBjM2o4X0FFQ0had3hVTHdPUjVVcVhnZWU4czc3R1lXOFFEckhUUFN0R1Mybmc4NjFvMFA3cVduTQ?oc=5",
-  "sources": [
-   "뉴시스",
-   "연합뉴스",
-   "이뉴스투데이"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261208",
-  "last_seen": "20261209",
-  "pub": "202612071001"
- },
- {
   "title": "30년 일군 기업 경영권 흔들…지투지바이오 공개매수에 메타바이오메드 반발 - 더퍼블릭",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2NmoyQUlLQjhQVG91TGNvbkNTaUlpQ2lySW02dkpJY1ZvalhxNFJfQ19qSzRKa0dKZThzQnZVTnFxSjVnNXlRTTFtTzNaTHRNNHVBVGNpTlkwX3AtQXRwSFhuZTEwMnZ1NVNJ0gFvQVVfeXFMUE5pSGF0aUpHdDAtXzd1cHBMMjgyTXljOGpaY1lvLWxCdy1lVDBsSmxpaWZ3YkJ5UzVSR2RuRGNkQy1Yakc2SWJEUGx2eERZeGk0S3ZSUDVVaV85aDF3TktHeFZuUFZ4WlA4SlQwdlNZ?oc=5",
   "sources": [
@@ -4694,19 +5543,6 @@
   "first_seen": "20261203",
   "last_seen": "20261208",
   "pub": "202612061857"
- },
- {
-  "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수 - 머니투데이",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
-  "sources": [
-   "머니투데이",
-   "서플 뉴스",
-   "제민일보"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261205",
-  "last_seen": "20261207",
-  "pub": "202612061830"
  },
  {
   "title": "PEF 품은 루트로닉 이익 586억…맘스터치 日 100호점 - 자본시장뉴스",
@@ -5335,37 +6171,6 @@
   "pub": "202612051434"
  },
  {
-  "title": "블룸버그 “삼성전자, 미 냉각업체 모덱서스 20조 인수 막바지” - 뉴스토마토",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZZW5qZldhVDZpeE9zMEtTRnRLY1o1U2ZKejVCQzJTNm1qQTljR3M5ZHU0OVVYbnZ6NmRYYzFNQjhGTGtHMmZ6ZHZjLXUtV0pzdWc5WmFqZ2xrY0k0QXprcA?oc=5",
-  "sources": [
-   "KBS 뉴스",
-   "SBS Biz",
-   "SBS 뉴스",
-   "경북매일",
-   "글로벌경제신문",
-   "뉴스토마토",
-   "매일경제",
-   "매일경제 마켓",
-   "미디어펜",
-   "서울경제",
-   "세계비즈",
-   "아시아투데이",
-   "연합뉴스",
-   "이데일리",
-   "전자신문",
-   "조세금융신문",
-   "지디넷코리아",
-   "코리아리포트",
-   "한국경제",
-   "한스경제",
-   "헤럴드경제"
-  ],
-  "outlet_count": 21,
-  "first_seen": "20261113",
-  "last_seen": "20261207",
-  "pub": "202612051117"
- },
- {
   "title": "퍼텐토 파트너스, 셀레브라이트 DI 지분 5.4% 보유…경영진과 매각 검토 등 주주가치 제고 논의 - 데이터투자",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nY0pTMWN1el9kQzJwZmV3NFByZGhWQ01PUGNmd3hMa0NTV0hFMnpjMEJPNFpqVkZhMDlrNXBKX3BhdndReWxhLVd5ZHViUlRUUDNIRzJ0OUs1V0ozUUNkYWZuMy1STVhQNTZRelA3R0xSLWc?oc=5",
   "sources": [
@@ -5409,18 +6214,6 @@
   "first_seen": "20261205",
   "last_seen": "20261205",
   "pub": "202612051021"
- },
- {
-  "title": "[M&A] 삼성전자, 美 냉각업체 모덱서스 인수 임박...20조원 규모 빅딜 By FinancialPost - Investing.com 한국어",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb2dVb1ZDWi15RjBzSlg3VUF1c0VUTHNBVVRkM1lZQi1mZ09mdldwSmx4UEdWS2pDMkc0QjI1OUp1R3dhSy15aGk0ZlhEdWNSejV6a09nU012ZUdJWlFDRDhGTUdrd1JBVWtiTmhtVUI?oc=5",
-  "sources": [
-   "Investing.com 한국어",
-   "파이낸셜포스트"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261124",
-  "last_seen": "20261207",
-  "pub": "202612050918"
  },
  {
   "title": "홈플러스 M&A, 이달 현장 실사…더와이즈그룹 인수 희망가 상향 추진 - 더퍼블릭",
@@ -17317,17 +18110,6 @@
   "pub": "202611261739"
  },
  {
-  "title": "수서역 '로즈데일빌딩' … 스틱, 2700억원에 인수 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xc2Zqc3VMS2pvN2FSZklLTVlVdlVwODNwbUlZMkdZRE40cFhVR1dYWjhFSHZUdlRHVHQ3dVJzWms0RVBDc1NZZzBNLVpJbzhX?oc=5",
-  "sources": [
-   "매일경제"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261127",
-  "last_seen": "20261128",
-  "pub": "202611261739"
- },
- {
   "title": "홈플러스, 67개 점포 멈춘다…인수 후보 등장에도 정상화는 미정 - 더블유타임즈",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4ZXFEcnZOVkRjZUlRTGdtVWFNcmVrWmY5Z0hUYUtGQ0w0YzZmWVJLd0Zrb01GSzU0V3pKTE4tWmZfUEhNWkFVYVBXUXhlVWdvMGdwTV9HS2F4OTdGcWJPOElPR0NHUQ?oc=5",
   "sources": [
@@ -22707,17 +23489,6 @@
   "first_seen": "20261121",
   "last_seen": "20261124",
   "pub": "202611232026"
- },
- {
-  "title": "트론 최대주주 브레이브모닝, 보통주 6974만 주 매각 계약…지분율 약 73.8%로 낮아져 - 데이터투자",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ba0FJOG9hQ2JoQ2FHUGM2N0hMVVh5M0F5azJMRk1BVjltUGEtTDN4bTZSSDBoNnYxMW9lc2NtMDA1S3pvQWtkNzdIU0dWSmZJVmREc0taMWpqaUNQTTk4OW1kZ1poRG45WXJ0akxMbXRRa0U?oc=5",
-  "sources": [
-   "데이터투자"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261124",
-  "last_seen": "20261125",
-  "pub": "202611232017"
  },
  {
   "title": "에이비츠그룹, 보스턴솔라 인수 추진으로 AI 전력 자급 기대감 부각 - 매일경제",
@@ -32105,18 +32876,6 @@
   "first_seen": "20261014",
   "last_seen": "20261116",
   "pub": "202611141127"
- },
- {
-  "title": "삼성전자, 美 모딘 인수 추진…AI 데이터센터 냉각사업 확장 승부수 - 뉴스포스트",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HazdfcDJhUWN4NjZKLUpuSENYcEV6bVdPTnlKdjlIRV9kbFhHd0QyQmhTTXZ1WXJfMHZmbUN3NUFhNF9DY1VHUHRnZGlEeTFTOHR0bExXZXpuYzJBcnAzZ19LWWNuWWlJ?oc=5",
-  "sources": [
-   "뉴스포스트",
-   "연합뉴스"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261114",
-  "last_seen": "20261116",
-  "pub": "202611141120"
  },
  {
   "title": "[이슈&논란] 주가 못 올리면 주인이 바뀐다…\"경영권 빗장 풀겠다\" 李대통령이 던진 ‘경영권 경쟁과 방어’ - 뉴스스페이스",
