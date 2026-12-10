@@ -1,5 +1,16 @@
 [
  {
+  "title": "FG넥서스, 테네시 조립식주택단지 인수로 포트폴리오 확장 나서 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWOWhJTFIwYzR1dVpTemg3RTE0bnZ4eFhGV2owTXhPQjYyS2JjcVQtdEowX1ZWSzJIT3FEUmE3NEVjMFQ1M0ozMVdSTktxUXl5eXc?oc=5",
+  "sources": [
+   "매일경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261210",
+  "last_seen": "20261211",
+  "pub": "202612110521"
+ },
+ {
   "title": "AI 인프라 투자 둔화 조짐에… 삼성, 19조 원 모덱서스 인수 '상투' 잡았나 - 한국일보",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qRVFGdzBfcmc2WjFXdzlJa2ItWXNEOGVaNkRZUVFEYU8ybjl6cUwweDNtRjRoSFg5Y3lrSm5GSUdLUFpjSHg4MTExaVREVXhDREs3elNYWjgzRGk2dV9MN2g2dWZBeXg3MmlWYU130gFzQVVfeXFMUE5McnpKSkMtcWtPSnUtaUlmYUFTeHhzTEtrcDZvSkhBQlZlX3FSak9rTVoxYkI1S0RQMlRkRjhmX1h6SGx0aEVEMGF2dkxQSEtDemlVUERubXNlSGtQeUtKMWd6dWtRRFZ0bDFoUGVFdnNJbw?oc=5",
   "sources": [
@@ -23,6 +34,7 @@
    "뉴시안",
    "데일리메이커",
    "데일리바이트",
+   "데일리한국",
    "디지틀조선일보",
    "매일경제",
    "비즈니스포스트",
@@ -37,9 +49,10 @@
    "조세금융신문",
    "팝콘뉴스",
    "한국경제",
+   "한국면세뉴스",
    "한국아이닷컴"
   ],
-  "outlet_count": 24,
+  "outlet_count": 26,
   "first_seen": "20261210",
   "last_seen": "20261211",
   "pub": "202612110341"
@@ -217,6 +230,24 @@
   "pub": "202612102136"
  },
  {
+  "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…H&Q코리아 새 주인으로 - 제민일보",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pak5IcUFob2UyZnVfaWVIVkhSZ19DekFHRnJVWTFyRTIzTTJjT3U1OTNRLUttTkY2d19LOW00NFYyQU9OTi0tNXl0X0hEWUFpc0RsZlIyR29idkQ1dmxfOHFLUGJ0UQ?oc=5",
+  "sources": [
+   "뉴스톱",
+   "매일경제",
+   "서울경제",
+   "아주경제",
+   "연합인포맥스",
+   "이데일리",
+   "인베스트조선",
+   "제민일보"
+  ],
+  "outlet_count": 8,
+  "first_seen": "20261210",
+  "last_seen": "20261211",
+  "pub": "202612102117"
+ },
+ {
   "title": "삼성전자, 모덱서스 19조 인수 “성장성 높게 봐” “너무 비싸” - 한겨레",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMVdsalEwd1VNakpZazdKbWU3M1JLbnhIM2cwMVJjVmdYUkVVVmw2N2VLdEpIcnBVSEV1eWJSTEQ0b3IzdXpnaFhfbGwzYUdlQVZxTFhSS1I3dDV1MzZDT3JqZlVEZjFrcGc?oc=5",
   "sources": [
@@ -337,7 +368,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261210",
-  "last_seen": "20261210",
+  "last_seen": "20261211",
   "pub": "202612101829"
  },
  {
@@ -398,20 +429,6 @@
   "first_seen": "20261210",
   "last_seen": "20261211",
   "pub": "202612101812"
- },
- {
-  "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…지분 9% 유지 - 아주경제",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wd0pUNFlsVk9YQl9ja0VEQ0dSWnZ5ZnRYVVl6b09kaGV3Z1Vzdy0yNk5nZ1ZoZHFrZHBiWWQxc2VYNWVBdTFhS0ZROWpBb01uOG1QcjRnd1dOd9IBWEFVX3lxTFAxNFpFUV9vazVvdG9mN3Zva3BiOW1xcFAtdzRHbV9kc19wOXJUMjJoTGdNM08xODJJRG5LRGZhTFlmNE1wRnFsOUM3aGxtQXM3ZnRiR3BFc1E?oc=5",
-  "sources": [
-   "매일경제",
-   "서울경제",
-   "아주경제",
-   "인베스트조선"
-  ],
-  "outlet_count": 4,
-  "first_seen": "20261210",
-  "last_seen": "20261211",
-  "pub": "202612101809"
  },
  {
   "title": "로펌∙회계법인, 실사에 AI 도입∙∙∙숨긴 부실은 거래 뒤 배상 부담으로 - 한국M&A경제신문",
@@ -556,9 +573,10 @@
   "title": "한화갤러리아, 파이브가이즈 지분 매각…사업 재편 추진 - 한국면세뉴스",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nazUxaTBkVjNiRUtiRzR5X2dTLU5yd18wRHRRTnJ4NjlYOVFDd0VoamtZRnl5NjgxdUFyeUZic3UtUDJLc19oZkExM1pxQ19yQWs0ZVBlaENnc2VISFUzWnZlLS1BQ1dBMHc?oc=5",
   "sources": [
+   "뉴스락",
    "한국면세뉴스"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261211",
   "last_seen": "20261211",
   "pub": "202612101731"
@@ -698,6 +716,17 @@
   "pub": "202612101630"
  },
  {
+  "title": "김동선 한화갤러리아 사장 첫 야심작, 파이브가이즈 경영권 넘긴다...350억 확보·지분 9% 유지 - 팝콘뉴스",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51V1RVeTFXNUpNcE1PbFdFWmdfRlZiTjJwRy0tRWFhTEw3YkJoZTM4QS1ZOTAwN1lNSHhDV2h3czFCajQ2ZmwzUk9SRy1DYnljYkhldG9JWTl5OHdzVG9fc1p0Zm00cHhMUllrVlF30gFyQVVfeXFMTU9Edm9QSUdaeURQQ0ZnV09QaFF6RzNNVktWUnZmb0U1S1Q4dEZQWDhKT0k3TmhsLWJnZ0RYOVhzQ1hPcS1GNTVpaVRma244Y2YzVFZiY3NDN3oxM2RqNUdPaUVMbWpiXzNSbm40em1ZSWxR?oc=5",
+  "sources": [
+   "팝콘뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612101625"
+ },
+ {
   "title": "고정희 카카오엔터 대표, 흑자전환 '착시'에 M&A 영업권 93% 손상 - CEO저널",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNzRyOElMWDI4bGJEQlZYZlo5cjg4U3BvaVd5OUxmLXdyOGFkLV93UkFpM2tqckdPNE1idUlZdi1MQUdpU1RwSlhXb3AwSWx6ODhvYTJQSGJmdktJd1B3c3FtM2ttbE9tZmln0gFrQVVfeXFMTWQ3NHI4SUxYMjhsYkRCVlhmWjlyODhTcG9pV3k5TGYtd3I4YWQtX3dSQWkza2pyR080TWJ1SVl2LUxBR2lTVHBKWFdvcDBJbHo4OG9hMlBIYmZ2S0l3UHdzcW0za21sT21maWc?oc=5",
   "sources": [
@@ -821,6 +850,7 @@
   "sources": [
    "Chosunbiz",
    "ISSUE ON (이슈온)",
+   "Investing.com 한국어",
    "KBC광주방송",
    "KBS 뉴스",
    "M이코노미뉴스",
@@ -853,7 +883,7 @@
    "한스경제",
    "헤럴드경제"
   ],
-  "outlet_count": 33,
+  "outlet_count": 34,
   "first_seen": "20261205",
   "last_seen": "20261211",
   "pub": "202612101525"
@@ -1216,7 +1246,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261210",
-  "last_seen": "20261210",
+  "last_seen": "20261211",
   "pub": "202612101000"
  },
  {
@@ -1433,17 +1463,6 @@
   "first_seen": "20261210",
   "last_seen": "20261210",
   "pub": "202612100740"
- },
- {
-  "title": "FG 넥서스, 테네시 조립식주택단지 인수..78개 부지 확보 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqUXg4QVA4VnQ5WWVzanFYTFRlMmRITEVKbHNwMllVSElVZkpLbHVMNnByc3ZVbHZ5WkdrVktiWEt5NkIwOGhqZmp5VWlxb0tEcEE?oc=5",
-  "sources": [
-   "매일경제"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261210",
-  "last_seen": "20261211",
-  "pub": "202612100731"
  },
  {
   "title": "삼성전자 모덱서스 인수에 국내 냉각주 들썩…에쓰오일·SK이노베이션도 거론 - 핀포인트뉴스",
@@ -3464,7 +3483,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261209",
-  "last_seen": "20261210",
+  "last_seen": "20261211",
   "pub": "202612090939"
  },
  {
