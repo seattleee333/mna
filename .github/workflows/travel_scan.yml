@@ -2,6 +2,10 @@ name: 여행업 법인 스캔 (임시)
 
 on:
   workflow_dispatch:
+    inputs:
+      cn_only:
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -18,7 +22,9 @@ jobs:
       - run: pip install requests
       - env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-        run: python -u fetch_travel_scan.py
+        run: |
+          python -u fetch_cn_agency.py || true
+          if [ "${{ inputs.cn_only }}" != "1" ]; then python -u fetch_travel_scan.py; fi
       - name: 임시 브랜치로 전달(main 에는 올리지 않음)
         if: always()
         run: |
