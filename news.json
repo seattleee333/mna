@@ -1,5 +1,67 @@
 [
  {
+  "title": "태광그룹, 케이조선 인수 철회 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzdzV2NU9ESzlZWWVZdFZWNXdWVDE3U01Rb0U0Ni1ZYmlzbnVlSzlKenQtUGNIX180WDBCbC1HMEduaGNKTUwwUlFHUGtfTnFBVVhUTk0yRXpGUQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111947"
+ },
+ {
+  "title": "우노머티리얼즈, TS트릴리온 경영권 인수…305억에 지분 51% 확보 - 아시아경제",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tSUUybjIxNVRDaFZ2ZFl0aV94OTMzcWRIdW1PdE5DVkxMYXVsNHRDb19zQlVvUm1vZWVPMThJSS0tR2ozMFpiN0ozWFRJQmRWelNteWxhbkRBQXlrMF9pdg?oc=5",
+  "sources": [
+   "뉴시스",
+   "아시아경제",
+   "팍스경제TV"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111945"
+ },
+ {
+  "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보) - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJeWNTQzlIc2Jpa25iZTAzVl9PZlpDY0l2WGRYcW9lQW1mbS11dm81eHNiYllrZzBCVHh3LUdHMF9Bb0Vxck1zWlZTMm13Xy1ZbEE?oc=5",
+  "sources": [
+   "라이센스뉴스",
+   "매일경제",
+   "매일경제 마켓",
+   "파이낸셜뉴스",
+   "한국경제"
+  ],
+  "outlet_count": 5,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111938"
+ },
+ {
+  "title": "한화솔루션, 한화임팩트 지분 유동화…7500억원 확보 - MTN 머니투데이방송",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJQ1JvREZEdDVpd3dpZDkzMWdUYmhSZmRpUlRkTnJWOF9VNDBUOV9EYkZ6dnZQaTNjelNYNExTck5SeTZLN0Q2UjVZb3hHaEg2TFJNeGZmYWkzaW1oVkRZ?oc=5",
+  "sources": [
+   "MTN 머니투데이방송"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111931"
+ },
+ {
+  "title": "에피크리스프, 스팩 합병으로 나스닥行…2억200만달러 조달 - 바이오북미디어",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MU3Z1dzdwR0lFY0ZvQzNDczVEUnc0dkVhX3JDTkdfeUd6d190bEVDQjB4WWFlUHRjcXctZGo2UG41RFo0TWtxS0h6ZmkteWs3UjF6bEVR?oc=5",
+  "sources": [
+   "메디컬투데이",
+   "바이오북미디어"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261201",
+  "last_seen": "20261211",
+  "pub": "202612111904"
+ },
+ {
   "title": "바이오플러스, 자회사 지분 전량 585억원에 매각…\"재무구조 개선\" - 바이오북미디어",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSSUNBTWN1ODlzTm9YdU50OHdmdEJmR25pZUJNaUJaVVVkNWZOVVdYVmhJQlY4d3NhanBodzIyRHQ1TDN1NFpielhkaTVITzNKWHNJdGl3?oc=5",
   "sources": [
@@ -9,18 +71,6 @@
   "first_seen": "20261211",
   "last_seen": "20261211",
   "pub": "202612111859"
- },
- {
-  "title": "우노머티리얼즈, TS트릴리온 경영권 인수 계약…지분 51% 확보해 최대주주로 - 팍스경제TV",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBROE90dW42YWJTa1ZtU1lONVRTQWgwd2llX21Sb0dEeTNncGc1N3lXSFlKTHFER2QtVGpiYnFON3d5SFBUSGdkYkVGdlFFT1ZrcE5PMUh3a25VWUF0RDJKdTdXOU5MTFk?oc=5",
-  "sources": [
-   "뉴시스",
-   "팍스경제TV"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261211",
-  "last_seen": "20261211",
-  "pub": "202612111844"
  },
  {
   "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\" - 매일경제 마켓",
@@ -68,6 +118,17 @@
   "first_seen": "20261120",
   "last_seen": "20261211",
   "pub": "202612111820"
+ },
+ {
+  "title": "[인터뷰] 오지수 메타바이오메드 사장 “M&A보다 독자성장이 주주에 유리” - 시사저널e",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTc3BKWEN5NmgwQzBpOEF2dVRvQVdmb3RJNUl6SjQxdTJDRFZKdGQwNjROTjNNYmVWbldvS0NnUE8wbTlrN1Y2cjMzZmlBaGJzT1FXZVVueGlYOW52REdJYWo0Y05KSVZ5enRGLUJCZmtBXzFfMkHSAXZBVV95cUxQU3NwSlhDeTZoMEMwaThBdnVUb0FXZm90STVJeko0MXUyQ0RWSnRkMDY0Tk4zTWJlVm5Xb0tDZ1BPMG05azdWNnIzM2ZpQWhic09RV2VVbnhpWDludkRHSWFqNGNOSklWeXp0Ri1CQmZrQV8xXzJB?oc=5",
+  "sources": [
+   "시사저널e"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111819"
  },
  {
   "title": "TS트릴리온, 우노머티리얼즈 305억원에 경영권 인수 계약 체결 - 데이터투자",
@@ -205,6 +266,17 @@
   "pub": "202612111713"
  },
  {
+  "title": "이재용 '해외 M&A' vs 최태원 '국내 증설'…반도체로 번 돈 어디 쓰나 - 인사이트코리아",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ndFRGVXFfQnY3UTM2a1NaUkxEVVliQTF3UVRkTElKY2FBcm04R2ItOTBWVXZhQl9JdERSc2huUmxWYTJtUzlyd3pBYlNUczhJc0JRMEhsQXhKTHhQdXNJaVRZWFowZVBNU09OOS1hR2I2WUHSAXdBVV95cUxOOEtWZXliaGhGVV83R3JsdmZJbGhpVjZaV2M5ek1xN09HSUdqbS1YVVZTM3RRd25HYUVpeE43b1hDamNIVURoS2dTWWx0eC1aLVhPYWNaaU5HaVYtc1pZdTIyWlZOa3YtVjJPT2pybDNBNnYwT0tNZw?oc=5",
+  "sources": [
+   "인사이트코리아"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111712"
+ },
+ {
   "title": "래몽래인 키우겠다던 이정재 … 소송까지 벌여 인수하더니 2년 만에 290억 회수 - 뉴데일리",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0U2OEZJclZab1lZcGtlTEZOTFlaWURsOWc0emhtQ3V4aG1Zajc4RVJKRGpUTU05eElOSC0taGNfTl9vUmJJdWZBQW9fR2ZoRTRsa29NVU1Ec2hBcXVWUkw1aldrQWtJQkswa0R3NHlaODluaW1jRkVvZUZZN3ZZQtIBgAFBVV95cUxQX0U2OEZJclZab1lZcGtlTEZOTFlaWURsOWc0emhtQ3V4aG1Zajc4RVJKRGpUTU05eElOSC0taGNfTl9vUmJJdWZBQW9fR2ZoRTRsa29NVU1Ec2hBcXVWUkw1aldrQWtJQkswa0R3NHlaODluaW1jRkVvZUZZN3ZZQg?oc=5",
   "sources": [
@@ -259,6 +331,7 @@
    "서울경제",
    "아시아투데이",
    "아주경제",
+   "엔지오프레스",
    "연합뉴스",
    "연합인포맥스",
    "위키리크스한국",
@@ -275,7 +348,7 @@
    "한국아이닷컴",
    "헤럴드경제"
   ],
-  "outlet_count": 33,
+  "outlet_count": 34,
   "first_seen": "20261210",
   "last_seen": "20261211",
   "pub": "202612111643"
@@ -351,6 +424,28 @@
   "pub": "202612111634"
  },
  {
+  "title": "[고려아연 인수 자격] ①5년간 6891억 영업적자 낸 영풍…고려아연 경영권 좇으며 자체 투자는 반토막 - 스트레이트뉴스",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfVDZ1c25mVjQ1aTM5S3lNMGNzenZ2OXZsWU9sbWtRY0ZIcER6ZHpaYmljSGJYTUxWSDNrblR5RTRhckVYNDZsX3ZGMEpuZER2RTZvRHlfMl91RDc1aGktVFNCNE9MZTNZSXV2YS1NU2x1Q2vSAXdBVV95cUxNOVJ5NXpqOFREdnRpRndDU2I5aXE1MU9sNkF4TE5GanY3RTk1ZTNkTDNabGFVM1VZbF80T2ZZOV9YOUFkcW5PcERVX2txZWZjM0VFSk9lNDZjdXFRWDA2ZndiWjRQbHo1d2lTMU9kUTRpb2lTci0wYw?oc=5",
+  "sources": [
+   "스트레이트뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111616"
+ },
+ {
+  "title": "버킷스튜디오 인수 실패한 와비사비홀딩스, 가처분 기각에 즉시항고 - 비즈한국",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2x0dWVtR2p4Z2c4Tk1rRkpPWllqcnVacHh4c2Rtc1lsM2FqRWZDSm5vdjNOdzFsYTV6SjdCbU5PQ1VvX3NYNkNIZ09Jd0dGeFhUWlF2NmJQWGc5T2VMZ2FOQ1FJUUk4cFRKV2pnUDVrcDhydGVxSDE1YWNjUlMzTQ?oc=5",
+  "sources": [
+   "비즈한국"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111601"
+ },
+ {
   "title": "에쓰씨엔지니어링, 자회사 셀론텍 지분 전량 510억원에 매각 - 뉴스핌",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iWnhzMmt0WHNNTUdtZWNzSXFjZmpaVHJEUFJyNWI4bTZSWVY4Q2lzd0ZwXzgxSlA1MTFZRHk2dUNJRlR3SnpvcDF1UVp5NDRQck1HcVZnTFRNTnlF?oc=5",
   "sources": [
@@ -409,19 +504,6 @@
   "pub": "202612111518"
  },
  {
-  "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EdjRqa3FEeUJYcDlvXzVWTzNGVVBXcFNUdm9fU004eUFEOFZxeE1WREVoMDZQQmhXY1gzZTRpYXMyalBZVC1adWFSWmpYSGNjZmc?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓",
-   "한국경제"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261211",
-  "last_seen": "20261211",
-  "pub": "202612111511"
- },
- {
   "title": "지분 57% 쥔 카카오의 굴욕, 모빌리티 연결 제외 자충수 - 한국M&A경제신문",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kekQwZmVhYjNYaFc0V05jdVFCLVRWNWlGd3NMOGY0dWt6Q1pneU95RXpwekQ1MnNLYTIxTDJ5Q2htS0h6R1FwY3F1eGNTMVMtOEdzbkRUZ19VeHUxN0RxWFZpeXR4XzBlN2c?oc=5",
   "sources": [
@@ -475,6 +557,17 @@
   "first_seen": "20261211",
   "last_seen": "20261211",
   "pub": "202612111438"
+ },
+ {
+  "title": "아모데이, 오픈AI 지분 5000만달러 넘게 매각 후에도 보유 - 토큰포스트",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KcmdISHl5RHdZVHNBZHN5Qk9DclgyMHU1WUdscEM3czlPN3ZzSW5rZF9hYUZDQ0FoU01TOE5pRmJIdE1jVTRfOUJrc2JMdk4tXzdZdEZR0gFWQVVfeXFMTkpyZ0hIeXlEd1lUc0Fkc3lCT0NyWDIwdTVZR2xwQzdzOU83dnNJbmtkX2FhRkNDQWhTTVM4TmlGYkh0TWNVNF85QmtzYkx2Ti1fN1l0RlE?oc=5",
+  "sources": [
+   "토큰포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612111431"
  },
  {
   "title": "KT스카이라이프, HCN 합병 소액주주 변수 되나 - 톱데일리",
@@ -800,6 +893,27 @@
   "first_seen": "20261210",
   "last_seen": "20261211",
   "pub": "202612110949"
+ },
+ {
+  "title": "한화갤러리아, 파이브가이즈 350억에 매각 - 부산일보",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Vc0NSYVNqRDNOZG10cnBYUUNaTmJxa193ZWdCUkdzSXpKV3F2WWNNYlBwSzhVWVUxcmdBWkJsYXBpTklnQUFyVmxvMXJSTkFMcFc2X29SOUF3TVJwTW1RbG9xeTBISjN3VDl4cW5MMzF4WFFI?oc=5",
+  "sources": [
+   "뉴스1",
+   "데일리한국",
+   "부산일보",
+   "서울경제",
+   "아주경제",
+   "인베스트조선",
+   "제민일보",
+   "조선일보",
+   "컨슈머타임스",
+   "한국M&A경제신문",
+   "헤럴드경제"
+  ],
+  "outlet_count": 11,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612110934"
  },
  {
   "title": "'김동선 첫 야심작' 파이브가이즈 매각...지분 9%는 남겨 - 한국경제",
@@ -1570,19 +1684,6 @@
   "pub": "202612101812"
  },
  {
-  "title": "한화갤러리아, 파이브가이즈 경영권 350억원에 매각…지분 9% 유지 - 아주경제",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wd0pUNFlsVk9YQl9ja0VEQ0dSWnZ5ZnRYVVl6b09kaGV3Z1Vzdy0yNk5nZ1ZoZHFrZHBiWWQxc2VYNWVBdTFhS0ZROWpBb01uOG1QcjRnd1dOd9IBWEFVX3lxTFAxNFpFUV9vazVvdG9mN3Zva3BiOW1xcFAtdzRHbV9kc19wOXJUMjJoTGdNM08xODJJRG5LRGZhTFlmNE1wRnFsOUM3aGxtQXM3ZnRiR3BFc1E?oc=5",
-  "sources": [
-   "서울경제",
-   "아주경제",
-   "인베스트조선"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261211",
-  "last_seen": "20261211",
-  "pub": "202612101809"
- },
- {
   "title": "로펌∙회계법인, 실사에 AI 도입∙∙∙숨긴 부실은 거래 뒤 배상 부담으로 - 한국M&A경제신문",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tcmg2NmdJSDAxeTV1ZWp3dU96RDc3RnhuOXlKOVBia1dmcDFjQi1pTnlGREF6QU11RGdkZERpMkU4aDlTT1RSU3VRYWRpX2t2ZVI4VWtpSG55VHhZX3hER2ZMRWQ2SGN0OUE?oc=5",
   "sources": [
@@ -1604,9 +1705,10 @@
    "경북도민일보",
    "뉴닉",
    "뉴스저널리즘",
+   "대한경제",
    "한국일보"
   ],
-  "outlet_count": 8,
+  "outlet_count": 9,
   "first_seen": "20261209",
   "last_seen": "20261211",
   "pub": "202612101800"
@@ -1745,6 +1847,18 @@
   "first_seen": "20261210",
   "last_seen": "20261211",
   "pub": "202612101730"
+ },
+ {
+  "title": "H&Q, 한화갤러리아서 ‘파이브가이즈’ 경영권 인수…523억 투입 [시그널] - 서울경제",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lQkQ0d3Q5Wi1SODNxY2ZxV25xeFk2VG5tTWdEdWktQVdUOFJld2ZQTmpqVEZLdDg1VnIydDBUcU1Qa2dXeEhxUmJQWnpnbHZrUnpuQWd3?oc=5",
+  "sources": [
+   "서울경제",
+   "인베스트조선"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261211",
+  "last_seen": "20261211",
+  "pub": "202612101725"
  },
  {
   "title": "꽉 막힌 중소 보험사 M&A…합병·규제·자본확충 '삼중고' - 포인트데일리",
@@ -2403,7 +2517,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261210",
-  "last_seen": "20261210",
+  "last_seen": "20261211",
   "pub": "202612100951"
  },
  {
@@ -16296,18 +16410,6 @@
   "first_seen": "20261201",
   "last_seen": "20261202",
   "pub": "202612011719"
- },
- {
-  "title": "인도 자이더스, 스위스 주사제 업체 2억2600만달러에 인수 - 바이오북미디어",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUNlZqR3ZEekRHWU1tUnkyVHAxU1h1V2pIQ2JkUzRyd3UyUnR2eW5icE5FTDBGVW1QM1ZZYjhtdlV2T1EwYl91WlRYM0V0ZHJUWnRiSFZB?oc=5",
-  "sources": [
-   "메디컬투데이",
-   "바이오북미디어"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261201",
-  "last_seen": "20261202",
-  "pub": "202612011711"
  },
  {
   "title": "국회 3일 디지털자산법 공청회…'위헌 논란' 거래소 지분 제한 도마에 - 뉴스1",
