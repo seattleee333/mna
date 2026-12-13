@@ -21,7 +21,9 @@ jobs:
         run: python -u fetch_buyer_scan.py
       - name: 임시 브랜치로 전달(main 에는 올리지 않음)
         if: always()
-        run: python -u fetch_buyer_scan.py
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
           git checkout --orphan tmp-pcb
           git rm -rq --cached .
           git add -f buyer_out
