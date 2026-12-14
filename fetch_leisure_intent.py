@@ -84,13 +84,21 @@ print("거래소공시", len(ins), "신규시설투자", len(inv), "호출", cal
 def inv_check(r):
     if time.time() > DEADLINE:
         return None
+    try:
+        return _inv_check(r)
+    except Exception as e:
+        print("오류", r.get("rcept_no"), repr(e)[:100])
+        return None
+
+
+def _inv_check(r):
     t = doc_text(r["rcept_no"])
     head = t[:6000]
     hits = sorted(set(LRX.findall(head)))
     if not hits:
         return None
     def grab(lab):
-        m = re.search(lab + r"[^\n]{0,6}\t?\s*([^\n\t]{2,120})", head)
+        m = re.search("(?:" + lab + r")[^\n]{0,6}\t?\s*([^\n\t]{2,120})", head)
         return m.group(1).strip() if m else ""
     return {"corp": r["corp_name"], "stock": r.get("stock_code", ""), "dt": r["rcept_dt"], "report": r["report_nm"].strip(),
             "rcept_no": r["rcept_no"], "hits": hits, "what": grab(r"투자구분|투자\s?내용|투자\s?대상"), "amt": grab(r"투자금액"),
@@ -110,6 +118,14 @@ print("소집공고", len(agm), "호출", calls[0])
 def agm_check(r):
     if time.time() > DEADLINE:
         return None
+    try:
+        return _agm_check(r)
+    except Exception as e:
+        print("오류", r.get("rcept_no"), repr(e)[:100])
+        return None
+
+
+def _agm_check(r):
     t = doc_text(r["rcept_no"])
     out = []
     # 정관 변경 표의 '변경 후' 쪽에 새로 들어간 사업목적 줄만 본다: 같은 줄에 '추가|신설|신규' 표기가 있거나, 변경 전 칸이 비어 있는 행
