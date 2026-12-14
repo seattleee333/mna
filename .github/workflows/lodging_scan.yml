@@ -24,9 +24,9 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git checkout --orphan tmp-pcb
+          git checkout --orphan tmp-lodging
           git rm -rq --cached .
           git add -f lodging_out
           git commit -qm "tmp lodging scan"
-          git push -f origin tmp-pcb
+          git push -f origin tmp-lodging
 
