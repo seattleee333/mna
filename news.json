@@ -4,12 +4,15 @@
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nRTFsS0hKdTVFMGlNaFRRN0hPWHhTeGlZWGlNXzFIbndMS1ZJMWFOMk9iREIwVkxseFBsNHhndHZTZUkxVk5oWHdWblZGNmtieldYRTNEcHZVR09Sekt3WUwxRjlMcF8yYXFr?oc=5",
   "sources": [
    "뉴시안",
+   "데일리한국",
+   "매일경제",
    "서울타임즈뉴스",
+   "스페셜경제",
    "시사포커스",
    "연합뉴스",
    "오피니언뉴스"
   ],
-  "outlet_count": 5,
+  "outlet_count": 8,
   "first_seen": "20261214",
   "last_seen": "20261214",
   "pub": "202612141755"
@@ -60,6 +63,17 @@
   "pub": "202612141733"
  },
  {
+  "title": "로아앤코그룹, TS트릴리온 품는다…석 달 새 1100억대 M&A - 블로터",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4amg5Ukg4OTJKUmg2Nm5fRmNSYVl0dlFmSG1Pd2Z6UTRTaE9tYW40b2VtcUVJT3RKQjdIcy01MGFmdEROMlE5enpISXE4My11T290X21wNTE1dEhHSGRrbXZ2OUdUeDZiMlU3Y9IBbEFVX3lxTFB4amg5Ukg4OTJKUmg2Nm5fRmNSYVl0dlFmSG1Pd2Z6UTRTaE9tYW40b2VtcUVJT3RKQjdIcy01MGFmdEROMlE5enpISXE4My11T290X21wNTE1dEhHSGRrbXZ2OUdUeDZiMlU3Yw?oc=5",
+  "sources": [
+   "블로터"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261214",
+  "last_seen": "20261214",
+  "pub": "202612141730"
+ },
+ {
   "title": "고려아연 이그니오 인수 공방…구주 4000억 쟁점 - 스페셜경제",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbXJIQ3BKSVV3NGFlTlBKWUcxdFI5azllLXY2aHo4SEVSZGg0ZHVUN09SVHE4TmRuNmdhSGFNcTM0ZV9HbjZrMkR3XzQ1REt3bXBDU29ES2V1YkVGa2NxaDEyUHNxMmpscTY2TA?oc=5",
   "sources": [
@@ -75,15 +89,15 @@
   "pub": "202612141729"
  },
  {
-  "title": "로아앤코그룹, TS트릴리온 품는다…석 달 새 1100억대 M&A - 블로터",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUlhkczAybEpxTjIzc1lsRnVPT0NOT19WNk9BRk02YWpPVXVER2N2M3hwZF9NMlJrQ1FqZm9UVHRjS1B6NTNoRXJCVWNrQTRoM0FZX2VDTHNtck5MX2tDNXpJMWFBN2s30gFsQVVfeXFMUHhqaDlSSDg5MkpSaDY2bl9GY1JhWXR2UWZIbU93ZnpRNFNoT21hbjRvZW1xRUlPdEpCN0hzLTUwYWZ0RE4yUTl6ekhJcTgzLXVPb3RfbXA1MTV0SEdIZGttdnY5R1R4NmIyVTdj?oc=5",
+  "title": "고려아연, 영풍·MBK 이그니오 인수 의혹 반박…“자금 유출 사실 없어” - 인사이트코리아",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16RnZmWnpCN2IxeWlNOVVrS2Y1RFZ1dEl5YktpeUROUGFaS3c5Z1V4VDhPMzhfNnBXd2RjRTlSTlplbEtNbG8wdmh1Y28wYUF2Y3pKaElEc3dpYjNzRE5IOGtrTlh4S29Uc1JNc1ZwbDBBNUFhLVVZ0gF3QVVfeXFMTXpGdmZaekI3YjF5aU05VWtLZjVEVnV0SXliS2l5RE5QYVpLdzlnVXhUOE8zOF82cFd3ZGNFOVJOWmVsS01sbzB2aHVjbzBhQXZjekpoSURzd2liM3NETkg4a2tOWHhLb1RzUk1zVnBsMEE1QWEtVVk?oc=5",
   "sources": [
-   "블로터"
+   "인사이트코리아"
   ],
   "outlet_count": 1,
   "first_seen": "20261214",
   "last_seen": "20261214",
-  "pub": "202612141723"
+  "pub": "202612141728"
  },
  {
   "title": "고려아연-영풍·MBK, 美 이그니오 인수 놓고 또 격돌 - 울산매일 - 울산최초, 최고의 조간신문",
@@ -319,9 +333,14 @@
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qX2RHNWxfMXg5RjdQVUlpbnhZVTBvVlVyaXNhT3JJVm1fTkdxem8teDRFWFQtbW5PV0N5UnNScElGYV9rdEdXUlFQOWc4NUFBd2ln0gFYQVVfeXFMT2pCUGgzeGxqVXlKTXdMQ2RFdjNzMnNYN3dpOHhCbk11d1JqWl80RlBnMFlGN0syVW40ZzZGV3IzS29CRXVYNk9aTzQwTXNtZEpLOHYxSjZkZg?oc=5",
   "sources": [
    "SBS Biz",
-   "매일경제 마켓"
+   "뉴시안",
+   "데일리바이트(DAILY BYTE)",
+   "매일경제 마켓",
+   "시사포커스",
+   "연합뉴스",
+   "오피니언뉴스"
   ],
-  "outlet_count": 2,
+  "outlet_count": 7,
   "first_seen": "20261214",
   "last_seen": "20261214",
   "pub": "202612141503"
@@ -585,6 +604,17 @@
   "pub": "202612141116"
  },
  {
+  "title": "[M&A분석] 한진창업주 3남 유족들이 알짜 유수홀딩스 매각하는 이유는? - https://www.moneystorm.kr/",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jbjZoYThtVGhraFBRZzBUVFdPanNNYjU3Y0IxWmJXUkZ2TmRVcXZVNTFyM3oxTVh6SXhfQzRuNXl3NTFUbUNFQS1XckNSMEE2VURBZTFXSGo2SFk1UHR6TGdzQl9zMFJCLVE?oc=5",
+  "sources": [
+   "https://www.moneystorm.kr/"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261214",
+  "last_seen": "20261214",
+  "pub": "202612141102"
+ },
+ {
   "title": "“20년 넘게 쥐고 있던 서울집 팔았습니다”…장특공제 개편 앞두고 역대 최다 매도 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54VlZvNk4yQlI2WEZDUnZVdGdRVFFRdk1uZ0JuLXFId2xYVmxBdi1aWDhfWkJ4Yk1Gc2paenJXSUtSamhyWkpRWURzNElQWmxHVnM1SUxab2c?oc=5",
   "sources": [
@@ -771,6 +801,17 @@
   "first_seen": "20261214",
   "last_seen": "20261214",
   "pub": "202612140959"
+ },
+ {
+  "title": "연일 상한가…한진칼 등 '지분경쟁·경영권 이슈' 우선주 급등 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xSFhQbGU5ZXRYaWVlRGlBUXhpbFRiSmMwbFNSOWQ0TEViSHl0VllDclZ5aWJxUXR4emZvMU1DOTBoQ0czQ2diQ1VCLUxCWUVfY3c?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261214",
+  "last_seen": "20261214",
+  "pub": "202612140943"
  },
  {
   "title": "스틱인베스트먼트, 유수홀딩스 인수·상장폐지 추진 - 데일리바이트(DAILY BYTE)",
