@@ -6,6 +6,10 @@ on:
       corp:
         description: 회사명
         required: true
+      kind:
+        description: 보고서명 정규식
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -23,6 +27,7 @@ jobs:
       - env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           CORP: ${{ inputs.corp }}
+          KIND: ${{ inputs.kind }}
         run: python -u fetch_audit_doc.py
       - name: 임시 브랜치로 전달(main 에는 올리지 않음)
         if: always()

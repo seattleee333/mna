@@ -39,9 +39,10 @@ for c in cands[:5]:
     c["n_reports"] = len(reps)
     log["reports"] += [{"corp": c["corp_name"], "corp_code": c["corp_code"], "rcept_no": r["rcept_no"], "rcept_dt": r["rcept_dt"],
                         "report_nm": r["report_nm"], "flr": r.get("flr_nm")} for r in reps]
-aud = [r for r in log["reports"] if "감사보고서" in r["report_nm"]]
+KIND = os.environ.get("KIND", "").strip() or "감사보고서"
+aud = [r for r in log["reports"] if re.search(KIND, r["report_nm"])]
 aud.sort(key=lambda r: r["rcept_dt"], reverse=True)
-for r in aud[:4]:
+for r in aud[:int(os.environ.get("TOPN", "4"))]:
     try:
         b = requests.get(B + "document.xml", params={"crtfc_key": KEY, "rcept_no": r["rcept_no"]}, timeout=120).content
         zz = zipfile.ZipFile(io.BytesIO(b))
