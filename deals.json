@@ -40,10 +40,19 @@
   "market": "K",
   "report_nm": "타법인주식및출자증권취득결정",
   "category": "타법인 주식 취득·처분",
-  "raw_probe": {
-   "fetch_failed": "notzip:<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
-  },
-  "detail_attempts": 3
+  "detail_attempts": 3,
+  "kind": "stake_in",
+  "direction": "양수",
+  "buyer": "금양그린파워",
+  "seller": null,
+  "target": "주식회사 강동그린에너지",
+  "amount": 10800000000,
+  "note": null,
+  "source": "raw_document",
+  "raw_v": 3,
+  "summary": "금양그린파워가 강동그린에너지 지분을 108억원에 인수합니다.",
+  "sum_v": 3,
+  "detail_done": true
  },
  {
   "rcept_no": "20261216901864",
