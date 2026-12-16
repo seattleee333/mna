@@ -1,5 +1,19 @@
 [
  {
+  "rcept_no": "20261216901964",
+  "date": "20261216",
+  "corp_code": "00843900",
+  "corp_name": "육일씨엔에쓰",
+  "stock_code": "191410",
+  "market": "K",
+  "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+  "category": "최대주주 변경",
+  "no_detail_api": true,
+  "detail_done": true,
+  "summary": "육일씨엔에쓰가 최대주주 변경을 수반하는 주식양수도 계약을 체결했습니다.",
+  "summary_src": "title"
+ },
+ {
   "rcept_no": "20261216901926",
   "date": "20261216",
   "corp_code": "00143226",
@@ -8,8 +22,10 @@
   "market": "K",
   "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "엠투엔이 최대주주 변경을 수반하는 주식담보제공 계약을 체결했습니다.",
   "summary_src": "title"
  },
@@ -25,7 +41,7 @@
   "raw_probe": {
    "fetch_failed": "notzip:<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
   },
-  "detail_attempts": 1
+  "detail_attempts": 2
  },
  {
   "rcept_no": "20261216901864",
@@ -56,8 +72,10 @@
   "market": "K",
   "report_nm": "최대주주변경을수반하는주식담보제공계약체결",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "MSDI가 최대주주 변경을 수반하는 주식담보제공 계약을 체결했습니다.",
   "summary_src": "title"
  },
@@ -70,8 +88,10 @@
   "market": "K",
   "report_nm": "[기재정정]최대주주변경",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "MSDI의 최대주주가 변경됐습니다.",
   "summary_src": "title"
  },
@@ -84,10 +104,19 @@
   "market": "K",
   "report_nm": "타법인주식및출자증권취득결정",
   "category": "타법인 주식 취득·처분",
-  "raw_probe": {
-   "fetch_failed": "notzip:<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
-  },
-  "detail_attempts": 1
+  "detail_attempts": 1,
+  "kind": "stake_in",
+  "direction": "양수",
+  "buyer": "페니트리움바이오",
+  "seller": null,
+  "target": "PENETRIUM BIOSCIENCE USA INC.",
+  "amount": 9991036000,
+  "note": null,
+  "source": "raw_document",
+  "raw_v": 3,
+  "summary": "페니트리움바이오가 PENETRIUM BIOSCIENCE USA INC. 지분을 100억원에 인수합니다.",
+  "sum_v": 3,
+  "detail_done": true
  },
  {
   "rcept_no": "20261216901412",
@@ -98,8 +127,10 @@
   "market": "K",
   "report_nm": "주요사항보고서(회사합병결정)(자회사의 주요경영사항)              (소규모합병)",
   "category": "합병",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "네오위즈홀딩스의 종속회사가 합병을 결정했습니다.",
   "summary_src": "title"
  },
@@ -112,8 +143,10 @@
   "market": "K",
   "report_nm": "최대주주변경을수반하는주식양수도계약체결",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "아이비젼웍스가 최대주주 변경을 수반하는 주식양수도 계약을 체결했습니다.",
   "summary_src": "title"
  },
@@ -126,8 +159,10 @@
   "market": "K",
   "report_nm": "[기재정정]최대주주변경",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "KD의 최대주주가 변경됐습니다.",
   "summary_src": "title"
  },
@@ -140,8 +175,10 @@
   "market": "K",
   "report_nm": "[기재정정]최대주주변경",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "KD의 최대주주가 변경됐습니다.",
   "summary_src": "title"
  },
@@ -167,7 +204,8 @@
   "amount": 40000000000,
   "direction": "양수",
   "note": null,
-  "summary_src": "original"
+  "summary_src": "original",
+  "sum_v": 3
  },
  {
   "rcept_no": "20261216801891",
@@ -178,8 +216,10 @@
   "market": "Y",
   "report_nm": "유상증자결정(종속회사의주요경영사항)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "HD현대마린솔루션의 종속회사가 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
@@ -212,8 +252,10 @@
   "market": "Y",
   "report_nm": "유상증자결정(종속회사의주요경영사항)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "CJ CGV의 종속회사가 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
@@ -226,8 +268,10 @@
   "market": "Y",
   "report_nm": "유상증자결정(종속회사의주요경영사항)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "계룡건설산업의 종속회사가 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
@@ -240,8 +284,10 @@
   "market": "Y",
   "report_nm": "최대주주등소유주식변동신고서(최대주주변경시)",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "써니전자가 최대주주 등의 소유주식 변동을 신고했습니다.",
   "summary_src": "title"
  },
@@ -254,8 +300,10 @@
   "market": "Y",
   "report_nm": "최대주주변경",
   "category": "최대주주 변경",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "써니전자의 최대주주가 변경됐습니다.",
   "summary_src": "title"
  },
@@ -268,8 +316,10 @@
   "market": "Y",
   "report_nm": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "에이프로젠의 종속회사가 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
@@ -282,10 +332,19 @@
   "market": "N",
   "report_nm": "타법인주식및출자증권취득결정",
   "category": "타법인 주식 취득·처분",
-  "raw_probe": {
-   "fetch_failed": "notzip:<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
-  },
-  "detail_attempts": 1
+  "detail_attempts": 1,
+  "kind": "stake_in",
+  "direction": "양수",
+  "buyer": "썬테크",
+  "seller": null,
+  "target": "(주)위드피에스",
+  "amount": 3000329816,
+  "note": null,
+  "source": "raw_document",
+  "raw_v": 3,
+  "summary": "썬테크가 위드피에스 지분을 30억원에 인수합니다.",
+  "sum_v": 3,
+  "detail_done": true
  },
  {
   "rcept_no": "20261216000429",
@@ -496,8 +555,10 @@
   "market": "K",
   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "앱튼이 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
@@ -510,8 +571,10 @@
   "market": "K",
   "report_nm": "[기재정정]증권신고서(합병)",
   "category": "합병",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "알테오젠이 합병 증권신고서를 제출했습니다.",
   "summary_src": "title"
  },
@@ -544,8 +607,10 @@
   "market": "K",
   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
   "category": "유상증자",
-  "no_detail_api": true,
   "detail_done": true,
+  "fix_v": 6,
+  "detail_attempts": 0,
+  "no_detail_api": true,
   "summary": "이원컴포텍이 유상증자를 결정했습니다.",
   "summary_src": "title"
  },
