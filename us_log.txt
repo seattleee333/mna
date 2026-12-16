@@ -1,10 +1,12 @@
-  인덱스 응답 504: <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</h1></center> <script type="text/javascript"  src="/M-v0/yAld/u/-C/sYTP4QA/aEOYtXr6VfrrzJ/NncmY3J3Bw
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>64DKRD5YJ47EY392</RequestId><HostId>OUqgUcJJNWng7hTLeQk9hPwTkd5i4+21o02UpF9xSo4FOCpf9/
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>QM4X798W67HRR6FJ</RequestId><HostId>NVI4tyng1cEhEfwCNzY6slxflGRzao7GBUpQ8R7q8wk7txDQpC
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>64DM0VSCH8341276</RequestId><HostId>6m2eps0qZWgCPUV6f8FbDZyithhGtzpHClxoRwMnZlX3Cm6mRc
   2026-11-11 8-K 0건
-  인덱스 응답 502: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <script type="text/javascript"  src="/M-v0/yAld/u/-C/sYTP4QA/aEOYtXr6VfrrzJ/NncmY3J3Bw/ADdUZ/35a
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>HBQHY2K7F75FXH4H</RequestId><HostId>GOtjKImU8xDpmT83YyGfRrMSb/PKa8dQSkPle13O/ai3gXpdgO
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>BJFYAQMXB8JCT2RM</RequestId><HostId>gjK9wFznhTDlMJsRpS1iknYkRg2a/GEKd7jCB2QJ9gzVDwfqSE
-  2026-12-15 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2508건 (이번 신규 0건, LLM 0건)
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 15, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              SADDLE RANCH MEDIA, INC.                                      841533      20261215    edgar/data/841533/0001199835-26-000437.txt                                                
+  2026-12-15 8-K 237건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>HBQX9SEBPE74MJTY</RequestId><HostId>dEJtZ/THl2Cepstlj0WVwFkn1iRIQdy1zt8gyJKkZLrRaCcq6f
+  2026-12-16 8-K 0건
+새로 확인할 8-K 237건
+저장: 딜 2518건 (이번 신규 10건, LLM 0건)
