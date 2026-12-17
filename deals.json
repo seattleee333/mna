@@ -1,5 +1,19 @@
 [
  {
+  "rcept_no": "20261217800162",
+  "date": "20261217",
+  "corp_code": "00161976",
+  "corp_name": "한세예스24홀딩스",
+  "stock_code": "016450",
+  "market": "Y",
+  "report_nm": "유상증자결정(종속회사의주요경영사항)",
+  "category": "유상증자",
+  "no_detail_api": true,
+  "detail_done": true,
+  "summary": "한세예스24홀딩스의 종속회사가 유상증자를 결정했습니다.",
+  "summary_src": "title"
+ },
+ {
   "rcept_no": "20261216901964",
   "date": "20261216",
   "corp_code": "00843900",
