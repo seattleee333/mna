@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>W7CKA7H5EXEMQX78</RequestId><HostId>SI4cczGKQT2Gww91fuoXMj7xyMxsGGgM9ddupZtA8q/j3al8AS
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>VES9RYCZ1SVDS1D2</RequestId><HostId>j1Ya1WrV83RjIz/Bei2RqMHPmC+7XbN7RKTbja9yMa1x/Ttdrg
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>7P5BBZJ879GPGZV5</RequestId><HostId>GF0h0KNwNxzJMCkVfRSZXTlrHU2fJjOszBi4fPkW/6K7+096/U
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>VES6SH9MHBGJWFAM</RequestId><HostId>htZryRK+lmcASQ6MznhRabWkocxbTwHPykwIGmTb6uOJeq4AFx
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>7P5BTB8T7R5PQ8SV</RequestId><HostId>c8o9dENBLjJLicNdLTXoSGPNI7BE2rIX5sv/jgjo/geRYfWew9
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>VES151BHRFBX9X2P</RequestId><HostId>w/kBXMZ1LWCdUZEhSly6m3o4Y0r5USJJeRw1sY6tBe2TTSbxfr
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>DC1RQTTSJ655MX2Z</RequestId><HostId>SOo4Z0SAumrn1f79nUzhQXg5VziSy0HtmcJET1sCQUAjKSfI4I
-  2026-12-16 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>DC1SP29NWHM38669</RequestId><HostId>1T6S0C3iiqmeO9PZBZoc+htPug8CN6WJQL5FfZpyiQoo094fRj
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 16, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              Cyphaira Corp.                                                1917993     20261216    edgar/data/1917993/0001477932-26-007578.txt                                                
+  2026-12-16 8-K 223건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>HBKYD88J1VFHA86V</RequestId><HostId>aN3+zFFbwChlIEMIXInm2M4TDQLjJcXhJ7M646gH/TJ9tSg4wz
   2026-12-17 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2518건 (이번 신규 0건, LLM 0건)
+새로 확인할 8-K 223건
+저장: 딜 2534건 (이번 신규 16건, LLM 0건)
