@@ -1,10 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>G69V3EFYS5C7WP3H</RequestId><HostId>ApqE4BZTafFcrKgWMI7MisZFjBrKBgOj98hVfLx8112SPTpt71
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>W7CKA7H5EXEMQX78</RequestId><HostId>SI4cczGKQT2Gww91fuoXMj7xyMxsGGgM9ddupZtA8q/j3al8AS
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RW93XFYX76E397H3</RequestId><HostId>Dho0XHo9D1Kl2Qkncq+KglnnU1uJnqtSuphctW3DOXG9Bu0vR3
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>7P5BBZJ879GPGZV5</RequestId><HostId>GF0h0KNwNxzJMCkVfRSZXTlrHU2fJjOszBi4fPkW/6K7+096/U
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RW952B4QEG3GT9F8</RequestId><HostId>JcnrBKXlquzEQBTkIBhJ49DiTgAtSAXkvXX137aJBMr7E8KNv2
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>7P5BTB8T7R5PQ8SV</RequestId><HostId>c8o9dENBLjJLicNdLTXoSGPNI7BE2rIX5sv/jgjo/geRYfWew9
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>RW9EXQ1FC677K2QE</RequestId><HostId>rWqK/1GQsM7q3JQRCpjulZ1X7lhqK4CedT158QukH+K7S8pDO7
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>DC1RQTTSJ655MX2Z</RequestId><HostId>SOo4Z0SAumrn1f79nUzhQXg5VziSy0HtmcJET1sCQUAjKSfI4I
   2026-12-16 8-K 0건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>DC1SP29NWHM38669</RequestId><HostId>1T6S0C3iiqmeO9PZBZoc+htPug8CN6WJQL5FfZpyiQoo094fRj
+  2026-12-17 8-K 0건
 새로 확인할 8-K 0건
 저장: 딜 2518건 (이번 신규 0건, LLM 0건)
