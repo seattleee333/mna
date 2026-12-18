@@ -1,5 +1,62 @@
 [
  {
+  "title": "'경영난' 볼보, 벨기에 공장 지분·中공장 매각…7800억원 규모 - 뉴시스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WREhLWWtKZi1PWmpBZ2kxRVJNSkM0bW1fZW5RX3hucy1WMV9PdDRvUXR4ZEIyV01PMWJBam5zSHhZbXJld21Xb2t2b29LZGpaNlNEUktKNjJWTkZ3WHZLNNIBeEFVX3lxTFAzbEMxZmx1Q2tPVFozZzB5cS1YdE1VQnNtOWk4MVY2ODNvZDUzM2tnODhHeXlrS0lZUURJaDBNdEdRYXp0OUxNNTJGaTdJR3RWV2pWeUtsTm1FTFBrVXl3WTdpRDJqLXpjdC1kRndrdmpUTXlsNi14SA?oc=5",
+  "sources": [
+   "뉴시스",
+   "연합뉴스"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612190437"
+ },
+ {
+  "title": "아그니코 이글 마인스, W2 크리티컬 지분 11.57%로 확대..400만주 취득 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3NzFsQ1JNWkhfdHhnZW1RYUVHLTlfaEY5ZzlfYjN2MFAxQlBXb3FSNkotMWVhazF4bERSTEQydjA5Y0xxWHYyc2JmZWtTMGt5V1E?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612190334"
+ },
+ {
+  "title": "위기의 볼보, 벨기에·중국 공장 中지리에 7천800억원에 매각 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zeTIxN0RfY013VTRHMUpsT3VOZnhFTWxQOG5SenZ0YTkyU1J3QkZhZl9CN25XTjhlV1NoOU00S0pfSENtbTdKcWpiV1VHVUtuaVE?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612190149"
+ },
+ {
+  "title": "M&A 정보 지인에 넘긴 상장사 임원들 - 이투데이",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SWGFsUDU1Qm9MNlFmeWhKYXlUSzZXY1pud0otSFNjNmlyZ0M5bG9TeC1qb1JQZlpqVENCRThsMnRWYXNCWUJXQnVnUHotVjBUUlU2RjZPMWJnQ3I0ZzY5OUVSeExaRmdP?oc=5",
+  "sources": [
+   "이투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612190052"
+ },
+ {
+  "title": "메타비아, 500만 달러 사모 유상증자 발표에 지분 희석 우려 확산 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oMERjaFRBbUtPMU1mMXppaU96Y01HSkFZWVpMTHEyalo5b0QzYWNWTUl5LU1peEhMQkI4a2pEVUx6MW95QTZvYldIS2lybE01SkE?oc=5",
+  "sources": [
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261105",
+  "last_seen": "20261219",
+  "pub": "202612190050"
+ },
+ {
   "title": "[주간사모펀드] 무혐의 의견 받았던 MBK 김병주…'기소 권고' 반전 - 더팩트",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mLVZCeFZzZEp4eVdsbVJwYXFvREUxdkFvM0c4MXRIZk1GTlBjQVNaaDBPOU5nRDJua0NBZGFkS19jS0NKNUVvVW5vR2tGRTFkbXpOVXMzM0lpZ9IBVEFVX3lxTFBuRGVWWTU5bmR6OWhqeml4YXZ3aUJmQ3V3RVZ5OS1hWEt5aVRqWTZCclFYdTRfSTBZTDY1UEFWeWhHRVlDUXVoZ28wRVZrOGRFZkJHWQ?oc=5",
   "sources": [
@@ -206,13 +263,16 @@
    "이코리아",
    "인베스트조선",
    "전자신문",
+   "주간한국",
    "파이낸셜리뷰",
    "파이낸셜포스트",
    "포쓰저널",
    "한국경제",
-   "한국면세뉴스"
+   "한국경제TV",
+   "한국면세뉴스",
+   "한스경제"
   ],
-  "outlet_count": 21,
+  "outlet_count": 24,
   "first_seen": "20261218",
   "last_seen": "20261219",
   "pub": "202612181919"
@@ -768,6 +828,17 @@
   "pub": "202612181528"
  },
  {
+  "title": "테일러메이드 인수 포기한 F&F, 투자금 회수 … 우선매수권 불행사 | 프린트 | BIZ 뉴데일리 - 뉴데일리 경제",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Eak95NGEyUXNtN3ROUFRFWmhGaVlnOUZFcHlyc0twUjVUeThoUXRtVlF0MFVSZHBJSnY1UUVmOFNjck5heER6b0NmNXFFMlR0bF8wUk5BZG40dXp1aGtia004Uzdjd0VkOHZlOE90VEloOWFJ?oc=5",
+  "sources": [
+   "뉴데일리 경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612181527"
+ },
+ {
   "title": "아시아나 이어 제이오까지…화우, 158억 M&A 계약금 분쟁 승소 - 파이낸셜뉴스",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzc3U3Uk1TS2Y1MnhpWkZjZEVDQlcwb09YTGtLYXFtMkliNkxkWTEtTjRjTlJvcDRjLWl6eU41OEplTmx2UXBhT215RS1vQ3NYOTAzcGYtbm5wZw?oc=5",
   "sources": [
@@ -1011,6 +1082,8 @@
    "매일산업뉴스",
    "메디컬투데이",
    "스마트비즈",
+   "연합뉴스",
+   "이투뉴스",
    "인더스트리뉴스",
    "인사이트코리아",
    "조선일보",
@@ -1020,7 +1093,7 @@
    "팝콘뉴스",
    "포인트데일리"
   ],
-  "outlet_count": 14,
+  "outlet_count": 16,
   "first_seen": "20261217",
   "last_seen": "20261219",
   "pub": "202612181420"
@@ -1484,6 +1557,17 @@
   "first_seen": "20261218",
   "last_seen": "20261219",
   "pub": "202612181042"
+ },
+ {
+  "title": "에스알엑스 글로벌, 세로 테라퓨틱스 인수 완료..혈액암 세포치료제 확보 : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5keUFNMVVQdlVJOEwwUC1pTEhkR1NOajg4RUtuZ3ZfUFZRaG9fYjVNZ1NCR0pXc0hGS3JxdDAyNlN5QlBnLXpOWUpLTFZuSUlwN0JFcmx6RGJsbTBfWnE4OTZ2VURtbnNhRlJKTQ?oc=5",
+  "sources": [
+   "MAI 에이전트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612181036"
  },
  {
   "title": "트럼프미디어앤테크놀로지, TAE 합병 완료..미디어 사업 분사·매각 검토 : AI해설 - MAI 에이전트",
@@ -2013,6 +2097,17 @@
   "pub": "202612180418"
  },
  {
+  "title": "美 AI채팅기업 330억원 매각…130억 더 부른 中기업엔 '노' - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nU0tYek5SYTBYQnp4LXNOQ0M2Nnk2OXFjYW9oMGl2ZkJQRkV4VUFXT1hwYzRNdWFOR1Y2VTlWRGxGMi1IaG9pUmRNbVpDd2E2Zmc?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
+  "last_seen": "20261219",
+  "pub": "202612180416"
+ },
+ {
   "title": "CJ, AI 전환·인수합병 확대… 이재현 “글로벌 라이프스타일 리더 될 것” - 서울신문",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15QlpWQUhENTRxQnpiQVdELWxRb1JSUWhuZGhrNDZTMUdtTGFHbllUTXJVOVd1ZGhSNWpEZkVMc2p3T2VvdlpndGNHTmE0b1N2ZnJVbW92UTR1NEdRZWJSdzFvYzVpUUhZTHZRcTRWRDdta1I1OHI2dmVFVQ?oc=5",
   "sources": [
@@ -2374,6 +2469,17 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261217",
+  "last_seen": "20261219",
+  "pub": "202612171803"
+ },
+ {
+  "title": "엔씨, 캐주얼 시장 포기 안했다…1683억원에 스크램블리 인수 - 뉴스;트리",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTRHYyOVlaS1VWVFRTb1ltS09oLUFBLWt2M3ZiYjQ2OWxXT0RfNzNzUjdQZlh3NGU2QzlFZWZRVGJ2eGdHTkpIaFlFN2tqMXlBQzVPLVY4RzRxMEFvWk1GdnN3?oc=5",
+  "sources": [
+   "뉴스;트리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261219",
   "last_seen": "20261219",
   "pub": "202612171803"
  },
@@ -3109,7 +3215,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261218",
-  "last_seen": "20261218",
+  "last_seen": "20261219",
   "pub": "202612171308"
  },
  {
@@ -3360,7 +3466,7 @@
   ],
   "outlet_count": 2,
   "first_seen": "20261216",
-  "last_seen": "20261218",
+  "last_seen": "20261219",
   "pub": "202612170949"
  },
  {
@@ -3559,7 +3665,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261217",
-  "last_seen": "20261218",
+  "last_seen": "20261219",
   "pub": "202612170701"
  },
  {
@@ -13063,18 +13169,6 @@
   "first_seen": "20261210",
   "last_seen": "20261212",
   "pub": "202612100344"
- },
- {
-  "title": "아칸다, 1200만 달러 전환우선주 발행 후 지분 희석 우려 부각 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTjlfWmgtT3o5Tlloa2R3bnpRRjhBQU1ubWZsanF6YVlwRVBvVVNIbDdaVkVJN2Mtd19TTDlickZLMjY2OHpwS2hKbFMzOTVqNGc?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261105",
-  "last_seen": "20261211",
-  "pub": "202612100310"
  },
  {
   "title": "하만의 2배…삼성전자 19조 초대형 M&A - 한국경제",
