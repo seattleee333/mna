@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>69EQXYRSNHYKRDKQ</RequestId><HostId>HCJywMyg37IFwublt4iTLFMRKqCDKCbtXoaGYY+cweRUcUMI02
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>MMB980WRD2W55SP2</RequestId><HostId>PVLhw1xlDkYqGChkjKBDX4I+sDC8/NQJZongMcXJLWJVbQPGV+
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>PYVGD5K0JPGDK1VW</RequestId><HostId>vWb1fFSVEu8ehw4mWxf2Oh5BdhP4T8t6NnGkOxCd+HHzbVTxL3
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>MMB2NA2E3EZYD9E9</RequestId><HostId>mkTk+LDSFrXtMUwx/3wCz9sFWR+B0GTCO/2CM+JpFTz9K7Wrzl
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>PYVR79VPPDHM5W17</RequestId><HostId>ZPw6bIVBm1j4IWAyuKbMPV11Lj+NjwmFB/TnuvBxjneU3CXTcH
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>N03RR7W9KFFE95D4</RequestId><HostId>RwJYbAZOUhH7FOkS4TNYQbh0/DOtcoPJAYraPdFWiz49p1DSlA
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>170J96BHYAPTC8HR</RequestId><HostId>uaTnRY9rlVxgRIhFUk0oNa4TS2ynhPsTlzfAuUERwQAjadRTva
-  2026-12-17 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>170YTVP9Y2J3YTNR</RequestId><HostId>gahQ1k+LQMoK7FSEyzqCraReJFoa3H41tcp9IXgFYE7usjkf9k
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 17, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A POS          Connect Invest II LLC                                         1831623     20261217    edgar/data/1831623/0001171520-26-000359.txt                                                
+  2026-12-17 8-K 238건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>N03GJ9RHE1ZJPSYF</RequestId><HostId>/PqIeK7hGUc8Kx4yEPsHifZjsvcAP0TPMqoV3kC/dj75rZZzRC
   2026-12-18 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2534건 (이번 신규 0건, LLM 0건)
+새로 확인할 8-K 238건
+저장: 딜 2546건 (이번 신규 12건, LLM 0건)
