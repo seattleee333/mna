@@ -1,5 +1,25 @@
 [
  {
+  "rcept_no": "20261218000497",
+  "date": "20261221",
+  "corp_code": "00118345",
+  "corp_name": "디아이동일",
+  "stock_code": "001530",
+  "market": "Y",
+  "report_nm": "주요사항보고서(유상증자결정)",
+  "category": "유상증자",
+  "kind": "capital",
+  "direction": null,
+  "buyer": null,
+  "seller": null,
+  "target": null,
+  "amount": 10130997400,
+  "note": "증자방식: 제3자배정증자",
+  "summary": "디아이동일이 제3자배정증자 방식으로 101억원을 조달합니다.",
+  "sum_v": 3,
+  "detail_done": true
+ },
+ {
   "rcept_no": "20261218901016",
   "date": "20261218",
   "corp_code": "00843900",
