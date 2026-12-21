@@ -1,0 +1,159 @@
+{
+ "date": "20261221",
+ "base_dates": [
+  "20261221",
+  "20261218"
+ ],
+ "pick": {
+  "score": 101.1,
+  "buyers": [
+   "SK네트웍스"
+  ],
+  "target": "에프에스케이엘앤에스",
+  "amount": 128034750000,
+  "cat": "타법인 주식 취득·처분",
+  "kind": "stake_in",
+  "date": "20261218",
+  "market": "Y",
+  "corp": "SK네트웍스",
+  "stock": "001740",
+  "rcept": "20261218800566",
+  "summary": "SK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수합니다.",
+  "rcepts": [
+   "20261218800566"
+  ],
+  "structured": true,
+  "news": [
+   {
+    "title": "SK스퀘어, FSK L&S 지분 768억에 SK네트웍스에 넘긴다…AI·반도체 ‘선택과 집중’",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04cFlUb242N2VUS2dBT3pkNmJ1Zk5jQ0ptLXZUUTR4VU14emhGb2JDTHpaUVZVcldXX0J4bHN4S3hWZk05UG0yV2RxVjdIYVNCQ0J2aXJ6N05KUTNoVkppd3dxZU83eUVVR1M40gFvQVVfeXFMUGdXbFFBUlNiSXQ1Y1FQeG55NHRwdm9EeU1tOUNWR1dyLV9hbmREaDRTcjBIQlZyc1A2eDhQRjZVM0I3NE1DZmRnYUlUOUxZYjdzZmF3RER2dmlkU0NIU1oyTVV1d1gtM2pJRFBPZGQw?oc=5",
+    "src": "https://www.sisaworld.kr/",
+    "n": 7,
+    "pub": "202612190700"
+   },
+   {
+    "title": "SK네트웍스, 물류기업 'FSK L&S' 1280억원에 인수",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqNjU1OWc1NUlqdk1uem9qN0IzSTM4eWllc1QzMFVGemdDZVZCcTZVeEdvaW91OUV1c3NYZFE4QWZpemlLaDlWTkpPeXJ6MTFKMEI0NXdUNUR5WUk4eGE1MGhCT3FHc3EySEE?oc=5",
+    "src": "IT비즈뉴스",
+    "n": 5,
+    "pub": "202612201101"
+   },
+   {
+    "title": "SK스퀘어, SK네트웍스에 물류기업 FSK L&S 지분 매각",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FLU5iVmRZVUNqenRpeWJWT1BDbUFZN3RUOHhsYnBIQVg3eVVRT2tBV0JPV1BiZFpzQlFIRFVYWFVHaHF5R2JubnpOQzFPOFNfcVVyal9NQjNaeEdiaWJCV0VIeXl6NlZucjBnZkpGQXY?oc=5",
+    "src": "연합뉴스",
+    "n": 2,
+    "pub": "202612181647"
+   }
+  ]
+ },
+ "others": [
+  {
+   "score": 93.1,
+   "buyers": [
+    "BKF Engineers"
+   ],
+   "target": "Otak, Inc.",
+   "amount": 50968939632,
+   "cat": "타법인 주식 취득·처분",
+   "kind": "stake_out",
+   "date": "20261218",
+   "market": "Y",
+   "corp": "한미글로벌",
+   "stock": "053690",
+   "rcept": "20261218000364",
+   "summary": "한미글로벌이 보유 중이던 Otak, Inc. 지분을 510억원에 매각합니다 (처분 후 지분율 0%).",
+   "rcepts": [
+    "20261218000364"
+   ],
+   "structured": true,
+   "news": [
+    {
+     "title": "한미글로벌, 미국 계열사 Otak 지분 전량 BKF Engineers에 매각...양도금액 약 510억 원",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vSWV1S1FtZFZuZ3FiVjJXcmJsN092dmlLNkRQanVjQnlETW1jY3B1NUZHb2wtMnZMTWtaT1RFMWdFbnI5b2JnNmt6c2t3ZUJaR0pnMkxTWGVobjh1UDI4eW1mVGpBdHNOS0FOeGJoM2ZuME0?oc=5",
+     "src": "Investing.com 한국어",
+     "n": 2,
+     "pub": "202612181738"
+    },
+    {
+     "title": "한미글로벌, 미국 자회사 Otak 지분 전량 509억7000만원에 매각…SMR 투자 재원 확보",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tblJOcV8yZ1Q5T2lVM3ByVzgtQUZ1bFRmQkExVWg1OHNmSDA2RkJJOVlzMnI3ZmJBTEt0cmFIU0xzTFpkdXlUejhvS09GT1ZDTDVTZVF0NTNockxTYVEzQmxsRm5hdmtsM0E4?oc=5",
+     "src": "퍼블릭뉴스통신",
+     "n": 2,
+     "pub": "202612170949"
+    }
+   ]
+  },
+  {
+   "score": 63.9,
+   "buyers": [
+    "효성"
+   ],
+   "target": "NoteMachine Limited",
+   "amount": 243900572698,
+   "cat": "타법인 주식 취득·처분",
+   "kind": "stake_in",
+   "date": "20261218",
+   "market": "Y",
+   "corp": "효성",
+   "stock": "004800",
+   "rcept": "20261218800879",
+   "summary": "효성이 NoteMachine Limited 지분을 2,439억원에 인수합니다.",
+   "rcepts": [
+    "20261218800879"
+   ],
+   "structured": true,
+   "news": []
+  }
+ ],
+ "sector": {
+  "id": "semi",
+  "name": "전자부품·반도체",
+  "n": 117,
+  "years": [
+   27,
+   24,
+   25,
+   16,
+   25
+  ],
+  "label": "유지",
+  "median": 150,
+  "news30": 221
+ },
+ "news_top": [
+  {
+   "title": "SK이노베이션, 비톨에 SK인천석유화학 지분 50% 매각 추진…공동경영 나선다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZ241S2RaTk16eS1xLVV4cXlOd3JIbDBoZExMWUcxZTNuYUg5RXdJMEstbF9zeDNlMDViTFRRNjc1T0xZSGpURndna2xCM3VfTjU3NU45WFZWMUQ1RXc0d1VrRFFucThySFM40gFvQVVfeXFMUFdIaVk0SDR6a0dxc2RTQ0EyTFc3cnNDemlWZWtLWnJRdEtLMU14ZVRWU2R5TGhFUldjTXJWdWlBcUtXNjNnVGlzb2VxVVRrTFBoQmI1bVYxajEtQXZmemZ4Zl9ob2g4Y2pLRm9vVk5Z?oc=5",
+   "src": "CNB뉴스",
+   "n": 51
+  },
+  {
+   "title": "SK이노, 비톨에 인천석화 지분 50% 매각…“공동경영”",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OZkliQ1ZQRHJQRFZndDJITUdlalk0Ry1xLVZPSTBNWnhKVE1FcFgzc0RfNEZzaXFnTkkxc2VzOVluV1kxMENiM2NpbEppOVBGa0NtNU1xbEJ4S0NKMThLYUhKTjk?oc=5",
+   "src": "FETV",
+   "n": 34
+  },
+  {
+   "title": "현대백화점그룹, 지배구조 개편 마무리…현대지에프홀딩스, 현대홈쇼핑지주 흡수합병",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IS0daN3FoU29CSUZCSUdTVm1WRFNyX0xjeUtFWERnQkZhM0JUbFZWdU04a3gzR1hmLUFMN1ZERVRGRzBSeHM1cnVZQUYybk1mQjlkeXp2SnNLakROdWY5c0VQTk9KR3B0MHdv0gFvQVVfeXFMT09yeXcybUNocEpxRVpJU2p5VXMyZlNKWnRsMWc1REdCcXBDcU5nQXNNN1NwalhDQUktYWFTWXhSNlFha2c0RnBVNmFEa294Z05YWk5KaGZFN3FJTjE1cTZWeWZwcXN3YzFwX3o2Tmg0?oc=5",
+   "src": "Chosunbiz",
+   "n": 28
+  }
+ ],
+ "text": {
+  "headline": "SK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수",
+  "short": "SK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.",
+  "explain": "한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.",
+  "context": "전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.",
+  "disp": "공시일 12/18",
+  "amount_text": "1,280억원",
+  "linkedin": "[오늘의 M&A] SK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수\n\n· 공시일 12/18 · 타법인 주식 취득·처분\n· 금액: 1,280억원\n\nSK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.\n한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.\n\n전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.\n\n공시에 적힌 사실만 정리했어요. 인수 목적·지분율 등 자세한 내용은 공시 원문을 확인하세요.\n\n#M&A #인수합병 #기업인수 #오늘의딜 #전자부품반도체 #에프에스케이엘앤에스",
+  "linkedin_comment": "더 많은 오늘의 딜과 업종별 동향은 여기서 볼 수 있어요 👉 https://seattleee333.github.io/mna/deals.html",
+  "instagram": "📌 오늘의 M&A · 12월 21일\nSK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수\n\nSK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.\n\n📊 전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.\n\n공시 사실만 정리했어요. 자세한 내용은 공시 원문에서 확인하세요.\n더 많은 딜은 프로필 링크에서 🔗\n\n#M&A #인수합병 #기업인수 #오늘의딜 #전자부품반도체 #에프에스케이엘앤에스",
+  "note": "공개된 공시를 정리한 참고 정보이며 투자 권유가 아닙니다. 보도 내용은 확정되지 않았을 수 있어요.",
+  "related": "- SK스퀘어, FSK L&S 지분 768억에 SK네트웍스에 넘긴다…AI·반도체 ‘선택과 집중’ (https://www.sisaworld.kr/)\n- SK네트웍스, 물류기업 'FSK L&S' 1280억원에 인수 (IT비즈뉴스)"
+ },
+ "score_note": "공시 규모·보도량·거래 유형·시장으로 계산한 주목도 점수",
+ "blog": "blog/20261221.html"
+}
