@@ -1,125 +1,154 @@
 {
- "date": "20261221",
+ "date": "20261222",
  "base_dates": [
-  "20261221",
-  "20261218"
+  "20261222",
+  "20261221"
  ],
  "pick": {
-  "score": 101.1,
+  "score": 105.5,
   "buyers": [
-   "SK네트웍스"
+   "더블유게임즈"
   ],
-  "target": "에프에스케이엘앤에스",
-  "amount": 128034750000,
+  "target": "더블다운인터액티브 (DoubleDown Interactive Co., Ltd.)",
+  "amount": 356108188150,
   "cat": "타법인 주식 취득·처분",
   "kind": "stake_in",
-  "date": "20261218",
+  "date": "20261221",
   "market": "Y",
-  "corp": "SK네트웍스",
-  "stock": "001740",
-  "rcept": "20261218800566",
-  "summary": "SK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수합니다.",
+  "corp": "더블유게임즈",
+  "stock": "192080",
+  "rcept": "20261221000238",
+  "summary": "더블유게임즈가 더블다운인터액티브 지분을 3,561억원에 인수합니다 (인수 후 지분율 100.00%).",
   "rcepts": [
-   "20261218800566"
+   "20261221000238"
   ],
   "structured": true,
   "news": [
    {
-    "title": "SK스퀘어, FSK L&S 지분 768억에 SK네트웍스에 넘긴다…AI·반도체 ‘선택과 집중’",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04cFlUb242N2VUS2dBT3pkNmJ1Zk5jQ0ptLXZUUTR4VU14emhGb2JDTHpaUVZVcldXX0J4bHN4S3hWZk05UG0yV2RxVjdIYVNCQ0J2aXJ6N05KUTNoVkppd3dxZU83eUVVR1M40gFvQVVfeXFMUGdXbFFBUlNiSXQ1Y1FQeG55NHRwdm9EeU1tOUNWR1dyLV9hbmREaDRTcjBIQlZyc1A2eDhQRjZVM0I3NE1DZmRnYUlUOUxZYjdzZmF3RER2dmlkU0NIU1oyTVV1d1gtM2pJRFBPZGQw?oc=5",
-    "src": "https://www.sisaworld.kr/",
-    "n": 7,
-    "pub": "202612190700"
+    "title": "“매출 성장률 3%대 추락 예고…더블유게임즈, DDI 상폐 후 ‘대형 M&A’에 명운 걸었다”",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FMVZJR3lPaFFheUlvellIWTdWS0xoV0J5dzBHOEZuNEtZNDhlU1VhWDZGWnNCWVpQZS0xdjMxeWQwYkxEWnVIeEtUaTZXMmRqalRmSlZRTkRkeXlZOVhrRlF0TkVnc25RcFp0dkh0NA?oc=5",
+    "src": "뉴스퀘스트",
+    "n": 1,
+    "pub": "202612221132"
    },
    {
-    "title": "SK네트웍스, 물류기업 'FSK L&S' 1280억원에 인수",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqNjU1OWc1NUlqdk1uem9qN0IzSTM4eWllc1QzMFVGemdDZVZCcTZVeEdvaW91OUV1c3NYZFE4QWZpemlLaDlWTkpPeXJ6MTFKMEI0NXdUNUR5WUk4eGE1MGhCT3FHc3EySEE?oc=5",
-    "src": "IT비즈뉴스",
-    "n": 5,
-    "pub": "202612201101"
+    "title": "더블유게임즈, DDI 공개매수 완료...본격적인 투자 확장",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tWmxWbnd0dmVVM0RSQ1BQZlJoajBpcWJwY1lXQV9XMDZOUWRFbWNsY282S2JrT25qZ3cwLWFPVnRmVVUxWHYxUmJhVGZraU1FZXlQRDhWQ1E2U1N0TU9MdGt1dFNrRDlSY3ZzOEJR?oc=5",
+    "src": "알파경제",
+    "n": 1,
+    "pub": "202612221047"
    },
    {
-    "title": "SK스퀘어, SK네트웍스에 물류기업 FSK L&S 지분 매각",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FLU5iVmRZVUNqenRpeWJWT1BDbUFZN3RUOHhsYnBIQVg3eVVRT2tBV0JPV1BiZFpzQlFIRFVYWFVHaHF5R2JubnpOQzFPOFNfcVVyal9NQjNaeEdiaWJCV0VIeXl6NlZucjBnZkpGQXY?oc=5",
-    "src": "연합뉴스",
-    "n": 2,
-    "pub": "202612181647"
+    "title": "키움증권 \"더블유게임즈, 자회사 보유 현금으로 대규모 인수합병 여건 마련\"",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VczNjNkxiMDhlLUxmcjZubmxKVTRaNlNSUUx6bmw3Qk90ZVFtTW5yanNlR1JwT01EdVRMVEkycl8xa05zeGZqaUlSVVVPb1FqbVV1ZFhYSXVraGNfXzh2cXpoSW1FWEk2Q3hPQ2hqRU9EOU0?oc=5",
+    "src": "비즈니스포스트",
+    "n": 1,
+    "pub": "202612220948"
    }
   ]
  },
  "others": [
   {
-   "score": 93.1,
+   "score": 68,
    "buyers": [
-    "BKF Engineers"
+    "메타바이오메드"
    ],
-   "target": "Otak, Inc.",
-   "amount": 50968939632,
-   "cat": "타법인 주식 취득·처분",
-   "kind": "stake_out",
-   "date": "20261218",
-   "market": "Y",
-   "corp": "한미글로벌",
-   "stock": "053690",
-   "rcept": "20261218000364",
-   "summary": "한미글로벌이 보유 중이던 Otak, Inc. 지분을 510억원에 매각합니다 (처분 후 지분율 0%).",
+   "target": "",
+   "amount": null,
+   "cat": "공개매수",
+   "kind": null,
+   "date": "20261222",
+   "market": "K",
+   "corp": "메타바이오메드",
+   "stock": "059210",
+   "rcept": "20261222000004",
+   "summary": "메타바이오메드가 공개매수를 진행합니다.",
    "rcepts": [
-    "20261218000364"
+    "20261222000004"
    ],
-   "structured": true,
+   "structured": false,
    "news": [
     {
-     "title": "한미글로벌, 미국 계열사 Otak 지분 전량 BKF Engineers에 매각...양도금액 약 510억 원",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vSWV1S1FtZFZuZ3FiVjJXcmJsN092dmlLNkRQanVjQnlETW1jY3B1NUZHb2wtMnZMTWtaT1RFMWdFbnI5b2JnNmt6c2t3ZUJaR0pnMkxTWGVobjh1UDI4eW1mVGpBdHNOS0FOeGJoM2ZuME0?oc=5",
-     "src": "Investing.com 한국어",
-     "n": 2,
-     "pub": "202612181738"
+     "title": "메타바이오메드, 지투지바이오 적대적 M&A에 맞불…주당 5500원 공개매수",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Y1dMT0NrUVpWYTk1RHZtRXNOel9QMmVFa1ZyMWlrWTNZWmZDNFI4OWFuMlF1bmc3ck5fQy0tZzgzeWp5NUx6aGdyRy1yNlYyMlJIT1FwWTUyQ0VCempibWFoWGh4S1hVVDU4?oc=5",
+     "src": "Chosunbiz",
+     "n": 11,
+     "pub": "202612220955"
     },
     {
-     "title": "한미글로벌, 미국 자회사 Otak 지분 전량 509억7000만원에 매각…SMR 투자 재원 확보",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tblJOcV8yZ1Q5T2lVM3ByVzgtQUZ1bFRmQkExVWg1OHNmSDA2RkJJOVlzMnI3ZmJBTEt0cmFIU0xzTFpkdXlUejhvS09GT1ZDTDVTZVF0NTNockxTYVEzQmxsRm5hdmtsM0E4?oc=5",
-     "src": "퍼블릭뉴스통신",
+     "title": "‘바이오 첫 적대적 M&A’ 메타바이오메드, 공개매수 맞불 [시그널]",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tLVNtZ0JtdnFZU1lhOEZEUno0SEQ2cm9aWVNwSi1rSzhwTnRlSVhwXzJwbWtnZ29HekNPZmRGd285TW9jeUJXak5McUhpbEs1UlHSAVNBVV95cUxONzU3YzZIXzdtWmVBZnRBZVd3X0pTYUpkX1ZHSU4zM2JtOVB4X2pna01UR2F5aWs3NWVQMXo0SHFyY0g1dlNiLTk0Z3MtcldaMFFtWQ?oc=5",
+     "src": "비건뉴스",
      "n": 2,
-     "pub": "202612170949"
+     "pub": "202612211719"
+    },
+    {
+     "title": "메타바이오메드 공개매수 오늘 마감…주주협의회 “지투지, 6900원까지 올려라”",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0bTZoaUtQUjdTckkxMlhOdzhya3NCWnRDaUh2MVNwWFpmeWxJLU91NXdxM21DME1zRDR5bUxvLWtqT0VMRHFLaTV3bzJOU01sSEwteXo4WjZYQQ?oc=5",
+     "src": "한국경제",
+     "n": 1,
+     "pub": "202612220905"
     }
    ]
   },
   {
-   "score": 63.9,
+   "score": 68,
    "buyers": [
-    "효성"
+    "메타바이오메드"
    ],
-   "target": "NoteMachine Limited",
-   "amount": 243900572698,
-   "cat": "타법인 주식 취득·처분",
-   "kind": "stake_in",
-   "date": "20261218",
-   "market": "Y",
-   "corp": "효성",
-   "stock": "004800",
-   "rcept": "20261218800879",
-   "summary": "효성이 NoteMachine Limited 지분을 2,439억원에 인수합니다.",
+   "target": "",
+   "amount": null,
+   "cat": "공개매수",
+   "kind": null,
+   "date": "20261222",
+   "market": "K",
+   "corp": "메타바이오메드",
+   "stock": "059210",
+   "rcept": "20261222000003",
+   "summary": "메타바이오메드가 공개매수를 신고했습니다.",
    "rcepts": [
-    "20261218800879"
+    "20261222000003"
    ],
-   "structured": true,
-   "news": []
+   "structured": false,
+   "news": [
+    {
+     "title": "메타바이오메드, 지투지바이오 적대적 M&A에 맞불…주당 5500원 공개매수",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Y1dMT0NrUVpWYTk1RHZtRXNOel9QMmVFa1ZyMWlrWTNZWmZDNFI4OWFuMlF1bmc3ck5fQy0tZzgzeWp5NUx6aGdyRy1yNlYyMlJIT1FwWTUyQ0VCempibWFoWGh4S1hVVDU4?oc=5",
+     "src": "Chosunbiz",
+     "n": 11,
+     "pub": "202612220955"
+    },
+    {
+     "title": "‘바이오 첫 적대적 M&A’ 메타바이오메드, 공개매수 맞불 [시그널]",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tLVNtZ0JtdnFZU1lhOEZEUno0SEQ2cm9aWVNwSi1rSzhwTnRlSVhwXzJwbWtnZ29HekNPZmRGd285TW9jeUJXak5McUhpbEs1UlHSAVNBVV95cUxONzU3YzZIXzdtWmVBZnRBZVd3X0pTYUpkX1ZHSU4zM2JtOVB4X2pna01UR2F5aWs3NWVQMXo0SHFyY0g1dlNiLTk0Z3MtcldaMFFtWQ?oc=5",
+     "src": "비건뉴스",
+     "n": 2,
+     "pub": "202612211719"
+    },
+    {
+     "title": "메타바이오메드 공개매수 오늘 마감…주주협의회 “지투지, 6900원까지 올려라”",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0bTZoaUtQUjdTckkxMlhOdzhya3NCWnRDaUh2MVNwWFpmeWxJLU91NXdxM21DME1zRDR5bUxvLWtqT0VMRHFLaTV3bzJOU01sSEwteXo4WjZYQQ?oc=5",
+     "src": "한국경제",
+     "n": 1,
+     "pub": "202612220905"
+    }
+   ]
   }
  ],
  "sector": {
-  "id": "semi",
-  "name": "전자부품·반도체",
-  "n": 117,
+  "id": "it",
+  "name": "IT·소프트웨어·게임",
+  "n": 176,
   "years": [
-   27,
-   24,
-   25,
-   16,
-   25
+   47,
+   30,
+   28,
+   30,
+   41
   ],
   "label": "유지",
-  "median": 150,
-  "news30": 221
+  "median": 115,
+  "news30": 318
  },
  "news_top": [
   {
@@ -135,25 +164,25 @@
    "n": 34
   },
   {
-   "title": "현대백화점그룹, 지배구조 개편 마무리…현대지에프홀딩스, 현대홈쇼핑지주 흡수합병",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IS0daN3FoU29CSUZCSUdTVm1WRFNyX0xjeUtFWERnQkZhM0JUbFZWdU04a3gzR1hmLUFMN1ZERVRGRzBSeHM1cnVZQUYybk1mQjlkeXp2SnNLakROdWY5c0VQTk9KR3B0MHdv0gFvQVVfeXFMT09yeXcybUNocEpxRVpJU2p5VXMyZlNKWnRsMWc1REdCcXBDcU5nQXNNN1NwalhDQUktYWFTWXhSNlFha2c0RnBVNmFEa294Z05YWk5KaGZFN3FJTjE1cTZWeWZwcXN3YzFwX3o2Tmg0?oc=5",
+   "title": "현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…내년 2월 완료",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nd2N2V3BEOXlhamVfMHd0eE9QSjRhRERNQ3VIdTBtWG1pZEp5QmkxUFgweV90clVrb0VOa1RaTHh4S252Nk55Yy0zc2VKN3BGb3NtTFVmRTVKbEdFdHhKekVtaVNFRFFGbVRxM0xNbEdBN0FwS0dIbw?oc=5",
    "src": "Chosunbiz",
-   "n": 28
+   "n": 29
   }
  ],
  "text": {
-  "headline": "SK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수",
-  "short": "SK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.",
+  "headline": "더블유게임즈, 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분 3,561억원 인수",
+  "short": "더블유게임즈가 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분을 3,561억원에 인수한다고 공시했어요.",
   "explain": "한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.",
-  "context": "전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.",
-  "disp": "공시일 12/18",
-  "amount_text": "1,280억원",
-  "linkedin": "[오늘의 M&A] SK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수\n\n· 공시일 12/18 · 타법인 주식 취득·처분\n· 금액: 1,280억원\n\nSK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.\n한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.\n\n전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.\n\n공시에 적힌 사실만 정리했어요. 인수 목적·지분율 등 자세한 내용은 공시 원문을 확인하세요.\n\n#M&A #인수합병 #기업인수 #오늘의딜 #전자부품반도체 #에프에스케이엘앤에스",
+  "context": "IT·소프트웨어·게임 업종은 최근 5년간 상장사 인수 공시가 176건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 115억원이에요.",
+  "disp": "공시일 12/21",
+  "amount_text": "3,561억원",
+  "linkedin": "[오늘의 M&A] 더블유게임즈, 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분 3,561억원 인수\n\n· 공시일 12/21 · 타법인 주식 취득·처분\n· 금액: 3,561억원\n\n더블유게임즈가 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분을 3,561억원에 인수한다고 공시했어요.\n한 회사가 다른 회사의 지분(주식)을 사들이는 거래예요. 경영권을 확보하려는 경우도, 사업 협력이나 투자가 목적인 경우도 있어서 지분율과 인수 목적은 공시 원문에서 확인해야 해요.\n\nIT·소프트웨어·게임 업종은 최근 5년간 상장사 인수 공시가 176건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 115억원이에요.\n\n공시에 적힌 사실만 정리했어요. 인수 목적·지분율 등 자세한 내용은 공시 원문을 확인하세요.\n\n#M&A #인수합병 #기업인수 #오늘의딜 #IT소프트웨어게임 #더블다운인터액티브",
   "linkedin_comment": "더 많은 오늘의 딜과 업종별 동향은 여기서 볼 수 있어요 👉 https://seattleee333.github.io/mna/deals.html",
-  "instagram": "📌 오늘의 M&A · 12월 21일\nSK네트웍스, 에프에스케이엘앤에스 지분 1,280억원 인수\n\nSK네트웍스가 에프에스케이엘앤에스 지분을 1,280억원에 인수한다고 공시했어요.\n\n📊 전자부품·반도체 업종은 최근 5년간 상장사 인수 공시가 117건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 150억원이에요.\n\n공시 사실만 정리했어요. 자세한 내용은 공시 원문에서 확인하세요.\n더 많은 딜은 프로필 링크에서 🔗\n\n#M&A #인수합병 #기업인수 #오늘의딜 #전자부품반도체 #에프에스케이엘앤에스",
+  "instagram": "📌 오늘의 M&A · 12월 22일\n더블유게임즈, 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분 3,561억원 인수\n\n더블유게임즈가 더블다운인터액티브 (DoubleDown Interactive Co., Ltd.) 지분을 3,561억원에 인수한다고 공시했어요.\n\n📊 IT·소프트웨어·게임 업종은 최근 5년간 상장사 인수 공시가 176건이었고, 최근 흐름은 이전과 비슷해요. 거래 금액 중앙값은 115억원이에요.\n\n공시 사실만 정리했어요. 자세한 내용은 공시 원문에서 확인하세요.\n더 많은 딜은 프로필 링크에서 🔗\n\n#M&A #인수합병 #기업인수 #오늘의딜 #IT소프트웨어게임 #더블다운인터액티브",
   "note": "공개된 공시를 정리한 참고 정보이며 투자 권유가 아닙니다. 보도 내용은 확정되지 않았을 수 있어요.",
-  "related": "- SK스퀘어, FSK L&S 지분 768억에 SK네트웍스에 넘긴다…AI·반도체 ‘선택과 집중’ (https://www.sisaworld.kr/)\n- SK네트웍스, 물류기업 'FSK L&S' 1280억원에 인수 (IT비즈뉴스)"
+  "related": "- “매출 성장률 3%대 추락 예고…더블유게임즈, DDI 상폐 후 ‘대형 M&A’에 명운 걸었다” (뉴스퀘스트)\n- 더블유게임즈, DDI 공개매수 완료...본격적인 투자 확장 (알파경제)"
  },
  "score_note": "공시 규모·보도량·거래 유형·시장으로 계산한 주목도 점수",
- "blog": "blog/20261221.html"
+ "blog": "blog/20261222.html"
 }
