@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>F6RFXYE7GPJM0MGW</RequestId><HostId>Na2lcnu1lJnaMGkJsWwtsxDfJPSqg+6sgAub8iyG+9GCPfeH5y
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0G344V0AWM50SSK6</RequestId><HostId>iqI+HS9++EIiOi8C/hdVeHHbVvsAlAWERRAWnpn+9g7nVEMbyN
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>63ZCHZ1V48GJ7FA9</RequestId><HostId>PSqc6mXqv+8jWEuIjd+JNJ6LvlV7tXOHWdLmokjsbvOOtnj67E
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAM8Y96BW2YD3FHZ</RequestId><HostId>8L8sElyaL8wCEAigY3kuS9/pstcIUS7OQoaRDBJKnwX8BoF/LL
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>1HWWK93DDX43290S</RequestId><HostId>Zy898R4jqXIgBC5WImIQgUv4uqQDpLNvTROJe5H7PDcs0XTLgm
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAM6CMKRXBZ7ABSD</RequestId><HostId>NLCWxN4cqa3H3efOIncBZ+eUsJHaNyiG3uwWFPaLjMLe3oGhRJ
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>1HWTY7AN17EJWDS3</RequestId><HostId>/gv7ZKZwjThBN6An6I4XCICHNamWF0RUSkzyS8sS1Y4b7ZLSbY
-  2026-12-22 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>EW07BJA3JBY1YMZ2</RequestId><HostId>3On8h1zpSiUujRWaykzXY7VLuianid7hFyNR2hxhjZ+PJcReH0
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 22, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              BLAQclouds Global Technology, Inc.                            2170891     20261222    edgar/data/2170891/0001683168-26-009733.txt                                                
+  2026-12-22 8-K 218건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAMEB5YKKNFEKA7B</RequestId><HostId>XK9F4uQDdXe/AYyt7hE10tCXQ9Rqpv5AA5gAHW6Uq4RKJAUOFY
   2026-12-23 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2579건 (이번 신규 0건, LLM 0건)
+새로 확인할 8-K 218건
+저장: 딜 2589건 (이번 신규 10건, LLM 0건)
