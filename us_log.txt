@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0G344V0AWM50SSK6</RequestId><HostId>iqI+HS9++EIiOi8C/hdVeHHbVvsAlAWERRAWnpn+9g7nVEMbyN
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>52N8DQFAF9QN5Q05</RequestId><HostId>dkCbvtUu93ZcnKLbdqeIwzCdzZ1QG73YB+bbtYkO5oEnfTBHT3
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAM8Y96BW2YD3FHZ</RequestId><HostId>8L8sElyaL8wCEAigY3kuS9/pstcIUS7OQoaRDBJKnwX8BoF/LL
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GHE099DQGTMCA022</RequestId><HostId>ic2La6S/iQ8Fm89xls/VqeBMJY6+Ykz7BSG+/HvQBrirl0Ssnu
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAM6CMKRXBZ7ABSD</RequestId><HostId>NLCWxN4cqa3H3efOIncBZ+eUsJHaNyiG3uwWFPaLjMLe3oGhRJ
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXG7A46XHVZW5HW</RequestId><HostId>DnvV593u8a8GC6+PyuugaedYYzCAvhAvr5mQTXD+QRDK+6VMK1
   2026-11-26 8-K 0건
-  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 22, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A              BLAQclouds Global Technology, Inc.                            2170891     20261222    edgar/data/2170891/0001683168-26-009733.txt                                                
-  2026-12-22 8-K 218건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KAMEB5YKKNFEKA7B</RequestId><HostId>XK9F4uQDdXe/AYyt7hE10tCXQ9Rqpv5AA5gAHW6Uq4RKJAUOFY
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXPQCMBMWQ8T3CG</RequestId><HostId>x2U8QjZBHolrmyvTA5iYIRzYJpFfNYJYweWqHY6KFwI3knFdi7
   2026-12-23 8-K 0건
-새로 확인할 8-K 218건
-저장: 딜 2589건 (이번 신규 10건, LLM 0건)
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXZYMBFTTEF9GFG</RequestId><HostId>Tb17ccnqZkHDRHLogG8Xdunz+zhBQZFMc9oDk2YmAJr1VocK/P
+  2026-12-24 8-K 0건
+새로 확인할 8-K 0건
+저장: 딜 2589건 (이번 신규 0건, LLM 0건)
