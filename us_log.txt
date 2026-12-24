@@ -1,12 +1,12 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>52N8DQFAF9QN5Q05</RequestId><HostId>dkCbvtUu93ZcnKLbdqeIwzCdzZ1QG73YB+bbtYkO5oEnfTBHT3
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4FY5EHXNW9Q9E4TW</RequestId><HostId>2WUQCSXg6Jyfpw1/KGlyqXdY1CTBITiiROeJaCSgS1HEsOVPoQ
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>GHE099DQGTMCA022</RequestId><HostId>ic2La6S/iQ8Fm89xls/VqeBMJY6+Ykz7BSG+/HvQBrirl0Ssnu
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4FY9BZQR6NTF4CQE</RequestId><HostId>k1zkv9AtrvVtotwP591l7urTmQwN9eV7G37OO54FgTXOH/uHiC
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXG7A46XHVZW5HW</RequestId><HostId>DnvV593u8a8GC6+PyuugaedYYzCAvhAvr5mQTXD+QRDK+6VMK1
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4FYC34AY47GQMQEJ</RequestId><HostId>iJZXqgahSTO93I4vIEgl0FUMul7+yh+v9juqsungzFIZtR/lt6
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXPQCMBMWQ8T3CG</RequestId><HostId>x2U8QjZBHolrmyvTA5iYIRzYJpFfNYJYweWqHY6KFwI3knFdi7
-  2026-12-23 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AYXZYMBFTTEF9GFG</RequestId><HostId>Tb17ccnqZkHDRHLogG8Xdunz+zhBQZFMc9oDk2YmAJr1VocK/P
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 23, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-SA             Agentiq Sports 1 Series LLC                                   2105654     20261223    edgar/data/2105654/0001096906-26-002068.txt                                                
+  2026-12-23 8-K 219건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>T69RXZGETE9NDNZ5</RequestId><HostId>PJreNa0ajEoMWutcCnULW93pRGMT82LxA2tm53Slo/bJm1g4or
   2026-12-24 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2589건 (이번 신규 0건, LLM 0건)
+새로 확인할 8-K 219건
+저장: 딜 2607건 (이번 신규 18건, LLM 0건)
