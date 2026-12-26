@@ -1,5 +1,27 @@
 [
  {
+  "title": "M&A 준비 기업, 온라인 공개 정보 정비가 먼저 - 유스연합",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMWhWdGlpOGNtbHB1RzVJa2RMa1ZtY0NlUUJfRkVmTzBKWm55M1huQnZsVmlES1BjUVZKZ3U2a0JkTnNjcHJKZmVRSXhLZVppbEI0?oc=5",
+  "sources": [
+   "유스연합"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261226",
+  "last_seen": "20261226",
+  "pub": "202612261110"
+ },
+ {
+  "title": "日 도쿄전력, 비트코인 채굴 자회사 지분 전량 매각 - 이코노미블록",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMYVEyZXU1UHZhanFPakE5dkVERTNtYXdRakF0QkxKLUJGX1haWE5uZVVqb2hqUFFUSlZGXzc5djgyOTRERVJrMXJodkVxYmdJ?oc=5",
+  "sources": [
+   "이코노미블록"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261226",
+  "last_seen": "20261226",
+  "pub": "202612261105"
+ },
+ {
   "title": "골드만삭스, 티맵모빌리티 지분 81.5% 약 6000억원에 인수 - 디일렉",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfT29pS2Zzc05wRFY5RUxUUHVvdTgxQU43V2VJUWhSVnRCb0x0TDBUUzNwaE0xY2VheVNmc3VOcllFejI1MzNGQk4wai12WUtzRFpNOElUcWlpZlRxOEdnOVJFTmNWUQ?oc=5",
   "sources": [
@@ -66,6 +88,17 @@
   "first_seen": "20261226",
   "last_seen": "20261226",
   "pub": "202612260740"
+ },
+ {
+  "title": "\"화장품 다음은 피부과\"…돈 냄새 맡은 사모펀드들 몰려간다 - 마켓인",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0taGNiVTZXSzItNnAzXzNjOHU5UVdIb1NuNF9nc1dVZXBFR0NGNzZaM2QxMktfV1dMLW1VNWxuR20xaXMxRVdfaks0U1N3dVN6eWdUUHJJcTZIN3lPbm1ubTRVNkpVc0RyZ3JYMU14ZzF5dw?oc=5",
+  "sources": [
+   "마켓인"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261226",
+  "last_seen": "20261226",
+  "pub": "202612260730"
  },
  {
   "title": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A - 파이낸셜포스트",
@@ -401,10 +434,11 @@
   "title": "팔로알토네트웍스, AI 모의해킹 테라시큐리티 인수 - 와우테일",
   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84cmg1eDEteG5EZ0hWNW1fdGJrSTAwbVdjRXR5aWRlU1VybjFUay1sNGhWNXFoQUZVa3BaLXlCRVVrdWJQWTVYUDY5WlRXT1k?oc=5",
   "sources": [
+   "VOCO News",
    "와우테일",
    "위런치"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "first_seen": "20261224",
   "last_seen": "20261226",
   "pub": "202612250508"
@@ -461,10 +495,11 @@
    "www.ebn.co.kr",
    "매일경제 마켓",
    "서울파이낸스",
+   "연합뉴스",
    "워크투데이",
    "이투데이"
   ],
-  "outlet_count": 5,
+  "outlet_count": 6,
   "first_seen": "20261225",
   "last_seen": "20261226",
   "pub": "202612242121"
