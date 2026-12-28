@@ -5,6 +5,7 @@
   "sources": [
    "Daum",
    "IT조선",
+   "https://www.mocar.kr/",
    "www.mocar.kr",
    "나눔경제뉴스",
    "뉴스웨이",
@@ -22,7 +23,7 @@
    "직썰",
    "천지일보"
   ],
-  "outlet_count": 18,
+  "outlet_count": 19,
   "first_seen": "20261224",
   "last_seen": "20261228",
   "pub": "202612281100"
@@ -206,7 +207,7 @@
   "outlet_count": 1,
   "first_seen": "20261228",
   "last_seen": "20261228",
-  "pub": "202612280700"
+  "pub": "202612280703"
  },
  {
   "title": "[단독] ① 모덱서스 인수, 주주패싱·공시내용 차이 논란…의도적? 실수? [기업분석] 삼성전자 - 조세일보",
@@ -577,6 +578,17 @@
   "pub": "202612271510"
  },
  {
+  "title": "AI가 깨운 빅딜…M&A 40% 급증[시그널] - 서울경제",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EQTBGRmpVR1R3M2F3Ri1VQS1qbmxYX2hSaUthcHN2SWNtZGFvM2R0SzlmNE5JWmhBbTh2ZFdmdHBmZGNuYU81SVVrUU1DbmZicnlFTlFn?oc=5",
+  "sources": [
+   "서울경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261228",
+  "last_seen": "20261228",
+  "pub": "202612271442"
+ },
+ {
   "title": "국내 대형 PEF 회수 주력…외국계는 조단위 경영권 딜 싹쓸이 [시그널] - 서울경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yTW5IRW9qTEdBc0d3aGwtWXVkVUJBWmtWcGgza1BNaktraFdEQnpLenhzNzN5ZVdIY0RYM0puVjdReXpZbWdrczZPMEdZUW1JSFHSAVNBVV95cUxNaXQ0Q2FUSzZVeUF3V0VYVVpZclgxUXc0LTRYRjlXcFpHN3BqcV8xNmpFVFBLdkp1cEJQWXNTc1lyb1pCX1A4dnBIcGVBaDZNbmJjcw?oc=5",
   "sources": [
@@ -642,6 +654,17 @@
   "first_seen": "20261227",
   "last_seen": "20261228",
   "pub": "202612271100"
+ },
+ {
+  "title": "마벨 주가 전망: 루멘텀 전액 주식 인수에 주가 7개월래 최저치 근접, 주요 110달러 지지선 시험대 직면 - TradingKey",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORnM2czhJWEo4ZGx2RDJvdXpiV3R5R3lGblVTQzhHMEdkV2o2ZE1KdXlQN1RrR081aUlVZkgyRXVBNkZEWkJSMDZpeXJzOXVPdHhwRkZOeUUtSTl6WkRHSEhsLTVsN1JrM2JBZm82VFA1OVFsdS1oNjNrZFlKYTU5MGktYVkzOUhrVVJ1Skh3UkJITHBDa0pKLTY3MUc4QmFCWFQ1d3kwQTJHaHJzbXVWR1lETUYzTmVzX2tKc09uWXpISURNNk1FdzZ1MVh4aXpUSC1EN3NZeVhfMF9xcHNaTg?oc=5",
+  "sources": [
+   "TradingKey"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261108",
+  "last_seen": "20261228",
+  "pub": "202612271023"
  },
  {
   "title": "올해 암호화폐 업계 최대 M&A는 '18억弗' 마스터카드·BVNK - 블루밍비트",
@@ -61300,17 +61323,6 @@
   "first_seen": "20261109",
   "last_seen": "20261110",
   "pub": "202611090120"
- },
- {
-  "title": "마벨 주가 전망: 루멘텀 전액 주식 인수에 주가 7개월래 최저치 근접, 주요 110달러 지지선 시험대 직면 - TradingKey",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORnM2czhJWEo4ZGx2RDJvdXpiV3R5R3lGblVTQzhHMEdkV2o2ZE1KdXlQN1RrR081aUlVZkgyRXVBNkZEWkJSMDZpeXJzOXVPdHhwRkZOeUUtSTl6WkRHSEhsLTVsN1JrM2JBZm82VFA1OVFsdS1oNjNrZFlKYTU5MGktYVkzOUhrVVJ1Skh3UkJITHBDa0pKLTY3MUc4QmFCWFQ1d3kwQTJHaHJzbXVWR1lETUYzTmVzX2tKc09uWXpISURNNk1FdzZ1MVh4aXpUSC1EN3NZeVhfMF9xcHNaTg?oc=5",
-  "sources": [
-   "TradingKey"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261108",
-  "last_seen": "20261109",
-  "pub": "202611090053"
  },
  {
   "title": "내셔널 시큐리티스는 SJ그룹 지분 매각을 지속하여 보유 지분을 1% 미만으로 낮췄습니다. - Vietnam.vn",
