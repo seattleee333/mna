@@ -1,5 +1,473 @@
 [
  {
+  "title": "[기획] 위메이드 매각부터 한한령 해제 기대감까지…2026년 게임업계 10대 뉴스(上) - 데일리게임",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVXRheUwtX3BtQ1dUb0dMWWpMNUpLN1Y1clMtRmRsWUNiZFRvSGd0eVNXLTBHYi15NFJxRnBScVFkRFUwbEJjVEFpNzVmbUo2anJxT2Y5MjJtQ1RrTkJtdFNjTDV2MmQ1bmJzbmhRSE9udWc1LXJTSi0tTQ?oc=5",
+  "sources": [
+   "데일리게임"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291140"
+ },
+ {
+  "title": "[이슈&논란] 한화 김동선의 8695억 아워홈 인수, 달라지지 않은 안전…9개 공장서 노동·안전 위반 92건 - 뉴스스페이스",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FZjFpYTlTNU9KRWUwOFZlVE9XSnVNN1ZnTUtqN3pPejl3VzgwNGsyQ3Zwd0VWNmg5WVVTMTBDbTVHazEzcWVvUm0zT1hWcjZGTEUxWVhZbFNOY0VBS0VkaA?oc=5",
+  "sources": [
+   "뉴스스페이스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291137"
+ },
+ {
+  "title": "'10조 몸값' 노리는 구다이글로벌…공격적 M&A 성과 입증할까 - 더팩트",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpYlpBWkZJNFEwLXlpNVZvVTNpS2ZuNV9KamRqcy1STklOTFBlOXpzWmg2dkhHWFh6emtZVktTZnhhcl80dkZfbkNlTkNxckNWSnVBdjRXbVB2UdIBVEFVX3lxTE0zVnFxMjluem5Mel9sN2FQWENsNXIwelFCMmpPYWhRX0MzVVVZSHhrOGNiT2s4bXN5dm5UZGF1Z1kwel9rdjhzajJzMzEwT042SEt2Qg?oc=5",
+  "sources": [
+   "더팩트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291131"
+ },
+ {
+  "title": "넥슨 M&A 실탄 6224억엔…3240억엔은 이미 배당 몫 - 자본시장뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqaGJUa0NPQjlXZFVXd05yNTdfb1JFWFFrZTFSMEhDVnp1OVhGQ3VpeTRyN1gybGJmZmt5Q0dzQlNBcXNBSUE0MGtnNUFtMlkzazlPWktQRlZ0eGV5YzFGTmUwQmk1cmpq?oc=5",
+  "sources": [
+   "자본시장뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291130"
+ },
+ {
+  "title": "같은 2조 원, 엇갈린 보험 M&A 성적표… ‘분할 수혈’ 푸본현대와 ‘정면 승부’ KB라이프 - 보험저널",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YOGhXTzNTV1VWQ0xPcWgwQTRJUnlpdWRqclNhYVlDYWhiaDlwWW1xLS1FMnBFa0FGRW1XTVd5akJWRnZTN2ZYeGNGUjNvUkVoR3FrcTRpWFE0a1hwZGZ3MEJmNDh3ekNYMHg5c200TQ?oc=5",
+  "sources": [
+   "보험저널"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291106"
+ },
+ {
+  "title": "김동선의 6000억 M&A 구상…자회사 수혈이 먼저 - 자본시장뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZZ2s2LXB4WFUzTmZ3RnUtSVpZNmh4R1BLRDZPQWtfU1V3VlBkVjRUNnRPTENTMU9WS2FCczUtM0ZyUkZKSlI4X3p2Q01ndVlWdS1LTTRwejk0c1Q4UUFVSTZKU3VyZ2Jm?oc=5",
+  "sources": [
+   "자본시장뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291105"
+ },
+ {
+  "title": "지투지바이오, 메타바이오메드 인수 불발 - 데일리메디",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15YXRpMGpheEQ3b0lHbHNqQUhnYTU0Uy1QNVFCOXR3ZlZkTm16VkgwVERPbUF2Q1NhTTVVS2tKelNiOExLazJWS0hNZjZvbEdGMnlnY0xVallqcm1GeWpnRU90bUoyTEtU?oc=5",
+  "sources": [
+   "CWN",
+   "Chosunbiz",
+   "더바이오",
+   "데일리메디",
+   "매일경제",
+   "매일경제 마켓",
+   "바이오타임즈",
+   "비건뉴스",
+   "서울경제",
+   "서울경제TV",
+   "아시아경제",
+   "아이뉴스24",
+   "이데일리",
+   "재경일보",
+   "전자신문",
+   "한국경제"
+  ],
+  "outlet_count": 16,
+  "first_seen": "20261203",
+  "last_seen": "20261229",
+  "pub": "202612291101"
+ },
+ {
+  "title": "'한미 경영권 분쟁' 신동국 회장, 2000억 규모 EB 발행 추진 - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RZU9PbnhwdmswbFRfSlN5ZmxvX040WXYtQTAwZGJoa1ZEb2pKOWFMT3hVYk9yOTRkUzdxak1NSGlZd0RCRVdYZzdTblcwOVlDVVJxaDdZN1dhUQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291050"
+ },
+ {
+  "title": "[M&A 캘린더][12월 28~1월 3]\"반도체 호황 제발 이대로\"…IMM 에어퍼스트 더 쟁인다 : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1dUSFQxZERKOU92Z3ZuM010VkdSNXdGZEwwVnZtRkpjV2JxU1Q2Y2h1NWppMnh2dTBFWEVTVTFBUTlScHFMbVZKWUZkMmxMTHV1OG1KbUtiV2h4eVFzbnpXR2FRZmYxY25OczBRR1hpbXJoZlhrcUFlY2dXc3UxdlNHQW9Ga2tkZUVwTzBaUQ?oc=5",
+  "sources": [
+   "Blog Naver",
+   "Naver Blog",
+   "딜사이트"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261214",
+  "last_seen": "20261229",
+  "pub": "202612291042"
+ },
+ {
+  "title": "[단독] VIG, 싱가포르에 투자기업 지주사 설립...통매각 포석 - 넘버스",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MTlhkcHZ5dVBQVENRMmI3b2pIQUdwUFRyR1dhNWtaOFZZa2Q0ank5RG1TZHB3S1FNTzFEM2paeml2NUdHeTk2U3cwMS05YWtmUG0zdDBYNjdTMzFlQnBoNXNELURRbVBQc2dF?oc=5",
+  "sources": [
+   "넘버스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612291017"
+ },
+ {
+  "title": "[특징주] 고려아연, 장 초반 5% 하락…경영권 분쟁 소강 가능성 - 매일경제 마켓",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR3RER0trN1lvczZ1bXFmekJoZUNWZUpBNXFkYV8zaC0tS3RLZEVrR1NCcWx5cW5KOUdfNGxGZURSbzdYUG04RWhmUE9oQ0MwUXc?oc=5",
+  "sources": [
+   "매일경제 마켓"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290949"
+ },
+ {
+  "title": "조국혁신당·진보당 경남도당, 경남은행 합병 철회 촉구 - 노컷뉴스",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tSWhDQkROcG11Q3d2aWp6WXBHZDRTN1NkMjdkYTVDb0dmNjlaM0pfRHE5dHlUZG95LTdCZmd0UmMyNzNjQl9tLWpkUHh1RGV5b0lLbA?oc=5",
+  "sources": [
+   "경남신문",
+   "노컷뉴스",
+   "뉴시스",
+   "매일경제 마켓",
+   "연합뉴스"
+  ],
+  "outlet_count": 5,
+  "first_seen": "20261210",
+  "last_seen": "20261229",
+  "pub": "202612290921"
+ },
+ {
+  "title": "[에스알바이오텍] M&A 투자조합이 최대주주로…경영권 변화의 출발점 - 프리스탁뉴스",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJU0pxWTlJQU9td0dzOGl5bmhDcU15bnk5bUNST3lIY0F2MXNSU0hPTnR1U29pN09lbGgwUm5wT1d3c1dDbmtnSVpfOXNzUzUwMElIUktia2xXM0htbHJId19YSG41TlBLLXNMQ09WMA?oc=5",
+  "sources": [
+   "프리스탁뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290903"
+ },
+ {
+  "title": "메타바이오 인수 불발된 지투지바이오, 원료 내재화 ‘플랜B’는 - 이데일리",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUF3cFRpZ1VULWZQa0tSZ3ZUMG05enprdVZNNDl4Yk9vTmdsdW4xcFhFN05sUGU3bHNiM1JpeXFhRGhQekw4SDZ6WGEzUFIyY0ZIaHZaMmVkYWNtNEtMV296b2Q1VXJJVkpISjlBRDZrMFIyN3poMnhEZW9ZbzRhWQ?oc=5",
+  "sources": [
+   "이데일리"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290836"
+ },
+ {
+  "title": "IBK證 \"나이스정보통신, 정책 수혜·인수 효과 주목…목표가 1만원\" - 아주경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyY1FmeFNXU2tYYlVMblB0T1BLVWswT19lTkZUbFVJU2JVYUFVbXViRllxbzNsbGtQc3ZxZi1BY0xVemo5NnBsd3dfbWxfcDVLZVNuOWhvaU5EUQ?oc=5",
+  "sources": [
+   "아주경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290835"
+ },
+ {
+  "title": "[티맵 M&A] 2.4조 '꼭지'에 들어간 국민은행…몸값 3배 돼야 본전 - 넘버스",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0TUVHT1VrWXk3U0ZhcjlSTEdZckFzb0pIcTZtUEJjNXVFLXRpMkdSQ3dKeUdEcGRnRFQwSFZxRzM2LU5pV09nYUtjRHZ6dW1LcXZ0ZnpRWFZaMmI4U04tX29Ob0U5REV5dFFF?oc=5",
+  "sources": [
+   "넘버스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290832"
+ },
+ {
+  "title": "美 유나이티드헬스, 서저리파트너스 인수전 가세…최대 주당 30달러 제시 - 메디컬투데이",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41MHVmQ3FBclFFcG4wancyZjB1dEtEZVR0ZjdqODR3RW45N2tLQTVRLXd6Nk1lNElXcDFrU3ozOG5zazR2S3ItekdJQWxkSHR1eDhnaFpQeklDS3dwSlg2dEVOVGFEclh5N0NBWQ?oc=5",
+  "sources": [
+   "메디컬투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290829"
+ },
+ {
+  "title": "[美공시]서저리 파트너스, 유나이티드헬스그룹 인수 제안 검토 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYVmk3SXd1RTdLZmdFdWFjV2g4M1pxQ0pjNzRodXhUeG1mNDRERFlUankyT3FjeTZiYV9vSzJVR09GWExHSHY5VFY1al84VGhHOUE?oc=5",
+  "sources": [
+   "데이터투자",
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261228",
+  "last_seen": "20261229",
+  "pub": "202612290827"
+ },
+ {
+  "title": "[모닝 리포트] 루닛, 대주주 매각 악재에도 2027년 기대 - 뉴스핌",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRanJIckIyT3l3Rk9WTkdydVVkRG1sQUhBb3VzTU4wZnRTaXROZHBNZXR2SFlYaEZzek1BODZaNnBWbmRlS2lweUpuTktMUURzYWttMmVQeHhzX1BJ?oc=5",
+  "sources": [
+   "뉴스핌"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290827"
+ },
+ {
+  "title": "11번가, 11페이 분리 추진에 복잡해진 재매각 셈법 - 파이낸셜포스트",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pYXZ1QWZjUXo0Q0E5bnVHd2tPaG55cnJuc3ZwdThwamtvd1IyTF9fUzQ0MjZuYUhsLWZmeFh0ZTZRTkdIdFhlUmRGM3RZNzBCNkdiQXdDVV9yc1gzQllIOHplSGNTazZuRWRwR2RieVZyUC1Q?oc=5",
+  "sources": [
+   "파이낸셜포스트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290814"
+ },
+ {
+  "title": "NH투자증권 \"루닛, 경영진 지분 매각에 주가 급락…전략적 투자자 확보 필요\" - 팝콘뉴스",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4VWN3WGYtak9EVlJONnhKcFBQLVU4NTVuZ2tjbFhWbGNuZW96bGx2WVFFV2c2M0xYRGpuYjZjb09KdUlCbnM3S0ptYUFrOGQ2RGwwcUpNeFdXQm5CVXVwT05GbUxpeWhVbWhpOXl3RQ?oc=5",
+  "sources": [
+   "팝콘뉴스"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290813"
+ },
+ {
+  "title": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’ - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56allranZKZVB3azV4aHhVWVBHLWZscHVBeGNoR1dpZnB0RVo2WjhfZmZuejhVM1ZuUUpEdTJ0UGJzRVFiZFc5OGloRjRtblB0WlE?oc=5",
+  "sources": [
+   "매일경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290752"
+ },
+ {
+  "title": "나이스정보통신, 소비 위축에도 정책적 반등 모멘텀 '부상'…\"신규 합병 효과까지 주목\" - 프라임경제",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrR3RJTERYR1BoZlVTMXE0bzBQUUl2VVBuZmdYMHViUDRid083a295RjNHcG1DYWtBT0VHVkNmUmFZdDhiQVk2bjJleUtSeVk5bDNsZmlnUDU1UF8xZnJMMXJ2aUdONXl5ckZTVXB5RXoyQQ?oc=5",
+  "sources": [
+   "프라임경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290742"
+ },
+ {
+  "title": "우드사이드 에너지 그룹, 브라우즈 지분 10.67% XRG에 매각..최대 4억 달러 : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ0ZKWUZSRk9xX3RRQWtqdnVkZ2d4Tmx3MGo2R3Y5T013RDJwbUtYYUJteHR3dFZ4TEsyQ0dDdDVfSzRiX3BPeXZ4S3lCZVBHVmZ1ZU9kTDN2c2p5VDB2Sm84Nk1OUElRX1VMcw?oc=5",
+  "sources": [
+   "MAI 에이전트",
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261228",
+  "last_seen": "20261229",
+  "pub": "202612290736"
+ },
+ {
+  "title": "씨앤씨인터 주가 급락에 LP들 '한숨' …인수금융 신용보강 우려도 - 아시아경제",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UNGJkZ0VKN0lWZWJ5QWF6eVZDa0dBd1U4U3RwaHQzZUo5dW9qSmlJeWlKVFF1Q0IwS3ZFeHg4eVh2dzRQYzVWNW1QM21qa2ZqSmlfNGlndHBvSW5tQnVkdA?oc=5",
+  "sources": [
+   "아시아경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290729"
+ },
+ {
+  "title": "30억원 건물 물려받은 세 자녀…내 지분 3분의 1은 정말 10억원일까? - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNnVJVURTODBSdjZIZ0pWVXlPZFBJb1JISTMzMHRPOU9LLVZGRGRBa01hMHFKR1pHbUs5UFRScms0V0lHdFRUYUY5N1gtRE1ldWt2S2ZUOVpqQQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290729"
+ },
+ {
+  "title": "마이크로소프트, 네오클라우드 코어위브 인수 가능할까? - 디지털투데이",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XNi1COFNNRTJrc3l0NWY5Z0hHSHhhOHRGZWM1UXg1ZThmejNXcTVLN2hJYzBSR011NnoyT3kyMnN4UHJxaU1LVW9wVnZpQ05lQ3BETTc3SnI0ZmhVQzM0MHVoeFl1SDZqamREZUFEOFVTWG8?oc=5",
+  "sources": [
+   "디지털투데이"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290722"
+ },
+ {
+  "title": "엑스피온 에너지, 배터리 사업 매각..현금 197만달러 수령·성과급 최대 400만달러 - 매일경제",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OaDUzbkFJV0xjb1RsY3dodGpVcFA2T2Z4VENJT2x6bDg1MXltSzRabHlvanNPQy1DVHBSazBnZVhpZXQxT1AtMzNGWGp4empEdnc?oc=5",
+  "sources": [
+   "매일경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290719"
+ },
+ {
+  "title": "우노머티리얼즈, TS트릴리온 경영권 인수 마무리 - 머니투데이",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FQUtIaDctb0lFZjZ5ZUdDQThnd2hjMkpKTkFwM2xCd2VUTTladjFfc2k1WEJZQXFQaU1mVTkzTXhQQjQ5YUJ2WjVJY0VfM25GY1pGdWh6cXdLYjVPOGxUcUt2N0Joemp30gFuQVVfeXFMUFpVVWpoMi1PY2FjUUFXdERYOXhPOFpsZlNzT0hlLXltMDNRVVdhTHd6UGtDSThVR2xRTU5rVi1Ra1VZc0tFdW1xTU1JM00tbHFNSmg4OFl2M2lkbHJZdzROVEVFVFI5cS1fSWJZTlE?oc=5",
+  "sources": [
+   "Naver Blog",
+   "뉴스핌",
+   "뉴시스",
+   "더트래커",
+   "데일리바이트",
+   "데일리바이트(DAILY BYTE)",
+   "머니투데이",
+   "아시아경제",
+   "이투데이",
+   "톱데일리",
+   "하이뉴스"
+  ],
+  "outlet_count": 11,
+  "first_seen": "20261214",
+  "last_seen": "20261229",
+  "pub": "202612290707"
+ },
+ {
+  "title": "DT 클라우드 스타 애퀴지션, 합병 기한 2027년 1월 26일까지 1개월 연장 - 데이터투자",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWGI4ZGtiMHRseUU4eFhrNEpwTmxES1pTM3FISnVRX2pobjVBVVRFOVVMS2lMakVUdWdlWDBYV05MNUJWUi1mUFU4amtDUlhacWh5Y2R6RGtNSDBZbnpnV3c2UjVkcnZQZHVQbDd1X0NtZlk?oc=5",
+  "sources": [
+   "데이터투자"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261106",
+  "last_seen": "20261229",
+  "pub": "202612290703"
+ },
+ {
+  "title": "'티맵 경영권 넘긴' SK스퀘어, FI 투자금 회수 문제 '해소' - 네이버 프리미엄콘텐츠",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aLVFmVC1hUllJZDhDX1JhWmJCS3VQR3lpZFJiV001elJHLTRLQV9UX1J1MTRibGcweFl4TmNKLTJlNlM0UTNodUVLRFNtSkpvN3IzaXc4OWlaSUZaUkxiUHhjdTA1ZmxQOTM4WWUwdG5FSGJPYUJKZXpiMDYwZjA?oc=5",
+  "sources": [
+   "네이버 프리미엄콘텐츠"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290700"
+ },
+ {
+  "title": "[미국바이오] Harmony Biosciences Holdings(HRMY): WAKIX 10억 달러 돌파와 11억 달러 M&A, 희귀 중추신경계(CNS) 제국으로 진화하다 - 네이버 프리미엄콘텐츠",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGQ3aDF6bHFvUVYwM0VpUkc0UTJQOWd4RnNMbzJKSlcxMEx3SWlXVTRxbFRGVG9NMGN0T2NTdVFYSkRkNlUteUVkU1pwalZPVnlDWVVGdHh5MXVDdGdNeFFOaHpxbU45aFZlZzdMaXB0ODlBU09FVXlWUUE0dVpzdw?oc=5",
+  "sources": [
+   "네이버 프리미엄콘텐츠"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290700"
+ },
+ {
+  "title": "상장회사 합병, 이제 시가 아닌 '공정가액'이 원칙 [서이헌의 법과 기업] - 한국경제",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wb0N3R2gyb0w5S2lZR2ZlMmtXaW9QeXA4YWllWG5UTE1Bc2NjbDFiblIzMkllbGJYa3VfRWwybVFRblVxME1HWE85aWpMS052emNWQnpCaVNGUQ?oc=5",
+  "sources": [
+   "한국경제"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290700"
+ },
+ {
+  "title": "인플렉션, 리드버그 테크놀로지 인수 관련 주식 대가 상세 공시 - 데이터투자",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xcTIzdHNLWHlIUlUzWEtSM2J2eVRhTGxCNmZUOTNHd1p4UWV1Q1JFRllIdnRBWm5RR3pFTmk0U042RTlZZzJSWFFSZTBndWE0RDdhck9OQ0toV29CREUxQVRyOUNfTm1DMXIxOHdXZGJfNE0?oc=5",
+  "sources": [
+   "데이터투자"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290659"
+ },
+ {
+  "title": "퍼스트 마제스틱 실버, 엔데버 실버 26억달러 인수..프리미엄 32% : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuY1F2MEphZm9MaENhd3A0aDZhbGJNS05qU05EeFV3aTVwTTd1WGdrSDBSbXByVTFrbmhYeUoxOWZBSm9Namx1eFRzR0hjNVVRa0xwdUlmN1BWNl9qbnRfSnZ6aU1YQUVKamJWMA?oc=5",
+  "sources": [
+   "MAI 에이전트",
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261216",
+  "last_seen": "20261229",
+  "pub": "202612290658"
+ },
+ {
+  "title": "마이메딕스 그룹, 사나라 메드테크 인수 완료..주당 35달러 상당 : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tdm1oRG5nNDhuRkh0YkMwSUlMWHRiNFRxempENXpIeEI4TFlPX1JxV1luMks5QU5MUmZMeV9VUEdvTkdoREtWQy05cTVfTkpuU2tOUWVVT2tYb0hEMk9rV2NCcGZ5NGRKc0ZTYQ?oc=5",
+  "sources": [
+   "MAI 에이전트",
+   "매일경제",
+   "매일경제 마켓"
+  ],
+  "outlet_count": 3,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290654"
+ },
+ {
+  "title": "쇼피파이 하락 마감 캐시 우드 대규모 지분 매각 소식 - 재경일보",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12Zm5EdV8tdlBaWDhBSmpSYjFlRXFSZlo1Xy1ZTEhjZFo3WG05cm1ZZFd2eUVNaHFuRXlxa1M0X3pxam4yZ3V5a3J5VQ?oc=5",
+  "sources": [
+   "재경일보"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290640"
+ },
+ {
+  "title": "이글 뉴클리어 에너지, 노블플레인스 100% 인수 계약..와이오밍 진출 : AI해설 - MAI 에이전트",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5NktsdXRyYUhvMHlOMi1NQ25ZMlItQ012VVdjWThvZzdIakdlYkJPY01LdGxKYnhmRDhqOFJySnN4TnpkUWU1XzAzYW9acDVfbms0eTk0QTE3bElDXy1hTFlnWUpmRVB1X3dJdw?oc=5",
+  "sources": [
+   "MAI 에이전트"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290634"
+ },
+ {
+  "title": "실리콘밸리 애퀴지션·아이젠Q, 합병 종결 전 '나스닥 타종' 게시물 조기 유포 공시 - 데이터투자",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBROXhtZkFmOFRBSmEwRllCdTMwVmRxZThmeUNBXzFuWEU5X2lxbGZBemhXUWhhclo3RjNfN1JqSEdZcVJBcTZUYXVSYl9EV2oxNXlWYjBQZ1hTcDE3OElxRjhRRGtsaUEtRi13NHBKQkIzMFE?oc=5",
+  "sources": [
+   "데이터투자"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612290613"
+ },
+ {
   "title": "법원 출석한 김준식 대동 회장 \"ARS 기간 내 M&A 성사가 목표\" - 머니투데이",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zdldzWHB3VkdlLTBHNHdKZmpSV1NYT0lPSWphTlotaXJLZGFUZ21GZlBPR0VjcUI1dkhKTGs3TmJhUE44cjNhUnIzREFQa3N6VmpoazRRSlBTUGZ3MHh6WHg2WDIxc1JMNGfSAW9BVV95cUxNMHhDcldrRXVueGt3RkJYVTRzbVpneHctd1p2cWNpb3F3SEhETFBENldmLUl1SUNDS1d5bHUwSUJwREJZajVjdVFaQ1BYUjBZSHRHdFphVXZDenkyUnZtU0Y1dk1TX2FLandrdHBaWEU?oc=5",
   "sources": [
@@ -33,18 +501,6 @@
   "first_seen": "20261229",
   "last_seen": "20261229",
   "pub": "202612290405"
- },
- {
-  "title": "마이메딕스 그룹, 사나라 메드테크 인수 완료..주당 35달러 상당 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aR09aQjhTYVhUbkNNX0w2bnc1VU9CN2lwRVRtMVBrSFpDdnY5b3lJcFJVRVhjSUIzM1hSOE4yMEc0Y0hxUjBBQV9XVzdhSC12NkE?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261229",
-  "last_seen": "20261229",
-  "pub": "202612290335"
  },
  {
   "title": "마이메디엑스, 사나라 메드텍 인수 완료…3억 달러 대출 계약 체결 - 데이터투자",
@@ -160,17 +616,6 @@
   "pub": "202612282324"
  },
  {
-  "title": "서저리 파트너스 특별위, 유나이티드헬스 인수 제안 \"우수 제안 가능성\" 판단 - 데이터투자",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92cmFYVFE5dHU3OHpudUwyUmVrOTZiaXZkbFVUbnZWeHV2TUU1NTVGVjdkS0dsUTJDQWYzN1NfVXloMHhtN1BHOWdNYmdkUGJsSXZ4RkFkUlZxRV9RalJPaE03aVJnOXdaUnZiMFRta2hITVU?oc=5",
-  "sources": [
-   "데이터투자"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261228",
-  "last_seen": "20261229",
-  "pub": "202612282218"
- },
- {
   "title": "SILVER PEGASUS ACQUISITI, IBC와 6억 달러 합병 계약..2027년 중반 완료 목표 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZHYzS0JCTG9Ja1Y4MkRtTy1qZDdDT05vaHJ0WEgtUkt2NWJMYTNKZmo3QnJYZHI4YWVNMFItM3NSV0ZNdEQ5UkRocEpaYWF5N0E?oc=5",
   "sources": [
@@ -241,9 +686,10 @@
   "title": "티지아나라이프사이언시즈, 창업자 회장 72만주 추가 매수..지분 34.29% - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PMURGbmJtZ2VmNnpYb1hieU5HWWlYSWtnSTJsNUtfejgxTVZkdlhhT0RzbDJ1MWlUM0tuRmpfcHNaME4tZVd1OXkyNGZHamlEY2c?oc=5",
   "sources": [
-   "매일경제"
+   "매일경제",
+   "매일경제 마켓"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261228",
   "last_seen": "20261229",
   "pub": "202612282103"
@@ -258,31 +704,6 @@
   "first_seen": "20261228",
   "last_seen": "20261229",
   "pub": "202612282010"
- },
- {
-  "title": "퍼스트 마제스틱 실버, 엔데버 실버 26억달러 인수..프리미엄 32% - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iMDMySF9PVVR1bktyVXBHRnR1cU9ZbGMyU3ZoWmVncXJxdTdUS1ZfenFqNEZfbzVLMHRGd1pJVEJnQjZkblhlUmY2b2lYNzBFbnc?oc=5",
-  "sources": [
-   "MAI 에이전트",
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261216",
-  "last_seen": "20261229",
-  "pub": "202612282006"
- },
- {
-  "title": "우드사이드 에너지 그룹, 브라우즈 지분 10.67% XRG에 매각..최대 4억 달러 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uVVFoRXNySlBudEdmTVF4eFdiYnhmVHVzb2NDT0NkZDJCQVR6UHJzcDVQbjlqZ1c0dTdVMnQ2a0RRcG1lZ2RPcDE4VEJrbU8xN0E?oc=5",
-  "sources": [
-   "매일경제",
-   "매일경제 마켓"
-  ],
-  "outlet_count": 2,
-  "first_seen": "20261228",
-  "last_seen": "20261229",
-  "pub": "202612282006"
  },
  {
   "title": "그린파이어 리소시스, 스트래스코나 합병 최종심리 내년 1월 13일 개최 - 매일경제",
@@ -414,9 +835,10 @@
   "title": "美中갈등에 양도세 회피 매물까지 … 코스피 반도체株 와르르 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94UWpGd0hRdmJ4V2dUNHgydGN4Umpua1hMdzFIbTZ5NUt4d2JPdnRma3NNOVBCWUdwT09CSzh5TVRfX3EyOEtZYnVQM2NSVW5BY3c?oc=5",
   "sources": [
+   "매일경제",
    "매일경제 마켓"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261228",
   "last_seen": "20261229",
   "pub": "202612281736"
@@ -511,27 +933,6 @@
   "pub": "202612281610"
  },
  {
-  "title": "우노머티리얼즈, TS트릴리온 경영권 인수 마무리 - 하이뉴스",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxN0dXUk13WFIzc25zX1RNcGtlTWtQdVNBdHplMk1IbHRQZmNyR3RhU0tOazF3QmZ3dDAxTURKUllzalA5Sm1QSVB4T25VcEgwVzBuX3RKVGpFRnRjWnRkaUZuSWxTUDI0cW96cUZ6QWh5el9NSjc4?oc=5",
-  "sources": [
-   "Naver Blog",
-   "뉴스핌",
-   "뉴시스",
-   "더트래커",
-   "데일리바이트",
-   "데일리바이트(DAILY BYTE)",
-   "머니투데이",
-   "아시아경제",
-   "이투데이",
-   "톱데일리",
-   "하이뉴스"
-  ],
-  "outlet_count": 11,
-  "first_seen": "20261214",
-  "last_seen": "20261229",
-  "pub": "202612281601"
- },
- {
   "title": "KS인더스트리 경영권 분쟁의 내막…100억 투자 뒤 엇갈린 약속③ - 녹색경제신문",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZR05JMk1qSFJieHFhQWxGZ3lpWmxCeDJoekd2V1NfNnp1V0dYOXoxc05zYVVYNklGOUdSN3FhTEMtM1Fmb3VTcWxnZlZvdTlkakVkZkx6UF9uc1NoOEtDVm83bnFoSXhK?oc=5",
   "sources": [
@@ -552,20 +953,6 @@
   "first_seen": "20261228",
   "last_seen": "20261229",
   "pub": "202612281558"
- },
- {
-  "title": "조국혁신당 경남도당 \"BNK금융지주 경남·부산은행 합병 반대\" - 매일경제 마켓",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LbmRuNlVuSmtoV1pLY0pPS1Z5OEtmdXVKVF90N0h5cVZXdWRUYmk2V04xRHlpSUk3UEVncEducWhuZXVmYmNOZE1fUHZLRXE0aEE?oc=5",
-  "sources": [
-   "경남신문",
-   "뉴시스",
-   "매일경제 마켓",
-   "연합뉴스"
-  ],
-  "outlet_count": 4,
-  "first_seen": "20261210",
-  "last_seen": "20261229",
-  "pub": "202612281557"
  },
  {
   "title": "日 노무라, 가상자산 자회사 레이저디지털 지분 전량 매각키로 - 블루밍비트",
@@ -799,6 +1186,17 @@
   "pub": "202612281324"
  },
  {
+  "title": "\"K뷰티 인수했던 사모펀드, 투자금 회수 부담 커질듯\" - 중기이코노미",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HalJEVTk3dVJBMlhSRFNjbUZwOVBSNmIzY05YTGRtNExPSGY4dEpISVYwSmVoRTNkYlZxVmM4dEhzcmZMVGFkR1Y4TlpMSGpyaUVvak9xcVh3UVVDV0xXejR6X0RHc2V5THc?oc=5",
+  "sources": [
+   "중기이코노미"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612281315"
+ },
+ {
   "title": "[빛을 담는 기업들] 뷰웍스, M&A·모듈화로 전방산업 다변화 - 블로터",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxSjg4VF9RdWx1aUZlY284R05vZlpULXVTNVVmMUtHWWFkMGxRRTM4ZWVuYXEyUXFnWDJwZjhhRnhic0xOVVZvc1JyOTR2R3pmSXNLZlhJVEVVUWw2Y3cxRlhpNnR5Wm1h0gFsQVVfeXFMT25rNkg5V3l1M1VtWkFKTzFCLUp3TG44S0hVRG9qdWRhOTAxQnJBVFVWc2lGdmQweE0teURMLXZCVHo2aTc0V2JXbEE1NlRrZHNmU0NnNW12RnkwOVo2SjdPb0stX0YyR0ZaVnVR?oc=5",
   "sources": [
@@ -808,6 +1206,17 @@
   "first_seen": "20261228",
   "last_seen": "20261229",
   "pub": "202612281310"
+ },
+ {
+  "title": "SCIC는 Seaprodex 지분을 매각했습니다. \"최고의\" 입지 조건을 갖춘 토지를 보유하고 있음에도 불구하고 투자자들은 여전히 ​​관심을 보이지 않았습니다. - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2VTamNaV3RiMlZES1NzLXg3aXlWVFFYNlduUWNqTVRhYXY3TWc4OWtLTER5Umt3ZHhBRTZSaHRHNUlvaHpjYllFU1Vzajl0R3NrQ29YdlpUREg4eERseUF6Sl9sWWppZXE5WHVnNUxabkptSEhmSTNnTzV1Um16TjZkR2s5R1FrakNkV000X25tOWdXN2dVYkNkcGhKaF81VFByODFOQUhZbm01d2JnQzJn?oc=5",
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20261229",
+  "last_seen": "20261229",
+  "pub": "202612281302"
  },
  {
   "title": "투 하버스 인베스터즈, CCM과 합병..주당 보상금 11.30달러로 상향 - 매일경제 마켓",
@@ -1041,6 +1450,18 @@
   "pub": "202612280929"
  },
  {
+  "title": "주식 한 주 안 사고 극동유화 최대주주 오른 장선우…지분 희석 방어도 계열사 의존 : 네이버 블로그 - Naver Blog",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2d6LTIzaWxOOG5fMDVCVVBrd1hlTl80U3BZMTcwTWdmYmpSOEVxYWdCX19wd1k0TWF5bS11WFpWVUJqNXZkaTdiZV9HX0tZdWVQRVluSVR0TGR3aXlseEptX29BNGNRc3FOODkxcFBNTm10TUNUSjhYb29kVU50TDdsUXk5alg3bWhqdVMxTQ?oc=5",
+  "sources": [
+   "Naver Blog",
+   "딜사이트"
+  ],
+  "outlet_count": 2,
+  "first_seen": "20261228",
+  "last_seen": "20261229",
+  "pub": "202612280911"
+ },
+ {
   "title": "[2026 행동주의 분석] 롯데는 2600억 덜 받고…일반주주도 경영권 프리미엄 : 네이버 블로그 - Naver Blog",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXk5ekZheHBvZC02ZGo5WDczbldFc3d0WDBEak05cERvTVZHUDdnMXBJTk5BcUpnd01SREtFenhQNjFSVWdxSHI5OTYzQnpsczJGVEdYR01qRVlRWGRlN0FPdHBzRVhrbGdVeFd0SjVRLUJvY0ZiaTBQZkZVblZZajIzN0xEQW5GblhYTDhzQQ?oc=5",
   "sources": [
@@ -1087,15 +1508,16 @@
   "pub": "202612280829"
  },
  {
-  "title": "통매각 접은 카카오엔터, 스토리 떼고 새판 짠다 - 비즈워치",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnU1lackNFZ3htNTNFLXltbTFqOTc5T1BxWnFHSHY0ZjVleEY1SGMxYnJ2VzV3b1NqU2NLMjZ1RDVIOVl2N2o2bElCRG8zMFkxQk1UWEJFX1hFVld1dUhJZ2dZYkktb2tXMlE?oc=5",
+  "title": "통매각 접은 카카오엔터, 스토리 떼고 새판 짠다 - 네이트뷰",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jcjhsZHBXTTktU3B3QnQ2NmR4NkhVZHZwSVhlWE9jZU1IVmJGNFc3UVRrMEMzWkVSRzVXYk0xXzgtWEZhNDQ0Sy05eFZuQ3hi0gFWQVVfeXFMUFRzMVFCZ3ZVX3haV0I2MkoxUTlLUzQzbmlzZmZsT25LSXNmWFdCMkp5ZGlyNU1Ka053MDViNURnYlIyWjNzeDFmMUVrS3hsWlZsMFN4YUE?oc=5",
   "sources": [
+   "네이트뷰",
    "비즈워치"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "first_seen": "20261228",
   "last_seen": "20261229",
-  "pub": "202612280740"
+  "pub": "202612280800"
  },
  {
   "title": "해 넘기는 경영권 분쟁···기술수출 23조의 그늘 | 뉴스웨이 - 뷰타임즈",
@@ -1143,14 +1565,14 @@
   "pub": "202612280700"
  },
  {
-  "title": "주식 한 주 안 사고 극동유화 최대주주 오른 장선우…지분 희석 방어도 계열사 의존 - 딜사이트",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZ1FXcExZVXVKcDN5NGQ2QTlSd0FmWVUxLTlwRy1saWF6SU1sNlJEZHFuXzYtcE9hak9QV1FUQU9MQkxQMUVGWFo5cXZhOUU?oc=5",
+  "title": "대주주보다 소액주주에 43% 더…KKR의 日 카레집 인수법, 한국서도 통할까 - 인베스트조선",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vTGdkb3V0Y0szRHNnbDBlNlRvQmFfLWNmOGdLdl91bVFBN0o5WVFHcl9DeWZvY1lfMVdJZ2hBVzViVkdCTW51bUdCVnNLUzVhVUZxbk1YblE0cTFWaXhmbDgwWnN4bWdYR2VaaUJXd0szZw?oc=5",
   "sources": [
-   "딜사이트"
+   "인베스트조선"
   ],
   "outlet_count": 1,
-  "first_seen": "20261228",
-  "last_seen": "20261228",
+  "first_seen": "20261229",
+  "last_seen": "20261229",
   "pub": "202612280700"
  },
  {
@@ -3730,17 +4152,6 @@
   "pub": "202612240638"
  },
  {
-  "title": "뉴 아메리카 애퀴지션 I, 합병 기한 2028년 6월로 연장…3억 달러 주식 상환 - 데이터투자",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDb0d0VktEV1ptalJIY0RBVEhfaHNILWpPTW5lLVdlY1JxOVctX25QM2pPYVB6dVVNR09LYVlxWUY1SzRCdDRSMWhDU3V3TURNQ1NXbHZZQmZyNy15UFgyaTYwVTBRYi1SOVdVYjVwZXhBQTA?oc=5",
-  "sources": [
-   "데이터투자"
-  ],
-  "outlet_count": 1,
-  "first_seen": "20261106",
-  "last_seen": "20261225",
-  "pub": "202612240638"
- },
- {
   "title": "비욘드 에어, 뉴로노스 매각 완료..유니보 지분 19.9% 확보 - 매일경제 마켓",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQzdnZFhUdWxUVmhpZUlRclFCNnJkandGdjR4Q3ZCWFgzUTY1S0JDRXV3blFMYXFFbjFPV2JiRDcyVUxoUmtwb3UtSVdnbW9zQ1E?oc=5",
   "sources": [
@@ -4928,31 +5339,6 @@
   "first_seen": "20261223",
   "last_seen": "20261225",
   "pub": "202612231028"
- },
- {
-  "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수 - 매일경제",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5U0xpT2daSVBRUmJ0elJMa0FLV2JUWE1iQWNCWGZZMllhdDhYb2NIak5EdUUyRldsTjF5V21hRl9rcGVJQTlOZDNVVHpkUQ?oc=5",
-  "sources": [
-   "CWN",
-   "Chosunbiz",
-   "더바이오",
-   "매일경제",
-   "매일경제 마켓",
-   "바이오타임즈",
-   "비건뉴스",
-   "서울경제",
-   "서울경제TV",
-   "아시아경제",
-   "아이뉴스24",
-   "이데일리",
-   "재경일보",
-   "전자신문",
-   "한국경제"
-  ],
-  "outlet_count": 15,
-  "first_seen": "20261203",
-  "last_seen": "20261225",
-  "pub": "202612231026"
  },
  {
   "title": "웰투시, '4배 몸값' 엔코스 매각 주관사 제프리스 - 뉴스톱",
@@ -12954,19 +13340,6 @@
   "first_seen": "20261217",
   "last_seen": "20261219",
   "pub": "202612171425"
- },
- {
-  "title": "[M&A 캘린더][12월 14~18일] 현대모비스, 14일 램프사업 분할 매수청구권 마감 : 네이버 블로그 - Naver Blog",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG9CMHo1X1VCTHo5NGUwMXJMXzIxSUp5bnJYQVQzVzhPb1BkdDYyUmZmNXRoYWZLNDlZZjlncktxV25mcm02M0t5SmVtdExwSzZkTTRFX01WOW1GOXFkR29KZVI3aFRKQ2tvRW1FRHdpYy1BT3hQMEpmdmFGandLcnVGVDd4T3NySFBscUtyMA?oc=5",
-  "sources": [
-   "Blog Naver",
-   "Naver Blog",
-   "딜사이트"
-  ],
-  "outlet_count": 3,
-  "first_seen": "20261214",
-  "last_seen": "20261218",
-  "pub": "202612171424"
  },
  {
   "title": "[유럽 특징주] 로레알·에실로룩소티카, 아르마니 지분 12% 인수 - 뉴스핌",
