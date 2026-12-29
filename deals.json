@@ -1,5 +1,25 @@
 [
  {
+  "rcept_no": "20261229000208",
+  "date": "20261229",
+  "corp_code": "00306454",
+  "corp_name": "한국정보인증",
+  "stock_code": "053300",
+  "market": "K",
+  "report_nm": "[첨부정정]주요사항보고서(회사합병결정)",
+  "category": "합병",
+  "kind": "merger",
+  "direction": null,
+  "buyer": "한국정보인증",
+  "seller": "(주)아이앤텍",
+  "target": "(주)아이앤텍",
+  "amount": null,
+  "note": "합병비율 1 : 0",
+  "summary": "한국정보인증이 아이앤텍을 흡수합병합니다.",
+  "sum_v": 3,
+  "detail_done": true
+ },
+ {
   "rcept_no": "20261228900761",
   "date": "20261228",
   "corp_code": "00601988",
