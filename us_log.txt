@@ -1,18 +1,17 @@
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>BC5XC51W86Y66ZM3</RequestId><HostId>huDuL1pVDZyvIv9l88S4JhzmvRCRqgyE5HHNQ8peuxCvMCBRSD
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4CX7JWBT2ANAYR50</RequestId><HostId>jeuAhPND7BDEpWG7QuEjvyiFEJi7ZrwyK8Temrwnp0YvYg2mSs
   2026-10-12 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>02QGAER9XT2DJVZR</RequestId><HostId>/AGBrAIrlvSLCZ833qP14+5JZHFOQwF/w4MA3u+vLvgNGsmXVb
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4HNFF6R5N71TBRN7</RequestId><HostId>NjW0h5kUnZIZMTC11Iv0M3q60q2ZoYkJRTXBa3YHYBnSU9gDyf
   2026-11-11 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>02QT60Q43411H5HM</RequestId><HostId>baMpaFdrVtThtVpwYh61xfVksqXBfHrpRIp243uD9sFMcQA4GR
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4HN73JX0PEVR3W7N</RequestId><HostId>jQ2/G6tDs4v+cM0pQyPyP55sEdAU2yW2SMJ8Rpzr6+UthX5SPm
   2026-11-26 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>K6QBY6E80P10BAR6</RequestId><HostId>uOgWTJ12wntCrWjHRFhOfy/8CjrEJxRe74NuZk6LPEPiPaoIhr
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>4HN7KR5M68G18377</RequestId><HostId>sM5p3NokDyipIl97/ghL8aQLXZ2SYLFLZPP2QSeM9m9FgBIwvr
   2026-12-24 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>K6Q7ZK94RW75Y87S</RequestId><HostId>CZ41IeKUMmDu9bYUQ9G8QiIKqodeGAO5sM/887tNTH2MdyZvf6
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>E123CK0TKAJCWVAH</RequestId><HostId>esSZ9GTMS3MYNITwEn3DQdZZxoLfWkrUHTJybGVB84Yk4l2jTJ
   2026-12-25 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>K6Q67RKQ5B28TWSE</RequestId><HostId>EJgYmzymugzQeCUdZ9HRkCi2xPn8cIUrTvkH/J7Q7Gjr5JFuIy
-  2026-12-29 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>K6QAFMSAGAJ34H4F</RequestId><HostId>kVbDnCyWwTMei2WQO4WrVcwI6XCExu3Buim/lHWU+rLniktXNd
-  2026-12-30 8-K 0건
-  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>12E4XBFQQD6JF652</RequestId><HostId>i9gVLw61JZR08wRm229PY/RAEp3nHeBBQFMST/UuDy9xajpH+z
+  인덱스 샘플: Description:           Daily Index of EDGAR Dissemination Feed by Form Type // Last Data Received:    Dec 29, 2026 // Comments:              webmaster@sec.gov // Anonymous FTP:         ftp://ftp.sec.gov/edgar/ //   //   //   //   // Form Type   Company Name                                                  CIK //       Date Filed  File Name // --------------------------------------------------------------------------------------------------------------------------------------------- // 1-A POS          Immersed Inc.                                                 1817417     20261229    edgar/data/1817417/0001104659-26-141391.txt                                                
+  2026-12-29 8-K 143건
+  2026-12-30 8-K 139건
+  인덱스 응답 403: <?xml version="1.0" encoding="UTF-8"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>TFBNH9V6BYG2AMW4</RequestId><HostId>7Bn4WrnsbTg/lIQwCw9ae50mwMUuTvuBccBV9eycBJsjE59ccY
   2026-12-31 8-K 0건
-새로 확인할 8-K 0건
-저장: 딜 2621건 (이번 신규 0건, LLM 0건)
+새로 확인할 8-K 282건
+저장: 딜 2640건 (이번 신규 19건, LLM 0건)
