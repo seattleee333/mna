@@ -1,5 +1,5 @@
 {
- "updated": "20261102",
+ "updated": "20270102",
  "note": "최근 사업연도 재무제표와 현재 시가총액(네이버 증권)으로 계산한 참고용 배수입니다. 25%/중앙값/75% 분위수를 보수/기본/낙관에 대응시킵니다.",
  "sectors": [
   {
@@ -20,21 +20,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 7.6,
-     "base": 10.6,
-     "up": 11.9,
+     "down": 7.8,
+     "base": 12.5,
+     "up": 13.0,
      "n": 6
     },
     "evEbit": {
-     "down": 9.0,
-     "base": 14.8,
-     "up": 17.8,
+     "down": 9.1,
+     "base": 16.4,
+     "up": 19.2,
      "n": 8
     },
     "per": {
-     "down": 11.9,
-     "base": 20.9,
-     "up": 25.9,
+     "down": 12.2,
+     "base": 23.4,
+     "up": 30.5,
      "n": 7
     }
    },
@@ -46,15 +46,15 @@
      "dart_name": "아모레퍼시픽",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 74988,
+     "da_src": "cache",
+     "mcap_eok": 78673,
      "mcap_src": "naver_mobile",
-     "ev_eok": 72305,
+     "ev_eok": 75990,
      "op_eok": 3358.3,
-     "evEbit": 21.5,
+     "evEbit": 22.6,
      "ebitda_eok": 6039.0,
-     "evEbitda": 12.0,
-     "per": 29.2
+     "evEbitda": 12.6,
+     "per": 30.6
     },
     {
      "name": "LG생활건강",
@@ -63,13 +63,13 @@
      "dart_name": "LG생활건강",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 38337,
+     "mcap_eok": 35642,
      "mcap_src": "naver_mobile",
-     "ev_eok": 28233,
+     "ev_eok": 25538,
      "op_eok": 1706.9,
-     "evEbit": 16.5,
+     "evEbit": 15.0,
      "ebitda_eok": 4106.8,
-     "evEbitda": 6.9,
+     "evEbitda": 6.2,
      "reason": "지배주주순이익 없음/적자"
     },
     {
@@ -79,14 +79,14 @@
      "dart_name": "코스맥스",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 27693,
+     "mcap_eok": 37340,
      "mcap_src": "naver_mobile",
-     "ev_eok": 25884,
+     "ev_eok": 35531,
      "op_eok": 1957.9,
-     "evEbit": 13.2,
+     "evEbit": 18.1,
      "ebitda_eok": 2699.4,
-     "evEbitda": 9.6,
-     "per": 22.5
+     "evEbitda": 13.2,
+     "per": 30.3
     },
     {
      "name": "한국콜마",
@@ -96,14 +96,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 26084,
+     "mcap_eok": 29318,
      "mcap_src": "naver_mobile",
-     "ev_eok": 39359,
+     "ev_eok": 42593,
      "op_eok": 2395.9,
-     "evEbit": 16.4,
+     "evEbit": 17.8,
      "ebitda_eok": 3437.2,
-     "evEbitda": 11.5,
-     "per": 20.9
+     "evEbitda": 12.4,
+     "per": 23.4
     },
     {
      "name": "에이피알",
@@ -112,14 +112,14 @@
      "dart_name": "에이피알",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 95654,
+     "mcap_eok": 113438,
      "mcap_src": "naver_mobile",
-     "ev_eok": 95118,
+     "ev_eok": 112902,
      "op_eok": 3655.2,
-     "evEbit": 26.0,
+     "evEbit": 30.9,
      "ebitda_eok": 3958.0,
-     "evEbitda": 24.0,
-     "per": 33.2
+     "evEbitda": 28.5,
+     "per": 39.4
     },
     {
      "name": "클리오",
@@ -129,13 +129,13 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 1986,
+     "mcap_eok": 1977,
      "mcap_src": "naver_mobile",
-     "ev_eok": 586,
+     "ev_eok": 577,
      "op_eok": 164.4,
-     "evEbit": 3.6,
+     "evEbit": 3.5,
      "ebitda_eok": 191.8,
-     "evEbitda": 3.1,
+     "evEbitda": 3.0,
      "per": 14.6
     },
     {
@@ -146,12 +146,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL에 상각비 태그 없음",
-     "mcap_eok": 1033,
+     "mcap_eok": 1105,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1485,
+     "ev_eok": 1557,
      "op_eok": 143.6,
-     "evEbit": 10.3,
-     "per": 9.3,
+     "evEbit": 10.8,
+     "per": 9.9,
      "reason": "감가상각비 미식별(XBRL에 상각비 태그 없음)"
     },
     {
@@ -162,12 +162,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL에 상각비 태그 없음",
-     "mcap_eok": 1702,
+     "mcap_eok": 1440,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1328,
+     "ev_eok": 1066,
      "op_eok": 271.3,
-     "evEbit": 4.9,
-     "per": 7.8,
+     "evEbit": 3.9,
+     "per": 6.6,
      "reason": "감가상각비 미식별(XBRL에 상각비 태그 없음)"
     }
    ]
@@ -205,33 +205,28 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 7899,
+     "mcap_eok": 9598,
      "mcap_src": "naver_mobile",
-     "ev_eok": 8555,
+     "ev_eok": 10254,
      "op_eok": 565.1,
-     "evEbit": 15.1,
+     "evEbit": 18.1,
      "ebitda_eok": 1501.9,
-     "evEbitda": 5.7,
-     "per": 22.8
+     "evEbitda": 6.8,
+     "per": 27.7
     },
     {
      "name": "연우",
      "code": "115960",
      "ok": false,
      "dart_name": "연우",
-     "year": 2024,
-     "fs": "CFS",
-     "da_why": "XBRL에 상각비 태그 없음",
-     "reason": "시가총액 조회 실패"
+     "reason": "재무제표 조회 실패"
     },
     {
      "name": "락앤락",
      "code": "115390",
      "ok": false,
      "dart_name": "락앤락",
-     "year": 2024,
-     "fs": "CFS",
-     "reason": "시가총액 조회 실패"
+     "reason": "재무제표 조회 실패"
     },
     {
      "name": "태림포장",
@@ -240,9 +235,9 @@
      "dart_name": "태림포장",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 768,
+     "mcap_eok": 772,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3334,
+     "ev_eok": 3338,
      "op_eok": -49.8,
      "ebitda_eok": 288.2,
      "evEbitda": 11.6,
@@ -292,9 +287,9 @@
      "dart_name": "태림포장",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 768,
+     "mcap_eok": 772,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3334,
+     "ev_eok": 3338,
      "op_eok": -49.8,
      "ebitda_eok": 288.2,
      "evEbitda": 11.6,
@@ -324,14 +319,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 3212,
+     "mcap_eok": 4010,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3456,
+     "ev_eok": 4254,
      "op_eok": 222.4,
-     "evEbit": 15.5,
+     "evEbit": 19.1,
      "ebitda_eok": 489.8,
-     "evEbitda": 7.1,
-     "per": 14.1
+     "evEbitda": 8.7,
+     "per": 17.6
     }
    ]
   },
@@ -354,21 +349,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.3,
-     "base": 4.7,
-     "up": 5.3,
+     "down": 3.4,
+     "base": 4.2,
+     "up": 5.5,
      "n": 7
     },
     "evEbit": {
-     "down": 7.2,
-     "base": 8.0,
-     "up": 11.8,
+     "down": 6.9,
+     "base": 8.1,
+     "up": 11.9,
      "n": 7
     },
     "per": {
-     "down": 14.8,
+     "down": 14.1,
      "base": 19.4,
-     "up": 23.8,
+     "up": 23.9,
      "n": 6
     }
    },
@@ -381,14 +376,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 23966,
+     "mcap_eok": 22323,
      "mcap_src": "naver_mobile",
-     "ev_eok": 14631,
+     "ev_eok": 12988,
      "op_eok": 1839.3,
-     "evEbit": 8.0,
+     "evEbit": 7.1,
      "ebitda_eok": 3113.1,
-     "evEbitda": 4.7,
-     "per": 14.1
+     "evEbitda": 4.2,
+     "per": 13.1
     },
     {
      "name": "오리온",
@@ -397,14 +392,14 @@
      "dart_name": "오리온",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 45142,
+     "mcap_eok": 47197,
      "mcap_src": "naver_mobile",
-     "ev_eok": 43419,
+     "ev_eok": 45474,
      "op_eok": 5582.6,
-     "evEbit": 7.8,
+     "evEbit": 8.1,
      "ebitda_eok": 7228.7,
-     "evEbitda": 6.0,
-     "per": 11.8
+     "evEbitda": 6.3,
+     "per": 12.3
     },
     {
      "name": "CJ제일제당",
@@ -413,14 +408,14 @@
      "dart_name": "CJ제일제당",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 25923,
+     "da_src": "cache",
+     "mcap_eok": 28573,
      "mcap_src": "naver_mobile",
-     "ev_eok": 80883,
+     "ev_eok": 83533,
      "op_eok": 12336.0,
-     "evEbit": 6.6,
+     "evEbit": 6.8,
      "ebitda_eok": 28685.4,
-     "evEbitda": 2.8,
+     "evEbitda": 2.9,
      "reason": "지배주주순이익 없음/적자"
     },
     {
@@ -430,15 +425,15 @@
      "dart_name": "삼양식품",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 85048,
+     "da_src": "cache",
+     "mcap_eok": 84144,
      "mcap_src": "naver_mobile",
-     "ev_eok": 86455,
+     "ev_eok": 85551,
      "op_eok": 5241.9,
-     "evEbit": 16.5,
+     "evEbit": 16.3,
      "ebitda_eok": 5876.9,
-     "evEbitda": 14.7,
-     "per": 21.8
+     "evEbitda": 14.6,
+     "per": 21.6
     },
     {
      "name": "풀무원",
@@ -447,15 +442,15 @@
      "dart_name": "풀무원",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 3084,
+     "da_src": "cache",
+     "mcap_eok": 3118,
      "mcap_src": "naver_mobile",
-     "ev_eok": 12325,
+     "ev_eok": 12359,
      "op_eok": 931.7,
-     "evEbit": 13.2,
+     "evEbit": 13.3,
      "ebitda_eok": 3167.2,
      "evEbitda": 3.9,
-     "per": 17.0
+     "per": 17.2
     },
     {
      "name": "오뚜기",
@@ -465,14 +460,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 12545,
+     "mcap_eok": 12593,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18314,
+     "ev_eok": 18362,
      "op_eok": 1772.5,
-     "evEbit": 10.3,
+     "evEbit": 10.4,
      "ebitda_eok": 3929.2,
      "evEbitda": 4.7,
-     "per": 24.5
+     "per": 24.6
     },
     {
      "name": "하이트진로",
@@ -481,14 +476,14 @@
      "dart_name": "하이트진로",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 11123,
+     "mcap_eok": 10674,
      "mcap_src": "naver_mobile",
-     "ev_eok": 8897,
+     "ev_eok": 8448,
      "op_eok": 1723.4,
-     "evEbit": 5.2,
+     "evEbit": 4.9,
      "ebitda_eok": 3197.8,
-     "evEbitda": 2.8,
-     "per": 26.8
+     "evEbitda": 2.6,
+     "per": 25.7
     }
    ]
   },
@@ -510,22 +505,22 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 6.5,
-     "base": 25.1,
-     "up": 38.5,
+     "down": 6.6,
+     "base": 22.2,
+     "up": 25.8,
      "n": 5
     },
     "evEbit": {
-     "down": 11.2,
-     "base": 14.6,
-     "up": 21.8,
+     "down": 13.1,
+     "base": 14.8,
+     "up": 20.2,
      "n": 3
     },
     "per": {
-     "down": 31.6,
-     "base": 37.2,
-     "up": 53.0,
-     "n": 4
+     "down": 33.7,
+     "base": 36.8,
+     "up": 72.6,
+     "n": 5
     }
    },
    "peers": [
@@ -537,13 +532,13 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 870928,
+     "mcap_eok": 644793,
      "mcap_src": "naver_mobile",
-     "ev_eok": 868637,
+     "ev_eok": 642502,
      "op_eok": 9133.3,
      "ebitda_eok": 18380.1,
-     "evEbitda": 47.3,
-     "per": 98.0
+     "evEbitda": 35.0,
+     "per": 72.6
     },
     {
      "name": "이수페타시스",
@@ -553,14 +548,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 61003,
+     "mcap_eok": 54103,
      "mcap_src": "naver_mobile",
-     "ev_eok": 59382,
+     "ev_eok": 52482,
      "op_eok": 2047.2,
-     "evEbit": 29.0,
+     "evEbit": 25.6,
      "ebitda_eok": 2363.8,
-     "evEbitda": 25.1,
-     "per": 38.0
+     "evEbitda": 22.2,
+     "per": 33.7
     },
     {
      "name": "해성디에스",
@@ -570,14 +565,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 7888,
+     "mcap_eok": 7982,
      "mcap_src": "naver_mobile",
-     "ev_eok": 6805,
+     "ev_eok": 6899,
      "op_eok": 464.9,
-     "evEbit": 14.6,
+     "evEbit": 14.8,
      "ebitda_eok": 1048.8,
-     "evEbitda": 6.5,
-     "per": 36.4
+     "evEbitda": 6.6,
+     "per": 36.8
     },
     {
      "name": "대덕전자",
@@ -587,13 +582,13 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 57521,
+     "mcap_eok": 38446,
      "mcap_src": "naver_mobile",
-     "ev_eok": 57594,
+     "ev_eok": 38519,
      "op_eok": 490.6,
      "ebitda_eok": 1495.7,
-     "evEbitda": 38.5,
-     "reason": "PER 범위 밖(120.8)"
+     "evEbitda": 25.8,
+     "per": 80.8
     },
     {
      "name": "비에이치",
@@ -603,14 +598,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 5367,
+     "mcap_eok": 7231,
      "mcap_src": "naver_mobile",
-     "ev_eok": 4209,
+     "ev_eok": 6073,
      "op_eok": 539.8,
-     "evEbit": 7.8,
+     "evEbit": 11.3,
      "ebitda_eok": 1178.3,
-     "evEbitda": 3.6,
-     "per": 17.3
+     "evEbitda": 5.2,
+     "per": 23.3
     }
    ]
   },
@@ -633,9 +628,9 @@
    "stats": {
     "evEbitda": null,
     "evEbit": {
-     "down": 10.2,
-     "base": 11.3,
-     "up": 32.8,
+     "down": 11.3,
+     "base": 12.5,
+     "up": 34.5,
      "n": 3
     },
     "per": null
@@ -649,12 +644,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 46155,
+     "mcap_eok": 46874,
      "mcap_src": "naver_mobile",
-     "ev_eok": 46153,
+     "ev_eok": 46872,
      "op_eok": 4.8,
      "ebitda_eok": 7.4,
-     "reason": "EV/EBITDA 범위 밖(6223.7); PER 범위 밖(16315.0)"
+     "reason": "EV/EBITDA 범위 밖(6320.7); PER 범위 밖(16569.2)"
     },
     {
      "name": "두산에너빌리티",
@@ -663,13 +658,15 @@
      "dart_name": "두산에너빌리티",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 343341,
+     "da_src": "xbrl",
+     "mcap_eok": 359355,
      "mcap_src": "naver_mobile",
-     "ev_eok": 414794,
+     "ev_eok": 430808,
      "op_eok": 7627.1,
-     "evEbit": 54.4,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과); PER 범위 밖(405.1)"
+     "evEbit": 56.5,
+     "ebitda_eok": 14236.1,
+     "evEbitda": 30.3,
+     "reason": "PER 범위 밖(424.0)"
     },
     {
      "name": "한화에어로스페이스",
@@ -679,12 +676,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 실패(BadZipFile)",
-     "mcap_eok": 351662,
+     "mcap_eok": 386726,
      "mcap_src": "naver_mobile",
-     "ev_eok": 349866,
+     "ev_eok": 384930,
      "op_eok": 30893.2,
-     "evEbit": 11.3,
-     "per": 25.0,
+     "evEbit": 12.5,
+     "per": 27.5,
      "reason": "감가상각비 미식별(XBRL 다운로드 실패(BadZipFile))"
     },
     {
@@ -695,9 +692,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 34744,
+     "mcap_eok": 39411,
      "mcap_src": "naver_mobile",
-     "ev_eok": 32933,
+     "ev_eok": 37600,
      "op_eok": -594.7,
      "ebitda_eok": -522.5,
      "reason": "EBITDA 또는 EV가 0 이하; 지배주주순이익 없음/적자"
@@ -709,15 +706,15 @@
      "dart_name": "현대위아",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 13203,
+     "da_src": "cache",
+     "mcap_eok": 14984,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18813,
+     "ev_eok": 20594,
      "op_eok": 2044.1,
-     "evEbit": 9.2,
+     "evEbit": 10.1,
      "ebitda_eok": 4779.1,
-     "evEbitda": 3.9,
-     "per": 33.0
+     "evEbitda": 4.3,
+     "per": 37.5
     }
    ]
   },
@@ -737,21 +734,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.3,
-     "base": 3.9,
-     "up": 4.1,
+     "down": 4.1,
+     "base": 4.3,
+     "up": 4.3,
      "n": 5
     },
     "evEbit": {
-     "down": 6.7,
-     "base": 6.8,
-     "up": 7.4,
+     "down": 7.2,
+     "base": 8.3,
+     "up": 10.1,
      "n": 5
     },
     "per": {
-     "down": 7.2,
-     "base": 8.1,
-     "up": 16.5,
+     "down": 7.8,
+     "base": 11.4,
+     "up": 22.2,
      "n": 5
     }
    },
@@ -763,15 +760,15 @@
      "dart_name": "현대모비스",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 296408,
+     "da_src": "cache",
+     "mcap_eok": 416768,
      "mcap_src": "naver_mobile",
-     "ev_eok": 249433,
+     "ev_eok": 369793,
      "op_eok": 33574.6,
-     "evEbit": 7.4,
+     "evEbit": 11.0,
      "ebitda_eok": 45253.2,
-     "evEbitda": 5.5,
-     "per": 8.1
+     "evEbitda": 8.2,
+     "per": 11.4
     },
     {
      "name": "HL만도",
@@ -780,15 +777,15 @@
      "dart_name": "HL만도",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 16529,
+     "da_src": "cache",
+     "mcap_eok": 22211,
      "mcap_src": "naver_mobile",
-     "ev_eok": 23934,
+     "ev_eok": 29616,
      "op_eok": 3571.2,
-     "evEbit": 6.7,
+     "evEbit": 8.3,
      "ebitda_eok": 7184.1,
-     "evEbitda": 3.3,
-     "per": 16.5
+     "evEbitda": 4.1,
+     "per": 22.2
     },
     {
      "name": "에스엘",
@@ -797,14 +794,14 @@
      "dart_name": "에스엘",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 22411,
+     "mcap_eok": 24153,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18706,
+     "ev_eok": 20448,
      "op_eok": 4071.0,
-     "evEbit": 4.6,
+     "evEbit": 5.0,
      "ebitda_eok": 5700.1,
-     "evEbitda": 3.3,
-     "per": 7.2
+     "evEbitda": 3.6,
+     "per": 7.8
     },
     {
      "name": "화신",
@@ -814,14 +811,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 2193,
+     "mcap_eok": 2564,
      "mcap_src": "naver_mobile",
-     "ev_eok": 6970,
+     "ev_eok": 7341,
      "op_eok": 1024.5,
-     "evEbit": 6.8,
+     "evEbit": 7.2,
      "ebitda_eok": 1706.8,
-     "evEbitda": 4.1,
-     "per": 3.3
+     "evEbitda": 4.3,
+     "per": 3.8
     },
     {
      "name": "현대위아",
@@ -830,15 +827,15 @@
      "dart_name": "현대위아",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 13203,
+     "da_src": "cache",
+     "mcap_eok": 14984,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18813,
+     "ev_eok": 20594,
      "op_eok": 2044.1,
-     "evEbit": 9.2,
+     "evEbit": 10.1,
      "ebitda_eok": 4779.1,
-     "evEbitda": 3.9,
-     "per": 33.0
+     "evEbitda": 4.3,
+     "per": 37.5
     }
    ]
   },
@@ -859,21 +856,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.8,
-     "base": 5.1,
-     "up": 8.4,
-     "n": 3
+     "down": 4.8,
+     "base": 7.2,
+     "up": 9.3,
+     "n": 4
     },
     "evEbit": {
-     "down": 10.3,
-     "base": 13.4,
-     "up": 23.5,
+     "down": 11.1,
+     "base": 13.2,
+     "up": 23.2,
      "n": 4
     },
     "per": {
-     "down": 12.2,
-     "base": 15.3,
-     "up": 22.6,
+     "down": 11.8,
+     "base": 13.7,
+     "up": 22.0,
      "n": 3
     }
    },
@@ -885,13 +882,15 @@
      "dart_name": "LG화학",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 162715,
+     "da_src": "xbrl",
+     "mcap_eok": 202953,
      "mcap_src": "naver_mobile",
-     "ev_eok": 544435,
+     "ev_eok": 584673,
      "op_eok": 11809.0,
-     "evEbit": 46.1,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과); 지배주주순이익 없음/적자"
+     "evEbit": 49.5,
+     "ebitda_eok": 65727.0,
+     "evEbitda": 8.9,
+     "reason": "지배주주순이익 없음/적자"
     },
     {
      "name": "롯데케미칼",
@@ -901,9 +900,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 19634,
+     "mcap_eok": 26564,
      "mcap_src": "naver_mobile",
-     "ev_eok": 45273,
+     "ev_eok": 52203,
      "op_eok": -9431.2,
      "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과); 지배주주순이익 없음/적자"
     },
@@ -914,15 +913,15 @@
      "dart_name": "금호석유화학",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 26440,
+     "da_src": "cache",
+     "mcap_eok": 28857,
      "mcap_src": "naver_mobile",
-     "ev_eok": 30029,
+     "ev_eok": 32446,
      "op_eok": 2718.3,
-     "evEbit": 11.0,
+     "evEbit": 11.9,
      "ebitda_eok": 5893.4,
-     "evEbitda": 5.1,
-     "per": 9.1
+     "evEbitda": 5.5,
+     "per": 9.9
     },
     {
      "name": "한솔케미칼",
@@ -931,14 +930,14 @@
      "dart_name": "한솔케미칼",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 22560,
+     "mcap_eok": 20174,
      "mcap_src": "naver_mobile",
-     "ev_eok": 24824,
+     "ev_eok": 22438,
      "op_eok": 1562.3,
-     "evEbit": 15.9,
+     "evEbit": 14.4,
      "ebitda_eok": 2102.7,
-     "evEbitda": 11.8,
-     "per": 15.3
+     "evEbitda": 10.7,
+     "per": 13.7
     },
     {
      "name": "코오롱인더스트리",
@@ -947,14 +946,14 @@
      "dart_name": "코오롱인더",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 11469,
+     "mcap_eok": 11604,
      "mcap_src": "naver_mobile",
-     "ev_eok": 9109,
+     "ev_eok": 9244,
      "op_eok": 1089.0,
-     "evEbit": 8.4,
+     "evEbit": 8.5,
      "ebitda_eok": 3684.6,
      "evEbitda": 2.5,
-     "per": 30.0
+     "per": 30.3
     }
    ]
   },
@@ -976,20 +975,20 @@
    "stats": {
     "evEbitda": {
      "down": 7.3,
-     "base": 8.3,
-     "up": 10.4,
+     "base": 8.6,
+     "up": 11.3,
      "n": 3
     },
     "evEbit": {
-     "down": 13.9,
-     "base": 21.5,
-     "up": 33.6,
+     "down": 15.2,
+     "base": 22.8,
+     "up": 35.3,
      "n": 4
     },
     "per": {
      "down": 8.5,
-     "base": 16.3,
-     "up": 25.6,
+     "base": 17.5,
+     "up": 28.4,
      "n": 4
     }
    },
@@ -1001,14 +1000,14 @@
      "dart_name": "POSCO홀딩스",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 215141,
+     "mcap_eok": 230989,
      "mcap_src": "naver_mobile",
-     "ev_eok": 496038,
+     "ev_eok": 511886,
      "op_eok": 18270.6,
-     "evEbit": 27.1,
+     "evEbit": 28.0,
      "ebitda_eok": 59862.9,
-     "evEbitda": 8.3,
-     "per": 32.7
+     "evEbitda": 8.6,
+     "per": 35.1
     },
     {
      "name": "현대제철",
@@ -1018,12 +1017,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 실패(BadZipFile)",
-     "mcap_eok": 34029,
+     "mcap_eok": 43303,
      "mcap_src": "naver_mobile",
-     "ev_eok": 116317,
+     "ev_eok": 125591,
      "op_eok": 2192.4,
-     "evEbit": 53.1,
-     "per": 5.8,
+     "evEbit": 57.3,
+     "per": 7.4,
      "reason": "감가상각비 미식별(XBRL 다운로드 실패(BadZipFile))"
     },
     {
@@ -1033,15 +1032,15 @@
      "dart_name": "고려아연",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 179925,
+     "da_src": "cache",
+     "mcap_eok": 202050,
      "mcap_src": "naver_mobile",
-     "ev_eok": 194731,
+     "ev_eok": 216856,
      "op_eok": 12319.3,
-     "evEbit": 15.8,
+     "evEbit": 17.6,
      "ebitda_eok": 15456.5,
-     "evEbitda": 12.6,
-     "per": 23.2
+     "evEbitda": 14.0,
+     "per": 26.1
     },
     {
      "name": "풍산",
@@ -1050,14 +1049,14 @@
      "dart_name": "풍산",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 16030,
+     "mcap_eok": 15105,
      "mcap_src": "naver_mobile",
-     "ev_eok": 24301,
+     "ev_eok": 23376,
      "op_eok": 2974.3,
-     "evEbit": 8.2,
+     "evEbit": 7.9,
      "ebitda_eok": 3877.4,
-     "evEbitda": 6.3,
-     "per": 9.4
+     "evEbitda": 6.0,
+     "per": 8.9
     }
    ]
   },
@@ -1077,21 +1076,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 7.3,
-     "base": 10.4,
-     "up": 16.0,
+     "down": 7.5,
+     "base": 10.3,
+     "up": 17.5,
      "n": 5
     },
     "evEbit": {
-     "down": 11.3,
-     "base": 22.1,
-     "up": 23.6,
+     "down": 11.7,
+     "base": 23.4,
+     "up": 24.2,
      "n": 5
     },
     "per": {
-     "down": 9.8,
-     "base": 16.9,
-     "up": 24.6,
+     "down": 10.1,
+     "base": 17.6,
+     "up": 26.1,
      "n": 4
     }
    },
@@ -1103,14 +1102,14 @@
      "dart_name": "유한양행",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 54697,
+     "mcap_eok": 57273,
      "mcap_src": "naver_mobile",
-     "ev_eok": 54844,
+     "ev_eok": 57420,
      "op_eok": 1043.7,
-     "evEbit": 52.5,
+     "evEbit": 55.0,
      "ebitda_eok": 1735.3,
-     "evEbitda": 31.6,
-     "per": 22.5
+     "evEbitda": 33.1,
+     "per": 23.6
     },
     {
      "name": "한미약품",
@@ -1119,14 +1118,14 @@
      "dart_name": "한미약품",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 52141,
+     "mcap_eok": 57393,
      "mcap_src": "naver_mobile",
-     "ev_eok": 57038,
+     "ev_eok": 62290,
      "op_eok": 2578.0,
-     "evEbit": 22.1,
+     "evEbit": 24.2,
      "ebitda_eok": 3566.1,
-     "evEbitda": 16.0,
-     "per": 30.8
+     "evEbitda": 17.5,
+     "per": 33.8
     },
     {
      "name": "종근당",
@@ -1136,14 +1135,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 8654,
+     "mcap_eok": 8958,
      "mcap_src": "naver_mobile",
-     "ev_eok": 9111,
+     "ev_eok": 9415,
      "op_eok": 805.7,
-     "evEbit": 11.3,
+     "evEbit": 11.7,
      "ebitda_eok": 1253.7,
-     "evEbitda": 7.3,
-     "per": 11.2
+     "evEbitda": 7.5,
+     "per": 11.6
     },
     {
      "name": "대웅제약",
@@ -1152,15 +1151,15 @@
      "dart_name": "대웅제약",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 11668,
+     "da_src": "cache",
+     "mcap_eok": 12131,
      "mcap_src": "naver_mobile",
-     "ev_eok": 14014,
+     "ev_eok": 14477,
      "op_eok": 1967.8,
-     "evEbit": 7.1,
+     "evEbit": 7.4,
      "ebitda_eok": 2478.5,
-     "evEbitda": 5.7,
-     "per": 5.6
+     "evEbitda": 5.8,
+     "per": 5.8
     },
     {
      "name": "GC녹십자",
@@ -1169,14 +1168,14 @@
      "dart_name": "녹십자",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 15064,
+     "da_src": "cache",
+     "mcap_eok": 14889,
      "mcap_src": "naver_mobile",
-     "ev_eok": 16338,
+     "ev_eok": 16163,
      "op_eok": 691.5,
-     "evEbit": 23.6,
+     "evEbit": 23.4,
      "ebitda_eok": 1568.0,
-     "evEbitda": 10.4,
+     "evEbitda": 10.3,
      "reason": "지배주주순이익 없음/적자"
     }
    ]
@@ -1196,21 +1195,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 7.2,
-     "base": 8.5,
-     "up": 10.7,
+     "down": 7.4,
+     "base": 8.7,
+     "up": 11.0,
      "n": 3
     },
     "evEbit": {
-     "down": 8.8,
-     "base": 9.2,
-     "up": 12.6,
+     "down": 9.2,
+     "base": 9.4,
+     "up": 12.9,
      "n": 3
     },
     "per": {
-     "down": 16.6,
-     "base": 20.5,
-     "up": 24.2,
+     "down": 17.1,
+     "base": 21.0,
+     "up": 26.1,
      "n": 3
     }
    },
@@ -1233,14 +1232,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 3462,
+     "mcap_eok": 3889,
      "mcap_src": "naver_mobile",
-     "ev_eok": 5396,
+     "ev_eok": 5823,
      "op_eok": 641.1,
-     "evEbit": 8.4,
+     "evEbit": 9.1,
      "ebitda_eok": 934.9,
-     "evEbitda": 5.8,
-     "per": 27.9
+     "evEbitda": 6.2,
+     "per": 31.3
     },
     {
      "name": "인바디",
@@ -1250,14 +1249,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 6269,
+     "mcap_eok": 6444,
      "mcap_src": "naver_mobile",
-     "ev_eok": 5868,
+     "ev_eok": 6043,
      "op_eok": 367.5,
-     "evEbit": 16.0,
+     "evEbit": 16.4,
      "ebitda_eok": 453.6,
-     "evEbitda": 12.9,
-     "per": 20.5
+     "evEbitda": 13.3,
+     "per": 21.0
     },
     {
      "name": "클래시스",
@@ -1266,14 +1265,14 @@
      "dart_name": "클래시스",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 16896,
+     "mcap_eok": 17320,
      "mcap_src": "naver_mobile",
-     "ev_eok": 15680,
+     "ev_eok": 16104,
      "op_eok": 1706.0,
-     "evEbit": 9.2,
+     "evEbit": 9.4,
      "ebitda_eok": 1852.4,
-     "evEbitda": 8.5,
-     "per": 12.8
+     "evEbitda": 8.7,
+     "per": 13.1
     }
    ]
   },
@@ -1294,21 +1293,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 5.3,
-     "base": 6.5,
-     "up": 11.7,
+     "down": 8.0,
+     "base": 11.3,
+     "up": 20.2,
      "n": 3
     },
     "evEbit": {
-     "down": 10.9,
-     "base": 11.1,
-     "up": 19.8,
+     "down": 15.6,
+     "base": 18.7,
+     "up": 34.0,
      "n": 3
     },
     "per": {
-     "down": 23.1,
-     "base": 25.8,
-     "up": 33.5,
+     "down": 30.4,
+     "base": 30.4,
+     "up": 49.8,
      "n": 3
     }
    },
@@ -1320,15 +1319,15 @@
      "dart_name": "삼성에스디에스",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 154756,
+     "da_src": "cache",
+     "mcap_eok": 231277,
      "mcap_src": "naver_mobile",
-     "ev_eok": 102593,
+     "ev_eok": 179114,
      "op_eok": 9571.0,
-     "evEbit": 10.7,
+     "evEbit": 18.7,
      "ebitda_eok": 15871.0,
-     "evEbitda": 6.5,
-     "per": 20.4
+     "evEbitda": 11.3,
+     "per": 30.4
     },
     {
      "name": "더존비즈온",
@@ -1346,15 +1345,15 @@
      "dart_name": "롯데이노베이트",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 2564,
+     "da_src": "cache",
+     "mcap_eok": 3015,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3486,
+     "ev_eok": 3937,
      "op_eok": 313.9,
-     "evEbit": 11.1,
+     "evEbit": 12.5,
      "ebitda_eok": 841.9,
-     "evEbitda": 4.1,
-     "per": 25.8
+     "evEbitda": 4.7,
+     "per": 30.3
     },
     {
      "name": "현대오토에버",
@@ -1364,14 +1363,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 78295,
+     "mcap_eok": 131635,
      "mcap_src": "naver_mobile",
-     "ev_eok": 72514,
+     "ev_eok": 125854,
      "op_eok": 2553.0,
-     "evEbit": 28.4,
+     "evEbit": 49.3,
      "ebitda_eok": 4325.6,
-     "evEbitda": 16.8,
-     "per": 41.1
+     "evEbitda": 29.1,
+     "per": 69.1
     }
    ]
   },
@@ -1392,9 +1391,9 @@
     "evEbitda": null,
     "evEbit": null,
     "per": {
-     "down": 12.2,
-     "base": 12.3,
-     "up": 12.4,
+     "down": 11.9,
+     "base": 11.9,
+     "up": 12.9,
      "n": 3
     }
    },
@@ -1406,14 +1405,15 @@
      "dart_name": "크래프톤",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 83246,
+     "da_src": "xbrl",
+     "mcap_eok": 95059,
      "mcap_src": "naver_mobile",
-     "ev_eok": 78706,
+     "ev_eok": 90519,
      "op_eok": 10543.8,
-     "evEbit": 7.5,
-     "per": 12.1,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "evEbit": 8.6,
+     "ebitda_eok": 12752.2,
+     "evEbitda": 7.1,
+     "per": 13.8
     },
     {
      "name": "엔씨소프트",
@@ -1422,13 +1422,13 @@
      "dart_name": "NC",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 43088,
+     "mcap_eok": 41063,
      "mcap_src": "naver_mobile",
-     "ev_eok": 25380,
+     "ev_eok": 23355,
      "op_eok": 160.8,
      "ebitda_eok": 1116.7,
-     "evEbitda": 22.7,
-     "per": 12.4
+     "evEbitda": 20.9,
+     "per": 11.8
     },
     {
      "name": "넷마블",
@@ -1438,12 +1438,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 27775,
+     "mcap_eok": 26761,
      "mcap_src": "naver_mobile",
-     "ev_eok": 32871,
+     "ev_eok": 31857,
      "op_eok": 3524.8,
-     "evEbit": 9.3,
-     "per": 12.3,
+     "evEbit": 9.0,
+     "per": 11.9,
      "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
     }
    ]
@@ -1462,21 +1462,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 1.4,
-     "base": 2.6,
-     "up": 3.8,
+     "down": 1.2,
+     "base": 2.4,
+     "up": 4.2,
      "n": 3
     },
     "evEbit": {
-     "down": 1.7,
-     "base": 3.3,
-     "up": 7.2,
+     "down": 1.6,
+     "base": 3.0,
+     "up": 7.8,
      "n": 3
     },
     "per": {
-     "down": 7.7,
-     "base": 9.0,
-     "up": 14.9,
+     "down": 7.3,
+     "base": 8.5,
+     "up": 16.2,
      "n": 3
     }
    },
@@ -1489,14 +1489,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 18595,
+     "mcap_eok": 17737,
      "mcap_src": "naver_mobile",
-     "ev_eok": 11018,
+     "ev_eok": 10160,
      "op_eok": 3368.9,
-     "evEbit": 3.3,
+     "evEbit": 3.0,
      "ebitda_eok": 4211.6,
-     "evEbitda": 2.6,
-     "per": 9.0
+     "evEbitda": 2.4,
+     "per": 8.5
     },
     {
      "name": "이노션",
@@ -1506,14 +1506,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 6912,
+     "mcap_eok": 6800,
      "mcap_src": "naver_mobile",
-     "ev_eok": 377,
+     "ev_eok": 265,
      "op_eok": 1628.0,
      "evEbit": 0.2,
      "ebitda_eok": 2223.9,
-     "evEbitda": 0.2,
-     "per": 6.3
+     "evEbitda": 0.1,
+     "per": 6.2
     },
     {
      "name": "나스미디어",
@@ -1523,14 +1523,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 1408,
+     "mcap_eok": 1621,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1351,
+     "ev_eok": 1564,
      "op_eok": 123.2,
-     "evEbit": 11.0,
+     "evEbit": 12.7,
      "ebitda_eok": 265.0,
-     "evEbitda": 5.1,
-     "per": 20.9
+     "evEbitda": 5.9,
+     "per": 24.0
     },
     {
      "name": "에코마케팅",
@@ -1559,15 +1559,15 @@
    "stats": {
     "evEbitda": null,
     "evEbit": {
-     "down": 9.8,
-     "base": 12.2,
-     "up": 20.3,
+     "down": 10.0,
+     "base": 12.0,
+     "up": 20.5,
      "n": 3
     },
     "per": {
-     "down": 12.6,
-     "base": 13.6,
-     "up": 28.4,
+     "down": 13.9,
+     "base": 15.2,
+     "up": 28.6,
      "n": 3
     }
    },
@@ -1579,14 +1579,15 @@
      "dart_name": "이마트",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 18562,
+     "da_src": "xbrl",
+     "mcap_eok": 20750,
      "mcap_src": "naver_mobile",
-     "ev_eok": 91498,
+     "ev_eok": 93686,
      "op_eok": 3225.4,
-     "evEbit": 28.4,
-     "per": 13.6,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "evEbit": 29.0,
+     "ebitda_eok": 18628.6,
+     "evEbitda": 5.0,
+     "per": 15.2
     },
     {
      "name": "BGF리테일",
@@ -1596,14 +1597,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 22797,
+     "mcap_eok": 24790,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18427,
+     "ev_eok": 20420,
      "op_eok": 2539.5,
-     "evEbit": 7.3,
+     "evEbit": 8.0,
      "ebitda_eok": 5826.3,
-     "evEbitda": 3.2,
-     "per": 11.7
+     "evEbitda": 3.5,
+     "per": 12.7
     },
     {
      "name": "GS리테일",
@@ -1613,12 +1614,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 상각비 태그 분류 실패",
-     "mcap_eok": 18812,
+     "mcap_eok": 18226,
      "mcap_src": "naver_mobile",
-     "ev_eok": 35679,
+     "ev_eok": 35093,
      "op_eok": 2921.2,
-     "evEbit": 12.2,
-     "per": 43.3,
+     "evEbit": 12.0,
+     "per": 42.0,
      "reason": "감가상각비 미식별(XBRL 상각비 태그 분류 실패)"
     }
    ]
@@ -1638,21 +1639,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.9,
-     "base": 5.8,
-     "up": 6.9,
+     "down": 4.6,
+     "base": 5.9,
+     "up": 7.2,
      "n": 6
     },
     "evEbit": {
-     "down": 7.0,
-     "base": 14.0,
-     "up": 17.6,
+     "down": 8.3,
+     "base": 14.4,
+     "up": 18.1,
      "n": 6
     },
     "per": {
-     "down": 7.8,
+     "down": 9.9,
      "base": 10.4,
-     "up": 11.7,
+     "up": 12.3,
      "n": 5
     }
    },
@@ -1664,15 +1665,15 @@
      "dart_name": "현대글로비스",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 135975,
+     "da_src": "cache",
+     "mcap_eok": 171375,
      "mcap_src": "naver_mobile",
-     "ev_eok": 119806,
+     "ev_eok": 155206,
      "op_eok": 20730.1,
-     "evEbit": 5.8,
+     "evEbit": 7.5,
      "ebitda_eok": 33490.9,
-     "evEbitda": 3.6,
-     "per": 7.8
+     "evEbitda": 4.6,
+     "per": 9.9
     },
     {
      "name": "한진",
@@ -1681,14 +1682,14 @@
      "dart_name": "한진",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 2567,
+     "da_src": "cache",
+     "mcap_eok": 3010,
      "mcap_src": "naver_mobile",
-     "ev_eok": 19723,
+     "ev_eok": 20166,
      "op_eok": 1122.0,
-     "evEbit": 17.6,
+     "evEbit": 18.0,
      "ebitda_eok": 2839.9,
-     "evEbitda": 6.9,
+     "evEbitda": 7.1,
      "reason": "지배주주순이익 없음/적자"
     },
     {
@@ -1698,15 +1699,15 @@
      "dart_name": "CJ대한통운",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 15056,
+     "da_src": "cache",
+     "mcap_eok": 16585,
      "mcap_src": "naver_mobile",
-     "ev_eok": 53607,
+     "ev_eok": 55136,
      "op_eok": 5080.8,
-     "evEbit": 10.6,
+     "evEbit": 10.9,
      "ebitda_eok": 11626.2,
-     "evEbitda": 4.6,
-     "per": 6.2
+     "evEbitda": 4.7,
+     "per": 6.9
     },
     {
      "name": "팬오션",
@@ -1716,9 +1717,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 31219,
+     "mcap_eok": 31326,
      "mcap_src": "naver_mobile",
-     "ev_eok": 25493,
+     "ev_eok": 25600,
      "op_eok": 4919.5,
      "evEbit": 5.2,
      "ebitda_eok": 11494.0,
@@ -1732,15 +1733,15 @@
      "dart_name": "HMM",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 219303,
+     "da_src": "cache",
+     "mcap_eok": 231565,
      "mcap_src": "naver_mobile",
-     "ev_eok": 253584,
+     "ev_eok": 265846,
      "op_eok": 14612.0,
-     "evEbit": 17.4,
+     "evEbit": 18.2,
      "ebitda_eok": 25772.2,
-     "evEbitda": 9.8,
-     "per": 11.7
+     "evEbitda": 10.3,
+     "per": 12.3
     },
     {
      "name": "대한항공",
@@ -1749,14 +1750,14 @@
      "dart_name": "대한항공",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 96842,
+     "mcap_eok": 109362,
      "mcap_src": "naver_mobile",
-     "ev_eok": 272476,
+     "ev_eok": 284996,
      "op_eok": 11135.9,
-     "evEbit": 24.5,
+     "evEbit": 25.6,
      "ebitda_eok": 39687.5,
-     "evEbitda": 6.9,
-     "per": 12.4
+     "evEbitda": 7.2,
+     "per": 14.0
     }
    ]
   },
@@ -1778,9 +1779,9 @@
     "evEbitda": null,
     "evEbit": null,
     "per": {
-     "down": 12.3,
-     "base": 23.4,
-     "up": 23.9,
+     "down": 14.3,
+     "base": 27.1,
+     "up": 28.1,
      "n": 3
     }
    },
@@ -1792,14 +1793,15 @@
      "dart_name": "현대건설",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 91312,
+     "da_src": "xbrl",
+     "mcap_eok": 101000,
      "mcap_src": "naver_mobile",
-     "ev_eok": 86123,
+     "ev_eok": 95811,
      "op_eok": 6530.1,
-     "evEbit": 13.2,
-     "per": 24.5,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "evEbit": 14.7,
+     "ebitda_eok": 8539.2,
+     "evEbitda": 11.2,
+     "per": 27.1
     },
     {
      "name": "GS건설",
@@ -1808,13 +1810,14 @@
      "dart_name": "GS건설",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 21909,
+     "da_src": "xbrl",
+     "mcap_eok": 27215,
      "mcap_src": "naver_mobile",
-     "ev_eok": -6545,
+     "ev_eok": -1239,
      "op_eok": 4378.1,
-     "per": 23.4,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "ebitda_eok": 6444.4,
+     "per": 29.1,
+     "reason": "EBITDA 또는 EV가 0 이하"
     },
     {
      "name": "KCC",
@@ -1823,14 +1826,14 @@
      "dart_name": "케이씨씨",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 33169,
+     "mcap_eok": 37222,
      "mcap_src": "naver_mobile",
-     "ev_eok": 49994,
+     "ev_eok": 54047,
      "op_eok": 4276.2,
-     "evEbit": 11.7,
+     "evEbit": 12.6,
      "ebitda_eok": 8873.8,
-     "evEbitda": 5.6,
-     "per": 1.3
+     "evEbitda": 6.1,
+     "per": 1.4
     }
    ]
   },
@@ -1849,21 +1852,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.0,
-     "base": 3.3,
-     "up": 3.9,
+     "down": 2.9,
+     "base": 3.4,
+     "up": 4.0,
      "n": 3
     },
     "evEbit": {
-     "down": 4.2,
-     "base": 4.3,
-     "up": 5.8,
+     "down": 3.8,
+     "base": 4.1,
+     "up": 5.5,
      "n": 3
     },
     "per": {
-     "down": 5.9,
-     "base": 6.1,
-     "up": 7.8,
+     "down": 5.8,
+     "base": 6.3,
+     "up": 7.2,
      "n": 3
     }
    },
@@ -1876,14 +1879,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 30265,
+     "mcap_eok": 30906,
      "mcap_src": "naver_mobile",
-     "ev_eok": 20539,
+     "ev_eok": 21180,
      "op_eok": 5144.4,
-     "evEbit": 4.0,
+     "evEbit": 4.1,
      "ebitda_eok": 6277.6,
-     "evEbitda": 3.3,
-     "per": 6.1
+     "evEbitda": 3.4,
+     "per": 6.3
     },
     {
      "name": "한세실업",
@@ -1893,14 +1896,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 3288,
+     "mcap_eok": 3100,
      "mcap_src": "naver_mobile",
-     "ev_eok": 6037,
+     "ev_eok": 5849,
      "op_eok": 834.2,
-     "evEbit": 7.2,
+     "evEbit": 7.0,
      "ebitda_eok": 1300.7,
-     "evEbitda": 4.6,
-     "per": 5.7
+     "evEbitda": 4.5,
+     "per": 5.4
     },
     {
      "name": "휠라홀딩스",
@@ -1909,15 +1912,15 @@
      "dart_name": "미스토홀딩스",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 19936,
+     "da_src": "cache",
+     "mcap_eok": 16910,
      "mcap_src": "naver_mobile",
-     "ev_eok": 20303,
+     "ev_eok": 17277,
      "op_eok": 4747.8,
-     "evEbit": 4.3,
+     "evEbit": 3.6,
      "ebitda_eok": 7347.2,
-     "evEbitda": 2.8,
-     "per": 9.6
+     "evEbitda": 2.4,
+     "per": 8.2
     }
    ]
   },
@@ -1946,14 +1949,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 9296,
+     "mcap_eok": 8719,
      "mcap_src": "naver_mobile",
-     "ev_eok": 9283,
+     "ev_eok": 8706,
      "op_eok": 184.9,
-     "evEbit": 50.2,
+     "evEbit": 47.1,
      "ebitda_eok": 1362.8,
-     "evEbitda": 6.8,
-     "per": 20.1
+     "evEbitda": 6.4,
+     "per": 18.8
     },
     {
      "name": "현대리바트",
@@ -1963,23 +1966,21 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 1056,
+     "mcap_eok": 1024,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1174,
+     "ev_eok": 1142,
      "op_eok": 157.2,
-     "evEbit": 7.5,
+     "evEbit": 7.3,
      "ebitda_eok": 605.2,
      "evEbitda": 1.9,
-     "per": 14.3
+     "per": 13.8
     },
     {
      "name": "락앤락",
      "code": "115390",
      "ok": false,
      "dart_name": "락앤락",
-     "year": 2024,
-     "fs": "CFS",
-     "reason": "시가총액 조회 실패"
+     "reason": "재무제표 조회 실패"
     }
    ]
   },
@@ -1996,17 +1997,22 @@
     "전력"
    ],
    "stats": {
-    "evEbitda": null,
+    "evEbitda": {
+     "down": 21.9,
+     "base": 25.2,
+     "up": 34.3,
+     "n": 3
+    },
     "evEbit": {
-     "down": 18.9,
-     "base": 23.5,
-     "up": 38.4,
+     "down": 24.3,
+     "base": 28.7,
+     "up": 42.8,
      "n": 3
     },
     "per": {
-     "down": 26.4,
-     "base": 32.3,
-     "up": 54.6,
+     "down": 34.0,
+     "base": 39.9,
+     "up": 61.0,
      "n": 3
     }
    },
@@ -2018,15 +2024,15 @@
      "dart_name": "HD현대일렉트릭",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 150857,
+     "da_src": "cache",
+     "mcap_eok": 206911,
      "mcap_src": "naver_mobile",
-     "ev_eok": 141943,
+     "ev_eok": 197997,
      "op_eok": 9953.1,
-     "evEbit": 14.3,
+     "evEbit": 19.9,
      "ebitda_eok": 10690.3,
-     "evEbitda": 13.3,
-     "per": 20.6
+     "evEbitda": 18.5,
+     "per": 28.2
     },
     {
      "name": "LS ELECTRIC",
@@ -2035,14 +2041,14 @@
      "dart_name": "엘에스일렉트릭",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 220350,
+     "mcap_eok": 235500,
      "mcap_src": "naver_mobile",
-     "ev_eok": 227334,
+     "ev_eok": 242484,
      "op_eok": 4264.1,
-     "evEbit": 53.3,
+     "evEbit": 56.9,
      "ebitda_eok": 5587.2,
-     "evEbitda": 40.7,
-     "per": 76.9
+     "evEbitda": 43.4,
+     "per": 82.2
     },
     {
      "name": "효성중공업",
@@ -2051,14 +2057,15 @@
      "dart_name": "효성중공업",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 168122,
+     "da_src": "xbrl",
+     "mcap_eok": 207471,
      "mcap_src": "naver_mobile",
-     "ev_eok": 175359,
+     "ev_eok": 214708,
      "op_eok": 7469.7,
-     "evEbit": 23.5,
-     "per": 32.3,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "evEbit": 28.7,
+     "ebitda_eok": 8519.8,
+     "evEbitda": 25.2,
+     "per": 39.9
     }
    ]
   },
@@ -2086,9 +2093,9 @@
      "dart_name": "엘앤에프",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 33038,
+     "mcap_eok": 30679,
      "mcap_src": "naver_mobile",
-     "ev_eok": 42592,
+     "ev_eok": 40233,
      "op_eok": -1568.5,
      "ebitda_eok": -715.5,
      "reason": "EBITDA 또는 EV가 0 이하; 지배주주순이익 없음/적자"
@@ -2101,12 +2108,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 87852,
+     "mcap_eok": 123029,
      "mcap_src": "naver_mobile",
-     "ev_eok": 110079,
+     "ev_eok": 145256,
      "op_eok": 1433.1,
      "ebitda_eok": 2101.7,
-     "reason": "EV/EBITDA 범위 밖(52.4); PER 범위 밖(253.6)"
+     "reason": "EV/EBITDA 범위 밖(69.1); PER 범위 밖(355.2)"
     },
     {
      "name": "포스코퓨처엠",
@@ -2116,12 +2123,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 142492,
+     "mcap_eok": 164639,
      "mcap_src": "naver_mobile",
-     "ev_eok": 145858,
+     "ev_eok": 168005,
      "op_eok": 328.3,
      "ebitda_eok": 2363.8,
-     "reason": "EV/EBITDA 범위 밖(61.7); PER 범위 밖(441.7)"
+     "reason": "EV/EBITDA 범위 밖(71.1); PER 범위 밖(510.3)"
     },
     {
      "name": "에코프로",
@@ -2130,13 +2137,13 @@
      "dart_name": "에코프로",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 96265,
+     "da_src": "cache",
+     "mcap_eok": 106856,
      "mcap_src": "naver_mobile",
-     "ev_eok": 143499,
+     "ev_eok": 154090,
      "op_eok": 2137.6,
      "ebitda_eok": 3611.4,
-     "evEbitda": 39.7,
+     "evEbitda": 42.7,
      "reason": "지배주주순이익 없음/적자"
     },
     {
@@ -2147,9 +2154,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 3578,
+     "mcap_eok": 1470,
      "mcap_src": "naver_mobile",
-     "ev_eok": 6284,
+     "ev_eok": 4176,
      "op_eok": -783.9,
      "ebitda_eok": -524.5,
      "reason": "EBITDA 또는 EV가 0 이하; 지배주주순이익 없음/적자"
@@ -2162,9 +2169,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 실패(BadZipFile)",
-     "mcap_eok": 3694,
+     "mcap_eok": 3560,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3638,
+     "ev_eok": 3504,
      "op_eok": 37.1,
      "reason": "감가상각비 미식별(XBRL 다운로드 실패(BadZipFile)); 지배주주순이익 없음/적자"
     },
@@ -2176,12 +2183,12 @@
      "year": 2025,
      "fs": "OFS",
      "da_src": "cache",
-     "mcap_eok": 12173,
+     "mcap_eok": 12539,
      "mcap_src": "naver_mobile",
-     "ev_eok": 13151,
+     "ev_eok": 13517,
      "op_eok": 23.8,
      "ebitda_eok": 168.8,
-     "reason": "EV/EBITDA 범위 밖(77.9); 지배주주순이익 없음/적자"
+     "reason": "EV/EBITDA 범위 밖(80.1); 지배주주순이익 없음/적자"
     },
     {
      "name": "솔루스첨단소재",
@@ -2191,12 +2198,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 5252,
+     "mcap_eok": 4178,
      "mcap_src": "naver_mobile",
-     "ev_eok": 16110,
+     "ev_eok": 15036,
      "op_eok": -733.4,
      "ebitda_eok": 46.3,
-     "reason": "EV/EBITDA 범위 밖(347.8); 지배주주순이익 없음/적자"
+     "reason": "EV/EBITDA 범위 밖(324.6); 지배주주순이익 없음/적자"
     },
     {
      "name": "더블유씨피",
@@ -2206,9 +2213,9 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 2507,
+     "mcap_eok": 1409,
      "mcap_src": "naver_mobile",
-     "ev_eok": 11765,
+     "ev_eok": 10667,
      "op_eok": -1276.4,
      "ebitda_eok": -679.7,
      "reason": "EBITDA 또는 EV가 0 이하; 지배주주순이익 없음/적자"
@@ -2240,14 +2247,14 @@
      "dart_name": "메가스터디교육",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 3934,
+     "mcap_eok": 4426,
      "mcap_src": "naver_mobile",
-     "ev_eok": 3643,
+     "ev_eok": 4135,
      "op_eok": 1210.2,
-     "evEbit": 3.0,
+     "evEbit": 3.4,
      "ebitda_eok": 1943.5,
-     "evEbitda": 1.9,
-     "per": 4.6
+     "evEbitda": 2.1,
+     "per": 5.2
     },
     {
      "name": "대교",
@@ -2256,7 +2263,7 @@
      "dart_name": "대교",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
+     "da_src": "cache",
      "mcap_eok": 600,
      "mcap_src": "naver_mobile",
      "ev_eok": 1084,
@@ -2280,21 +2287,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 9.2,
-     "base": 17.4,
-     "up": 22.5,
+     "down": 10.8,
+     "base": 20.1,
+     "up": 24.8,
      "n": 6
     },
     "evEbit": {
-     "down": 9.1,
-     "base": 13.0,
-     "up": 23.2,
+     "down": 9.6,
+     "base": 16.6,
+     "up": 24.6,
      "n": 8
     },
     "per": {
-     "down": 17.9,
-     "base": 23.8,
-     "up": 30.7,
+     "down": 18.7,
+     "base": 28.9,
+     "up": 33.0,
      "n": 8
     }
    },
@@ -2307,12 +2314,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL에 상각비 태그 없음",
-     "mcap_eok": 2302,
+     "mcap_eok": 2112,
      "mcap_src": "naver_mobile",
-     "ev_eok": 2098,
+     "ev_eok": 1908,
      "op_eok": 253.3,
-     "evEbit": 8.3,
-     "per": 11.1,
+     "evEbit": 7.5,
+     "per": 10.1,
      "reason": "감가상각비 미식별(XBRL에 상각비 태그 없음)"
     },
     {
@@ -2323,14 +2330,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 1340,
+     "mcap_eok": 1409,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1091,
+     "ev_eok": 1160,
      "op_eok": 117.6,
-     "evEbit": 9.3,
+     "evEbit": 9.9,
      "ebitda_eok": 174.6,
-     "evEbitda": 6.2,
-     "per": 20.2
+     "evEbitda": 6.6,
+     "per": 21.3
     },
     {
      "name": "지투파워",
@@ -2340,12 +2347,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL에 상각비 태그 없음",
-     "mcap_eok": 1317,
+     "mcap_eok": 1605,
      "mcap_src": "naver_mobile",
-     "ev_eok": 922,
+     "ev_eok": 1210,
      "op_eok": 88.1,
-     "evEbit": 10.5,
-     "per": 23.7,
+     "evEbit": 13.7,
+     "per": 28.9,
      "reason": "감가상각비 미식별(XBRL에 상각비 태그 없음)"
     },
     {
@@ -2356,14 +2363,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 24844,
+     "mcap_eok": 30900,
      "mcap_src": "naver_mobile",
-     "ev_eok": 23468,
+     "ev_eok": 29524,
      "op_eok": 1512.3,
-     "evEbit": 15.5,
+     "evEbit": 19.5,
      "ebitda_eok": 1684.2,
-     "evEbitda": 13.9,
-     "per": 23.9
+     "evEbitda": 17.5,
+     "per": 29.7
     },
     {
      "name": "제룡전기",
@@ -2373,14 +2380,14 @@
      "year": 2025,
      "fs": "OFS",
      "da_src": "cache",
-     "mcap_eok": 5774,
+     "mcap_eok": 6329,
      "mcap_src": "naver_mobile",
-     "ev_eok": 5275,
+     "ev_eok": 5830,
      "op_eok": 670.3,
-     "evEbit": 7.9,
+     "evEbit": 8.7,
      "ebitda_eok": 689.3,
-     "evEbitda": 7.7,
-     "per": 9.8
+     "evEbitda": 8.5,
+     "per": 10.8
     },
     {
      "name": "산일전기",
@@ -2390,14 +2397,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 43789,
+     "mcap_eok": 43237,
      "mcap_src": "naver_mobile",
-     "ev_eok": 42364,
+     "ev_eok": 41812,
      "op_eok": 1786.3,
-     "evEbit": 23.7,
+     "evEbit": 23.4,
      "ebitda_eok": 1832.6,
-     "evEbitda": 23.1,
-     "per": 29.4
+     "evEbitda": 22.8,
+     "per": 29.0
     },
     {
      "name": "대한전선",
@@ -2406,15 +2413,15 @@
      "dart_name": "대한전선",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 38277,
+     "da_src": "cache",
+     "mcap_eok": 42432,
      "mcap_src": "naver_mobile",
-     "ev_eok": 32558,
+     "ev_eok": 36713,
      "op_eok": 1286.1,
-     "evEbit": 25.3,
+     "evEbit": 28.5,
      "ebitda_eok": 1290.5,
-     "evEbitda": 25.2,
-     "per": 45.4
+     "evEbitda": 28.5,
+     "per": 50.4
     },
     {
      "name": "가온전선",
@@ -2423,12 +2430,12 @@
      "dart_name": "가온전선",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 66851,
+     "mcap_eok": 69382,
      "mcap_src": "naver_mobile",
-     "ev_eok": 68415,
+     "ev_eok": 70946,
      "op_eok": 791.9,
      "ebitda_eok": 1020.5,
-     "reason": "EV/EBITDA 범위 밖(67.0); PER 범위 밖(130.1)"
+     "reason": "EV/EBITDA 범위 밖(69.5); PER 범위 밖(135.0)"
     },
     {
      "name": "LS에코에너지",
@@ -2438,14 +2445,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 14547,
+     "mcap_eok": 17977,
      "mcap_src": "naver_mobile",
-     "ev_eok": 15364,
+     "ev_eok": 18794,
      "op_eok": 667.8,
-     "evEbit": 23.0,
+     "evEbit": 28.1,
      "ebitda_eok": 740.3,
-     "evEbitda": 20.8,
-     "per": 34.6
+     "evEbitda": 25.4,
+     "per": 42.7
     }
    ]
   },
@@ -2461,21 +2468,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 10.3,
-     "base": 13.0,
+     "down": 11.0,
+     "base": 11.8,
      "up": 19.1,
-     "n": 5
+     "n": 6
     },
     "evEbit": {
-     "down": 11.7,
-     "base": 12.4,
-     "up": 22.6,
+     "down": 12.7,
+     "base": 13.4,
+     "up": 24.0,
      "n": 7
     },
     "per": {
-     "down": 16.0,
-     "base": 25.0,
-     "up": 30.6,
+     "down": 16.9,
+     "base": 24.9,
+     "up": 33.6,
      "n": 7
     }
    },
@@ -2488,12 +2495,12 @@
      "year": 2025,
      "fs": "CFS",
      "da_why": "XBRL 다운로드 실패(BadZipFile)",
-     "mcap_eok": 351662,
+     "mcap_eok": 386726,
      "mcap_src": "naver_mobile",
-     "ev_eok": 349866,
+     "ev_eok": 384930,
      "op_eok": 30893.2,
-     "evEbit": 11.3,
-     "per": 25.0,
+     "evEbit": 12.5,
+     "per": 27.5,
      "reason": "감가상각비 미식별(XBRL 다운로드 실패(BadZipFile))"
     },
     {
@@ -2504,14 +2511,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 93966,
+     "mcap_eok": 108782,
      "mcap_src": "naver_mobile",
-     "ev_eok": 115498,
+     "ev_eok": 130314,
      "op_eok": 2691.9,
-     "evEbit": 42.9,
+     "evEbit": 48.4,
      "ebitda_eok": 3802.1,
-     "evEbitda": 30.4,
-     "per": 50.5
+     "evEbitda": 34.3,
+     "per": 58.5
     },
     {
      "name": "LIG넥스원",
@@ -2521,14 +2528,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 89980,
+     "mcap_eok": 100540,
      "mcap_src": "naver_mobile",
-     "ev_eok": 89188,
+     "ev_eok": 99748,
      "op_eok": 3194.4,
-     "evEbit": 27.9,
+     "evEbit": 31.2,
      "ebitda_eok": 4681.7,
-     "evEbitda": 19.1,
-     "per": 35.5
+     "evEbitda": 21.3,
+     "per": 39.7
     },
     {
      "name": "현대로템",
@@ -2538,14 +2545,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 81966,
+     "mcap_eok": 80984,
      "mcap_src": "naver_mobile",
-     "ev_eok": 73828,
+     "ev_eok": 72846,
      "op_eok": 10056.4,
-     "evEbit": 7.3,
+     "evEbit": 7.2,
      "ebitda_eok": 10650.9,
-     "evEbitda": 6.9,
-     "per": 7.6
+     "evEbitda": 6.8,
+     "per": 7.5
     },
     {
      "name": "HD현대중공업",
@@ -2554,14 +2561,15 @@
      "dart_name": "HD현대중공업",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 282346,
+     "da_src": "xbrl",
+     "mcap_eok": 295991,
      "mcap_src": "naver_mobile",
-     "ev_eok": 246989,
+     "ev_eok": 260634,
      "op_eok": 20375.1,
-     "evEbit": 12.1,
-     "per": 19.9,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과)"
+     "evEbit": 12.8,
+     "ebitda_eok": 23709.2,
+     "evEbitda": 11.0,
+     "per": 20.9
     },
     {
      "name": "한화오션",
@@ -2570,15 +2578,15 @@
      "dart_name": "한화오션",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 150755,
+     "da_src": "cache",
+     "mcap_eok": 162399,
      "mcap_src": "naver_mobile",
-     "ev_eok": 144323,
+     "ev_eok": 155967,
      "op_eok": 11675.9,
-     "evEbit": 12.4,
+     "evEbit": 13.4,
      "ebitda_eok": 14005.2,
-     "evEbitda": 10.3,
-     "per": 12.1
+     "evEbitda": 11.1,
+     "per": 13.0
     },
     {
      "name": "삼성중공업",
@@ -2588,14 +2596,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 140184,
+     "mcap_eok": 135877,
      "mcap_src": "naver_mobile",
-     "ev_eok": 149092,
+     "ev_eok": 144785,
      "op_eok": 8622.1,
-     "evEbit": 17.3,
+     "evEbit": 16.8,
      "ebitda_eok": 11462.1,
-     "evEbitda": 13.0,
-     "per": 25.7
+     "evEbitda": 12.6,
+     "per": 24.9
     }
    ]
   },
@@ -2614,20 +2622,20 @@
    "stats": {
     "evEbitda": {
      "down": 1.0,
-     "base": 4.9,
-     "up": 5.6,
+     "base": 5.7,
+     "up": 6.3,
      "n": 5
     },
     "evEbit": {
-     "down": 1.6,
-     "base": 4.5,
-     "up": 7.9,
+     "down": 1.5,
+     "base": 5.2,
+     "up": 9.2,
      "n": 4
     },
     "per": {
-     "down": 19.8,
-     "base": 35.8,
-     "up": 54.1,
+     "down": 19.4,
+     "base": 41.2,
+     "up": 58.8,
      "n": 4
     }
    },
@@ -2639,14 +2647,14 @@
      "dart_name": "한국가스공사",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 34017,
+     "mcap_eok": 33371,
      "mcap_src": "naver_mobile",
-     "ev_eok": 22508,
+     "ev_eok": 21862,
      "op_eok": 21011.5,
-     "evEbit": 1.1,
+     "evEbit": 1.0,
      "ebitda_eok": 40250.8,
-     "evEbitda": 0.6,
-     "per": 25.6
+     "evEbitda": 0.5,
+     "per": 25.1
     },
     {
      "name": "한국지역난방공사",
@@ -2655,14 +2663,14 @@
      "dart_name": "지역난방공사",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 8128,
+     "mcap_eok": 7874,
      "mcap_src": "naver_mobile",
-     "ev_eok": 9101,
+     "ev_eok": 8847,
      "op_eok": 5296.2,
      "evEbit": 1.7,
      "ebitda_eok": 8973.0,
      "evEbitda": 1.0,
-     "per": 2.4
+     "per": 2.3
     },
     {
      "name": "씨에스윈드",
@@ -2671,15 +2679,15 @@
      "dart_name": "씨에스윈드",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 15920,
+     "da_src": "cache",
+     "mcap_eok": 19905,
      "mcap_src": "naver_mobile",
-     "ev_eok": 23787,
+     "ev_eok": 27772,
      "op_eok": 3203.2,
-     "evEbit": 7.4,
+     "evEbit": 8.7,
      "ebitda_eok": 4882.7,
-     "evEbitda": 4.9,
-     "per": 45.9
+     "evEbitda": 5.7,
+     "per": 57.4
     },
     {
      "name": "인선이엔티",
@@ -2689,13 +2697,13 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 1182,
+     "mcap_eok": 1408,
      "mcap_src": "naver_mobile",
-     "ev_eok": 1725,
+     "ev_eok": 1951,
      "op_eok": 182.3,
-     "evEbit": 9.5,
+     "evEbit": 10.7,
      "ebitda_eok": 307.8,
-     "evEbitda": 5.6,
+     "evEbitda": 6.3,
      "reason": "지배주주순이익 없음/적자"
     },
     {
@@ -2715,14 +2723,14 @@
      "dart_name": "S-Oil",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 139040,
+     "da_src": "cache",
+     "mcap_eok": 111457,
      "mcap_src": "naver_mobile",
-     "ev_eok": 196047,
+     "ev_eok": 168464,
      "op_eok": 2356.3,
      "ebitda_eok": 10426.3,
-     "evEbitda": 18.8,
-     "per": 78.6
+     "evEbitda": 16.2,
+     "per": 63.0
     }
    ]
   },
@@ -2738,21 +2746,21 @@
    ],
    "stats": {
     "evEbitda": {
-     "down": 3.9,
-     "base": 5.3,
-     "up": 6.2,
-     "n": 5
+     "down": 6.1,
+     "base": 8.5,
+     "up": 9.1,
+     "n": 6
     },
     "evEbit": {
-     "down": 7.6,
-     "base": 9.9,
-     "up": 21.0,
+     "down": 11.4,
+     "base": 12.5,
+     "up": 23.9,
      "n": 5
     },
     "per": {
-     "down": 8.7,
-     "base": 11.3,
-     "up": 18.8,
+     "down": 11.7,
+     "base": 15.8,
+     "up": 26.1,
      "n": 5
     }
    },
@@ -2764,15 +2772,15 @@
      "dart_name": "CJ ENM",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 9265,
+     "da_src": "cache",
+     "mcap_eok": 9517,
      "mcap_src": "naver_mobile",
-     "ev_eok": 31541,
+     "ev_eok": 31793,
      "op_eok": 1328.9,
-     "evEbit": 23.7,
+     "evEbit": 23.9,
      "ebitda_eok": 14210.3,
      "evEbitda": 2.2,
-     "per": 49.7
+     "per": 51.1
     },
     {
      "name": "스튜디오드래곤",
@@ -2782,28 +2790,30 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 6763,
+     "mcap_eok": 9438,
      "mcap_src": "naver_mobile",
-     "ev_eok": 6361,
+     "ev_eok": 9036,
      "op_eok": 303.6,
-     "evEbit": 21.0,
+     "evEbit": 29.8,
      "ebitda_eok": 1651.7,
-     "evEbitda": 3.9,
-     "per": 11.3
+     "evEbitda": 5.5,
+     "per": 15.8
     },
     {
      "name": "하이브",
      "code": "352820",
-     "ok": false,
+     "ok": true,
      "dart_name": "하이브",
      "year": 2025,
      "fs": "CFS",
-     "da_why": "XBRL 다운로드 시간/용량 초과",
-     "mcap_eok": 67160,
+     "da_src": "xbrl",
+     "mcap_eok": 81989,
      "mcap_src": "naver_mobile",
-     "ev_eok": 75616,
+     "ev_eok": 90445,
      "op_eok": 493.2,
-     "reason": "감가상각비 미식별(XBRL 다운로드 시간/용량 초과); 지배주주순이익 없음/적자"
+     "ebitda_eok": 1958.6,
+     "evEbitda": 46.2,
+     "reason": "지배주주순이익 없음/적자"
     },
     {
      "name": "JYP Ent.",
@@ -2812,14 +2822,14 @@
      "dart_name": "JYP Ent.",
      "year": 2025,
      "fs": "CFS",
-     "mcap_eok": 13858,
+     "mcap_eok": 18761,
      "mcap_src": "naver_mobile",
-     "ev_eok": 10957,
+     "ev_eok": 15860,
      "op_eok": 1552.5,
-     "evEbit": 7.1,
+     "evEbit": 10.2,
      "ebitda_eok": 1765.0,
-     "evEbitda": 6.2,
-     "per": 8.7
+     "evEbitda": 9.0,
+     "per": 11.7
     },
     {
      "name": "에스엠",
@@ -2828,15 +2838,15 @@
      "dart_name": "에스엠",
      "year": 2025,
      "fs": "CFS",
-     "da_src": "xbrl",
-     "mcap_eok": 17308,
+     "da_src": "cache",
+     "mcap_eok": 22025,
      "mcap_src": "naver_mobile",
-     "ev_eok": 18117,
+     "ev_eok": 22834,
      "op_eok": 1830.3,
-     "evEbit": 9.9,
+     "evEbit": 12.5,
      "ebitda_eok": 2503.0,
-     "evEbitda": 7.2,
-     "per": 5.0
+     "evEbitda": 9.1,
+     "per": 6.3
     },
     {
      "name": "와이지엔터테인먼트",
@@ -2846,14 +2856,14 @@
      "year": 2025,
      "fs": "CFS",
      "da_src": "cache",
-     "mcap_eok": 6925,
+     "mcap_eok": 9645,
      "mcap_src": "naver_mobile",
-     "ev_eok": 5433,
+     "ev_eok": 8153,
      "op_eok": 713.4,
-     "evEbit": 7.6,
+     "evEbit": 11.4,
      "ebitda_eok": 1015.5,
-     "evEbitda": 5.3,
-     "per": 18.8
+     "evEbitda": 8.0,
+     "per": 26.1
     }
    ]
   }
