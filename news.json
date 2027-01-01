@@ -1,5 +1,16 @@
 [
  {
+  "title": "해성에어로보틱스 79억 지분 매각…받은 건 10억·상대는 자본금 1000만 - 한국신용신문",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SEF3b05KVXo3ODg4QTlkcHFmT2Z2N2NMd1AwelZEM09QTmtjMW05Ul9seThnLUFhbjZiY2dteVZINUNELTZuRy0xRHBnTnVIRzRGXzlZNGdOdC1WaGhPbGQxVzVFdWNMbzJj?oc=5",
+  "sources": [
+   "한국신용신문"
+  ],
+  "outlet_count": 1,
+  "first_seen": "20270101",
+  "last_seen": "20270101",
+  "pub": "202701011123"
+ },
+ {
   "title": "디지 파워 X, ATM 증액에 지분 희석 우려 부각 - 매일경제",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MQ3ZtVWgwdUxZQzlfQ2JLUUJQUU9SdEVab185c0ZpaVVnNUVnZF8zN21wMTQ2amNYWlhBNkw3Tlo4am12V0tielRLT0JfMkk4SlE?oc=5",
   "sources": [
@@ -444,14 +455,18 @@
   "title": "휠라 인수 신화 쓴 윤윤수 미스토홀딩스 명예회장 별세 - 이뉴스투데이",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zd2FZcEd0eHY0RGg1TzFpTThtLUhCdHlLYklpYmFDS2Nkbm9PNGJ4RWVKV2d1Vzh1THp6cXBvMHV3cXYxdXhxR2l6MlNlM05EeHhNS3BwLWdYTXlfRUtmdG9aV0UzSlhnYXU2NklCZzLSAXRBVV95cUxQbTh2d01RU1hHUFFIMlRmVTNFajhQc05TT1dfZGtWSnoyMmJzSEpJMmlTazhGZ0d4bE50cTZlN3VreHZPVFB4VWpfVVoxZDZTcUNuSE5uLThlVjNEUU04U1U0WFJSRm5TYlRMc1ZZNFYyTGNwSA?oc=5",
   "sources": [
+   "MAI 에이전트",
    "더팩트",
+   "동아일보",
+   "매일경제",
    "비즈니스포스트",
+   "서울경제",
    "스포츠동아",
    "아시아경제",
    "이뉴스투데이",
    "한국일보"
   ],
-  "outlet_count": 6,
+  "outlet_count": 10,
   "first_seen": "20261230",
   "last_seen": "20270101",
   "pub": "202612311731"
@@ -2429,7 +2444,7 @@
   ],
   "outlet_count": 1,
   "first_seen": "20261230",
-  "last_seen": "20261231",
+  "last_seen": "20270101",
   "pub": "202612301443"
  },
  {
